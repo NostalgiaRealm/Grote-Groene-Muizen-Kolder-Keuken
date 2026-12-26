@@ -17,6 +17,7 @@ Build and serve first (`npm run build:link`, `npm run serve`). Playwright is tak
 | `screens.mjs check docs/screens.json` | 5 s | the compared pictures; make new ones with `screen-cases.mjs` and `compare-screens.mjs` |
 | `check-sound.mjs` and `check-sound.py` | 45 s | a recording of the real output against the files of the disc |
 | `measure.mjs` | 55 s | speed and memory on a simulated slow phone |
+| `check-installed.mjs chrome`, `firefox` | 60 s each | the installed browsers of the computer: game 1 won, saved, restarted, the save opened |
 | `check-rate-limit.mjs`, `check-upgrade.mjs` | 65 s | [hosting.md](hosting.md) |
 
 Anything that can make sound runs through a wrapper with its own silent audio server. No stream of a browser, the emulator, a desktop package or Wine appeared on the real one.
@@ -50,5 +51,3 @@ The heap has 50 MB left everywhere and did not grow over five rounds of game 8, 
 electron-builder's `afterPack` step compares every packaged game file with `dist/`. No first-picture failure under Wine was seen, so the known workaround for it is not in this port. Wine results say nothing certain about native Windows.
 
 The desktop check must run on a virtual X display. It drops the Wayland variables, because Electron otherwise opens on the desktop of the person at the computer.
-
-

@@ -14,6 +14,6 @@ Objective: the complete port described in [request.txt](request.txt), set as the
 - [x] Android Chrome
 - [x] Windows (Wine), Linux, macOS packages
 - [x] Request limits, upgrade, gzip/range/404/416, heap, slow Android
-- [ ] Website, Ready to Play card, GitHub and GitLab releases, verified signed out
+- [x] Website, Ready to Play card, GitHub and GitLab releases, verified signed out
 - [x] Clean-checkout build and separate-origin hosting
 - [x] Tools archived, AGENTS.md and README.md current

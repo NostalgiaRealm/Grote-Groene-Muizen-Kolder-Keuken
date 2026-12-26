@@ -35,6 +35,7 @@ Start everything that can make sound through `/home/rick/Documents/Work/Ports/re
 | Sound | `quiet-audio --record work/sound.wav node tools/check-sound.mjs --sound`, then `python3 tools/check-sound.py work/sound.wav` |
 | Speed and memory | `node tools/measure.mjs` |
 | Request limit, update | `node tools/check-rate-limit.mjs --limit 12`, `node tools/check-upgrade.mjs [--old DIR]` |
+| Installed Chrome and Firefox | `node tools/check-installed.mjs chrome`, `firefox` (`--url` for the live site) |
 | Android | `node tools/check-android.mjs --serial emulator-5582` |
 | Desktop | `xvfb-run -a node tools/check-desktop.mjs`, `tools/check-wine.sh RELEASE_DIR OUT_DIR` |
 | Original in Wine | `docs/evidence/run-original.sh`, `tools/original/` |

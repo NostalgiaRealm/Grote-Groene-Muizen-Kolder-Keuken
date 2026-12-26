@@ -108,3 +108,15 @@ There is no earlier release, so `tools/check-upgrade.mjs` presents the same buil
 A fresh clone was built with `npm ci`, `npm run recompile` and `npm run build`. Its `dist/` was byte for byte the release build. Served from another origin by Python's plain web server, which has no byte ranges and no isolation headers, it passed the whole play-through (13 of 13) in Chromium.
 
 
+
+## Live website
+
+Checked signed out at https://games.nostalgiarealm.com/kolderkeuken/ on 26 December 2026, after the first deployment of 1.0.0:
+
+- `tools/site-check.mjs`: 541 of 541. Every file has the released size, scripts and program the released bytes, and gzip, byte ranges and headers are right.
+- A missing file gives 404 and an impossible range 416 with `bytes */size`, each with one `Cache-Control: no-store` and no `Expires`. With gzip accepted, the server answers a range request for the program with the whole compressed file (200), which the page handles.
+- The whole play-through of game 1 (13 of 13) in Playwright's Chromium, Firefox and WebKit.
+- The installed Google Chrome 159 and Firefox 162 (`tools/check-installed.mjs`): game 1 won, saved, the browser restarted, the save opened, 9 of 9 each.
+- The [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) card, its picture and its Play link.
+
+There was no earlier release, so an update of the live site could not be watched. It was rehearsed locally with a simulated earlier version ([hosting.md](hosting.md)).
