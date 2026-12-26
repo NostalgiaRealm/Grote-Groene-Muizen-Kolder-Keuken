@@ -301,11 +301,12 @@ def drop_fdiv_checks(img, flag):
     Every division reads 'cmp dword ptr [_adjust_fdiv], 0; jne slow; fdiv; jmp done; slow: call __adj_*; done:',
     often between pushfd and popfd. The C runtime sets the flag (0x004fd6c2) only on a processor that divides
     4195835 by 3145727 wrongly, which a WebAssembly engine never does. pushfd, cmp, jne and popfd become nops, so
-    the surrounding flags stay exactly as popfd would have restored them.
+    the surrounding flags stay exactly as popfd would have restored them. The divisor of the fdiv in between is
+    often on the stack, addressed four bytes further because of the pushfd, so its displacement is lowered by 4.
     """
     base, mem = img.base, img.mem
     pat = b'\x83\x3D' + struct.pack('<I', flag) + b'\x00\x75'
-    n = 0
+    n = moved = 0
     for lo, hi in img.text_ranges:
         p = mem.find(pat, lo - base, hi - base)
         while p != -1:
@@ -319,11 +320,19 @@ def drop_fdiv_checks(img, flag):
                     raise SystemExit('division check at %08x: no popfd at %08x' % (p + base, done + base))
                 mem[done] = 0x90
                 start = p - 1
+                op, modrm, sib = mem[p + 9:p + 12]
+                if 0xD8 <= op <= 0xDF and modrm < 0xC0 and modrm & 7 == 4:
+                    if modrm >> 6 != 1 or sib != 0x24 or mem[p + 12] < 4 or p + 13 != slow - 2:
+                        raise SystemExit('division check at %08x: unexpected divisor' % (p + base))
+                    mem[p + 12] -= 4
+                    moved += 1
+                elif p + 9 + (2 if modrm >= 0xC0 else 6) != slow - 2:
+                    raise SystemExit('division check at %08x: more than one instruction' % (p + base))
             mem[start:p + 9] = b'\x90' * (p + 9 - start)
             img.reloc_sites.discard(p + base + 2)
             n += 1
             p = mem.find(pat, p + 9, hi - base)
-    print('division bug checks removed: %d' % n)
+    print('division bug checks removed: %d, divisors on the stack: %d' % (n, moved))
 
 
 def rewrite_pushed_returns(img):

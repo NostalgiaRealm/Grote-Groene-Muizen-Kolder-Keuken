@@ -17,6 +17,21 @@ export const FIXES = {
       [/( *)put the text of mem into gsaved/, '$1put the text of mem into gsaved\n$1if gsaved = "blank" or gsaved = "" then exit'],
       [/( *)(go to label \("ask"\) \+ 1)/, '$1if voidp(gLevel) or gLevel = 0 then\n$1  go to frame "jmpnl"\n$1  exit\n$1end if\n$1$2']],
     'saved games: an empty line does nothing; a save without a level goes to the level choice'],
+    // Game 5 shows its first total in startMovie, before that script can be corrected (its introduction plays in
+    // between). The original shows totals from 11 to 20 correctly, so the first board of a visit gets one of those.
+    ['2:3', [[/( *)go to movie  getpropat \(gplayedlist, mygame\)/, `$1global gLevel
+$1if mygame = 5 and gLevel = 3 then
+$1  repeat with nrk = 1 to 100
+$1    set nrs = random(30000)
+$1    set the randomSeed = nrs
+$1    set nrt = random(5) + random(5) + random(5) + random(5) + random(5)
+$1    if nrt > 10 and nrt < 21 then
+$1      set the randomSeed = nrs
+$1      exit repeat
+$1    end if
+$1  end repeat
+$1end if
+$&`]], 'game 5 opens level 3 with a total that is shown correctly'],
   ],
   EXIT: [
     [109, [[/on saveinfo\n[\s\S]*?\nend[ \t]*(?=\n|$)/, `on saveinfo
@@ -120,7 +135,17 @@ end`]], 'no steps across the edge of the floor; in a dead end more steps back ar
     [175, [[/setAt OccupiedPegs, a, value\(char 8 of the name of the member of sprite 10\)/, 'if glevel = 3 then setAt OccupiedPegs, a, PuppetPan - 1\n          else setAt OccupiedPegs, a, value(char 8 of the name of the member of sprite 10)']], 'level 3: a hook holds one pan'],
     [186, [[/( *)set cc = getpos \(occupiedpegs, c\)\s*\n\s*setat \(occupiedpegs, cc, 0\)/, '$1global ColourOrder\n$1if glevel = 3 then set c = gfalling - 1\n$1set cc = getpos (occupiedpegs, c)\n$1if cc > 0 then\n$1  setat (occupiedpegs, cc, 0)\n$1  setat (ColourOrder, cc, 0)\n$1end if']], 'taking a pan off frees its hook'],
     [188, [[/global PlacedPans, OccupiedPegs, glevel/, 'global PlacedPans, OccupiedPegs, glevel, ColourOrder\n  set ColourOrder = [0, 0, 0, 0, 0, 0, 0, 0]']], 'after a loss the hooks are empty'],
-    [193, [[/else\s*\n( *)go to the frame \+ 1/, 'else\n$1global glevel\n$1if not the mouseDown then\n$1  repeat with a = 1 to 8\n$1    if sprite 10 intersects sprite (a + 20) then\n$1      if glevel = 3 then go to frame "L3OnPeg"\n$1      else go to frame "OnPeg"\n$1      exit\n$1    end if\n$1  end repeat\n$1end if\n$1go to the frame + 1']], 'a quick drag to a hook is not lost'],
+    [193, [[/else\s*\n( *)go to the frame \+ 1/, 'else\n$1global nrquick\n$1set nrquick = not the mouseDown\n$1go to the frame + 1']], 'a quick drag to a hook is not lost'],
+    [164, [[/( *)go to the frame/, `$1global nrquick, glevel
+$1if nrquick = 1 then
+$1  set nrquick = 0
+$1  if the mouseV < 120 then
+$1    if glevel = 3 then go to frame "L3OnPeg"
+$1    else go to frame "OnPeg"
+$1    exit
+$1  end if
+$1end if
+$&`]], 'a quick drag to a hook is not lost'],
   ],
   MOV10XX: [
     [18, [[/go frame "l" and glevel/, 'go frame "l" & glevel']], 'a new round starts at the level that is played'],
@@ -190,6 +215,7 @@ end`], [/on mouseUp\s*\n/i, 'on mouseUp\n  global nrdrag\n  if nrdrag <> 1 then 
     [129, [[/( *)set oldplaylist = gplayedlist/, '$1global gLang, test\n$1set oldlang = gLang\n$1set oldtest = test\n$1set oldplaylist = gplayedlist'],
       [/( *)set glevel = oldlevel/, '$1set glevel = oldlevel\n$1set gLang = oldlang\n$1set test = oldtest']], 'the language stays'],
     [30, [[/if sqmade = 25 then exit/, 'if sqmade = 25 then\n    checkthescore\n    exit\n  end if']], 'the game ends when the computer takes the last piece'],
+    [25, [[/( *)anywhere( *--[^\n]*\n\s*end if\s*\n)(\s*)go "restore"/, '$1anywhere$2$3if sqmade = 25 then\n    checkthescore\n    exit\n  end if\n  go "restore"']], 'the game ends when only the last line is left for the computer'],
     [40, [[/set x2 = tp \+/, 'set x2 = lft +'], [/arrind ?< ?20/g, 'arrind < 21', 2],
       [/( *)(\s*)(set b = getpos\(\[0,1,2,4,5,7,9\],c\)[\s\S]*?getat\(\[)1,6/, '$1$2$33,6'],
       [/( *)set a = 15\s*\n(?= *(?:--.*\n)? *repeat while a = 15)/, '$1set a = 15\n$1set nrtry = 0\n'],
@@ -235,6 +261,21 @@ end`], [/on mouseUp\s*\n/i, 'on mouseUp\n  global nrdrag\n  if nrdrag <> 1 then 
 for (let n = 1; n <= 19; n++) (FIXES['FIND' + n] = FIXES['FIND' + n] || []).push(find('FIND' + n));
 
 /** The corrected text of a script; throws when the original text is not the expected one. */
+// startMovie has already run when the scripts are corrected; this repeats what a correction changes in it
+const AFTER = {
+  MOV05XX: `global glevel, targets
+if glevel = 3 then
+  put 0 into nrt
+  repeat with x = 1 to 5
+    put nrt + (getat(targets, x) + 10) / 20 into nrt
+  end repeat
+  set the castnum of sprite 46 to the number of cast string(nrt / 10)
+  set the castnum of sprite 45 to the number of cast string(nrt mod 10)
+  updatestage
+end if`,
+  MOV16XX: 'global gtagged\nset gtagged = #false',
+};
+
 export function correct(text, edits, where) {
   let t = text.replace(/\r\n?/g, '\n');
   for (const [find, put, n = 1] of edits) {
@@ -268,7 +309,8 @@ export function installFixes(host) {
       const movie = pending;
       pending = null;
       for (const [member, edits] of FIXES[movie]) {
-        const id = `member ${member} of castLib 1`;
+        const [lib, num] = String(member).includes(':') ? member.split(':') : [1, member];
+        const id = `member ${num} of castLib ${lib}`;
         const text = correct(d.value('the scriptText of ' + id), edits, movie + ' ' + id);
         const lines = text.split('\n');
         d.run('global nrfix\nset nrfix = ""');
@@ -279,6 +321,7 @@ export function installFixes(host) {
         if (fixes.strict && !d.compiles(text.replace(/\u00c2/g, '\u00ac'))) throw new Error(`fix ${movie} ${id}: Director cannot compile the new text`);
         fixes.applied.push(movie + ' ' + member);
       }
+      if (AFTER[movie]) d.run(AFTER[movie]);
       return true;
     },
   };

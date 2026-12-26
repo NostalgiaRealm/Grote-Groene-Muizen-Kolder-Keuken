@@ -303,6 +303,46 @@ if (lingoJobs.length || host.fixes.on) {
   platform.input.poll = () => { run(); return poll(); };
   host.input.poll = platform.input.poll;
 }
+// --play file.mjs:case  a scripted game (tools/rules.mjs): a generator that yields milliseconds to wait or a
+// condition to wait for, and that reads and steers the player through `g`
+if (opt('play', '')) {
+  const k = opt('play').lastIndexOf(':');
+  const cases = (await import('file://' + path.resolve(opt('play').slice(0, k)))).cases;
+  const d = host.director;
+  const at = (e) => { script.splice(scriptPos, 0, { t: vt, ...e }); };
+  const fail = (why) => { console.log('[play] FAIL ' + why); saveShot('fail'); throw new Stop(); };
+  const lines = [];
+  const g = {
+    now: () => vt, lines, fail,
+    value: (e) => d.value(e), num: (e) => Number(d.value(e)),
+    list: (e) => JSON.parse(d.value(e).replace(/,\s*$/, '') || '[]'),
+    check: (ok, what) => { if (!ok) fail(what); console.log('[play] ok ' + what); },
+    shot: (n) => saveShot(n),
+    *until(cond, ms, what) { const end = vt + ms; while (!cond()) { if (vt > end) fail('timeout: ' + what); yield 20; } },
+    *run(text) { yield* g.until(() => d.idle(), 60000, 'idle for ' + text.slice(0, 40)); d.run(text); },
+    *move(x, y) { at({ type: 'move', x, y }); yield 60; },
+    *click(x, y, hold = 60) { at({ type: 'move', x, y }); yield 60; at({ type: 'down', x, y, button: 0 }); yield hold; at({ type: 'up', x, y, button: 0 }); yield 60; },
+    *drag(x, y, x2, y2, hold = 300) {
+      at({ type: 'move', x, y }); yield 60; at({ type: 'down', x, y, button: 0 }); yield 120;
+      for (let q = 1; q <= 4; q++) { at({ type: 'move', x: Math.round(x + (x2 - x) * q / 4), y: Math.round(y + (y2 - y) * q / 4) }); yield 40; }
+      yield hold; at({ type: 'up', x: x2, y: y2, button: 0 }); yield 100;
+    },
+    *key(ch) { const vk = ch.toUpperCase().charCodeAt(0); at({ type: 'keydown', vk, ch: ch.charCodeAt(0) }); yield 60; at({ type: 'keyup', vk }); yield 60; },
+  };
+  host.onFileOpen = (p) => { if (/\.AIF$/i.test(p)) lines.push(p.split('\\').pop().toUpperCase()); };
+  host.onScriptError = (t) => { if (!/^Script error/.test(t)) fail('script error ' + t); };
+  const gen = cases[opt('play').slice(k + 1)](g);
+  let wake = 0, inside = false, over = false;
+  const poll = platform.input.poll;
+  platform.input.poll = () => {
+    if (!inside && !over && vt >= wake && vt > 1000 && d.ready()) {
+      inside = true;
+      try { const r = gen.next(); if (r.done) { over = true; console.log('[play] DONE'); throw new Stop(); } wake = vt + r.value; } finally { inside = false; }
+    }
+    return poll();
+  };
+  host.input.poll = platform.input.poll;
+}
 const apiCounts = new Map();
 if (trace.has('count')) m.traceApi = (id) => apiCounts.set(m.thunkNames[id], (apiCounts.get(m.thunkNames[id]) || 0) + 1);
 

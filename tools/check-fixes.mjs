@@ -9,8 +9,8 @@ for (const [movie, list] of Object.entries(FIXES)) {
   const d = JSON.parse(readFileSync(`original-game-decompiled/director/${movie}/members.json`, 'utf8'));
   const members = Array.isArray(d) ? d : d.members;
   const texts = {};
-  for (const [member, edits] of list) {
-    const lib = INTERNAL[movie] ?? 1;
+  for (const [id, edits] of list) {
+    const [lib, member] = String(id).includes(':') ? id.split(':').map(Number) : [INTERNAL[movie] ?? 1, id];
     n++;
     const key = lib + ':' + member;
     try {
