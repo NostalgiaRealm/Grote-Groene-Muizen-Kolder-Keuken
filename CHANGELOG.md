@@ -1,0 +1,14 @@
+# Changelog
+
+## 1.0.0 (26 December 2026)
+
+First release. Grote Groene Muizen – Kolder Keuken (1997) runs in desktop and mobile browsers and as an app for Windows, Linux and macOS.
+
+- The original program is translated from machine code to WebAssembly and runs the unchanged files of the disc.
+- Mouse, touch, keyboard and controller, with an on-screen keyboard for the name.
+- Pause, skipping of speech and films, volume, sharp or smooth picture, backup of saved games.
+- More than 50 defects of the original corrected. Among them: game 17 stopped when the computer took the last piece, game 10 opened again with an empty table, game 5 showed wrong totals at level 3, some boards could not be solved, and saves with similar names replaced each other.
+- Short texts where the original asks for spoken help that is not on its disc.
+- Unreleased and unfinished material can be opened from the settings, in a separate session that leaves your saves alone.
+
+Tested: game 1 at level 1 played through with a loss, a retry, its room, a save and a restart, in Chromium, Firefox, WebKit, Android Chrome (emulator, won and saved) and the Linux and Windows packages (Windows under Wine). Only opened briefly: games 2 to 19, three rooms, the credits and the ending. Not tested: native Windows, the macOS packages (never started), a real phone, a real controller. Known differences: docs/functional-parity.md.

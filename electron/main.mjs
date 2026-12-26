@@ -1,6 +1,6 @@
 // Desktop wrapper: the same browser export, served from disk at ggmkk://game/ in Electron's
-// Chromium. The game saves nothing; the page's display and sound settings live in the profile
-// directory (localStorage ggmkk.ui). Adapted from the Maisy's Playhouse port.
+// Chromium. The saved games (localStorage ggmkk.saves) and the page's settings (ggmkk.ui) live in the
+// profile directory. Adapted from the Maisy's Playhouse port.
 import { app, BrowserWindow, Menu, dialog, protocol, session } from 'electron';
 import { createWriteStream, mkdirSync } from 'node:fs';
 import { join } from 'node:path';

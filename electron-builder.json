@@ -6,7 +6,7 @@
     "output": "release",
     "buildResources": "desktop"
   },
-  "artifactName": "Grote-Groene-Muizen-Kolder-Keuken-${version}-${os}-${arch}.${ext}",
+  "artifactName": "kolder-keuken-${version}-${os}-${arch}.${ext}",
   "asar": true,
   "npmRebuild": false,
   "afterPack": "tools/verify-desktop-package.mjs",

@@ -1,6 +1,6 @@
 Grote Groene Muizen – Kolder Keuken (1997)
 
-Dit is de originele Nederlandse cd-rom uit 1997, gemaakt door PixelMagic naar het boek "The Great Green Mouse Disaster" van Martin Waddell en Philippe Dupasquier. Het Windows-programma en de Smacker-films zijn omgezet naar WebAssembly. De spelletjes, tekeningen, stemmen en muziek komen ongewijzigd van de cd.
+Dit is de originele Nederlandse cd-rom uit 1997, gemaakt door Pixel Magic naar het boek "The Great Green Mouse Disaster" van Martin Waddell en Philippe Dupasquier. Het Windows-programma en de Smacker-films zijn omgezet naar WebAssembly. De spelletjes, tekeningen, stemmen en muziek komen ongewijzigd van de cd.
 
 Zo speel je
 Kies een niveau en klik op een voorwerp in de keuken. Er zijn 19 denkspelletjes. Win je er een, dan zoek je in een kamer van het hotel de verstopte muis. Vind je alle 19 muizen, dan volgt het slotfeest. De deur linksonder brengt je terug, de kattenmand rechtsonder geeft hulp. Verlaat de keuken door de deur om je spel onder een naam te bewaren.

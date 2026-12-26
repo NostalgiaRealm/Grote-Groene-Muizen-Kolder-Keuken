@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
 # Visible Windows startup under Wine (shared rule wine-startup.md): the installer and the portable
 # zip, each in its own fresh prefix, on an isolated virtual display. Desktop screenshots are taken at
-# fixed times after launch, before any input. Then Play, the logo film and intro skipped with E, GM05
-# from the shelf with sound, a settings change, a normal window close and a relaunch (kept setting).
-#   tools/check-wine.sh RELEASE_DIR OUT_DIR [VERSION]
+# fixed times after launch, before any input. Then Play, both films skipped with E, the kitchen,
+# a round of game 1 with sound, a named save, a settings change, a normal window close and a relaunch in
+# which the saved game opens.
+#   quiet-audio tools/check-wine.sh RELEASE_DIR OUT_DIR [VERSION] [setup|zip]
 # Needs: wine, Xvfb, ImageMagick import (on the host when run inside a distrobox).
 set -euo pipefail
 rel=$(realpath "$1"); out=$(realpath -m "$2"); ver=${3:-$(node -p "require('./package.json').version")}
 mkdir -p "$out"
-setup="$rel/Grote-Groene-Muizen-Kolder-Keuken-$ver-win-x64.exe"
-zip="$rel/Grote-Groene-Muizen-Kolder-Keuken-$ver-win-x64.zip"
-disp=:91
+setup="$rel/kolder-keuken-$ver-win-x64.exe"
+zip="$rel/kolder-keuken-$ver-win-x64.zip"
+part=${4:-all}; disp=:91; port=9250; [ "$part" != zip ] || { disp=:92; port=9251; }
 # Inside a distrobox, `wine` on PATH is a wrapper that drops the caller's environment, so a
 # WINEPREFIX set here would be ignored and Rick's own ~/.wine and desktop used. Every Wine call,
 # Xvfb and the screenshots therefore run on the host with an explicit, minimal environment.
@@ -38,7 +39,7 @@ log "zip:   $(sha256sum "$zip")"
 
 shots() { # name pid-pattern
   local name=$1 t0=$2
-  for s in 3 6 10 15 25 40; do
+  for s in 3 6 10 15 25; do
     while [ $(( $(date +%s) - t0 )) -lt $s ]; do sleep 0.5; done
     H import -display $disp -window root "$out/$name-${s}s.png" 2>/dev/null || true
   done
@@ -53,11 +54,12 @@ run_case() { # name prefix exe
 play_case() { # name prefix exe mode: one launch with a debugging port, driven over CDP
   local name=$1 prefix=$2 exe=$3 mode=$4
   log "== $name ($mode, --remote-debugging-port)"
-  ( W "$prefix" wine "$exe" --remote-debugging-port=9250 >"$out/$name.stdout" 2>&1 & )
-  timeout 400 node "$(dirname "$0")/check-wine-play.mjs" 9250 "$mode" "$out/$name.png" 2>&1 | tee -a "$out/wine.log" || log "   $name: FAILED"
+  ( W "$prefix" wine "$exe" --remote-debugging-port=$port >"$out/$name.stdout" 2>&1 & )
+  mkdir -p "$out/$name"; timeout 400 node "$(dirname "$0")/check-wine-play.mjs" $port "$mode" "$out/$name" 2>&1 | tee -a "$out/wine.log" || log "   $name: FAILED"
 }
 stop_prefix() { W "$1" wineserver -k 2>/dev/null || true; sleep 3; guard; }
 
+if [ "$part" != zip ]; then
 # --- installer, in a fresh prefix, installed silently (/S) as a per-user install
 p1="$out/prefix-setup"; rm -rf "$p1"
 fresh "$p1"
@@ -71,8 +73,11 @@ if [ -n "$inst" ]; then
   play_case setup-play "$p1" "$inst" play; stop_prefix "$p1"
   run_case setup-restart "$p1" "$inst"; stop_prefix "$p1"
   play_case setup-verify "$p1" "$inst" verify; stop_prefix "$p1"
+  run_case setup-third "$p1" "$inst"; stop_prefix "$p1"
 fi
 
+fi
+if [ "$part" != setup ]; then
 # --- portable zip, in another fresh prefix
 p2="$out/prefix-zip"; rm -rf "$p2" "$out/portable"; mkdir -p "$out/portable"
 (cd "$out/portable" && unzip -q "$zip")
@@ -81,7 +86,9 @@ run_case zip-cold "$p2" "$out/portable/KolderKeuken.exe"; stop_prefix "$p2"
 play_case zip-play "$p2" "$out/portable/KolderKeuken.exe" play; stop_prefix "$p2"
 run_case zip-restart "$p2" "$out/portable/KolderKeuken.exe"; stop_prefix "$p2"
 play_case zip-verify "$p2" "$out/portable/KolderKeuken.exe" verify; stop_prefix "$p2"
-log "profiles: $(find "$p1/drive_c/users" "$p2/drive_c/users" -maxdepth 4 -type d -name "Grote Groene Muizen - Kolder Keuken" 2>/dev/null | tr '\n' ' ')"
+run_case zip-third "$p2" "$out/portable/KolderKeuken.exe"; stop_prefix "$p2"
+fi
+log "profiles: $(find "$out"/prefix-*/drive_c/users -maxdepth 4 -type d -name "Grote Groene Muizen - Kolder Keuken" 2>/dev/null | tr '\n' ' ')"
 guard
 log "~/.wine untouched (system.reg mtime $home_reg)"
 log "done: screenshots in $out"

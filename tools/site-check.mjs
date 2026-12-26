@@ -2,10 +2,13 @@
 // Checks a served copy of dist/ over HTTP: the page and its isolation headers, every script and
 // game file of the build with its size (and bytes, for the scripts and the game module), byte
 // ranges on the disc files, and the size of every file the manifest names.
-//   node tools/site-check.mjs [--url https://games.nostalgiarealm.com/kolderkeuken/] [--local dist]
+//   node tools/site-check.mjs [--url https://games.nostalgiarealm.com/kolderkeuken/] [--local dist] [--plain-host]
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import http from 'node:http';
+import https from 'node:https';
+import { gunzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -58,5 +61,34 @@ for (const u of list.filter(([u]) => /\.(dir|smk)$/i.test(u)).slice(0, 4).map(([
 ok(html.includes(rel.replace('game/files.json', 'src/web/main.js')), 'the page names this release: ' + rel.split('/game/')[0]);
 const miss = await fetch(new URL('v/nothing-here.js', base));
 ok(miss.status === 404, 'missing file answers ' + miss.status);
+
+// error answers and compression, raw (fetch would decode silently): identity and gzip accepted
+const raw = (u, headers) => new Promise((done, fail) => {
+  const url = new URL(u, base);
+  (url.protocol === 'https:' ? https : http).get(url, { headers }, (r) => { const c = []; r.on('data', (d) => c.push(d)); r.on('end', () => done({ status: r.statusCode, h: r.headers, all: r.rawHeaders, b: Buffer.concat(c) })); }).on('error', fail);
+});
+const errorOk = (r, what) => {
+  const cc = r.all.filter((x, k) => k % 2 === 0 && /^cache-control$/i.test(x)).length;
+  ok(cc === 1 && r.h['cache-control'] === 'no-store' && !r.h.expires, `${what}: one Cache-Control: no-store, no Expires (${cc}: ${r.h['cache-control']}, ${r.h.expires})`);
+  let plain = r.b; if (r.h['content-encoding'] === 'gzip') { try { plain = gunzipSync(r.b); } catch { plain = null; } }
+  ok(plain && plain.length > 0, `${what}: the body matches Content-Encoding ${r.h['content-encoding'] || 'none'}`);
+};
+const strict = !process.argv.includes('--plain-host');   // --plain-host: a simple server without the rules for error answers
+const code = rel.split('/game/')[0], samples = [`${code}/src/web/main.js`, `${code}/game/ggmkk.wasm`, `${code}/game/files.json`, 'disc/FILES/MENU1.DIR', 'disc/SMACKX32.X32'];
+for (const enc of ['identity', 'gzip']) {
+  for (const f of samples) {
+    const file = fs.readFileSync(path.join(local, f)), all = await raw(f, { 'Accept-Encoding': enc });
+    const zipped = all.h['content-encoding'] === 'gzip';
+    ok(all.status === 200 && (zipped ? gunzipSync(all.b) : all.b).equals(file), `${f} (${enc}): 200, ${all.b.length} bytes on the wire`);
+    if (strict && enc === 'gzip') ok(zipped === !f.startsWith('disc/') && (!zipped || /accept-encoding/i.test(all.h.vary || '')), `${f}: gzip ${zipped}, Vary ${all.h.vary}`);
+    if (enc === 'gzip') console.log(`  ${f}: ${file.length} bytes, ${all.b.length} with gzip accepted`);
+    const part = await raw(f, { 'Accept-Encoding': 'identity', Range: 'bytes=1000-1999' });
+    ok(part.status === 206 && part.h['content-range'] === `bytes 1000-1999/${file.length}` && part.b.equals(file.subarray(1000, 2000)), `${f}: 206 ${part.h['content-range']}`);
+    const beyond = await raw(f, { 'Accept-Encoding': enc, Range: `bytes=${file.length}-` });
+    if (!(zipped && beyond.status === 200 && gunzipSync(beyond.b).equals(file))) { ok(beyond.status === 416 && beyond.h['content-range'] === `bytes */${file.length}`, `${f} (${enc}): beyond the end ${beyond.status} ${beyond.h['content-range']}`); if (strict) errorOk(beyond, `${f} (${enc}) 416`); }
+    const gone = await raw(f.replace(/(\.\w+)$/, '-missing$1'), { 'Accept-Encoding': enc });
+    ok(gone.status === 404, `${f} sibling: ${gone.status}`); if (strict) errorOk(gone, `${f} sibling (${enc}) 404`);
+  }
+}
 console.log(`${checks} checks, ${own.length} build files, ${n} disc files: ${fails ? fails + ' FAILED' : 'all checks passed'}`);
 process.exit(fails ? 1 : 0);

@@ -1,7 +1,7 @@
 // Texts the port adds around the game, in Dutch and English. The game itself is Dutch.
 export const TEXTS = {
   nl: {
-    title: 'Grote Groene Muizen – Kolder Keuken', sub: 'Cd-rom uit 1997, het originele spel in je browser',
+    title: 'Grote Groene Muizen – Kolder Keuken', sub: 'Cd-rom uit 1997, het originele spel',
     play: 'Spelen', loading: 'Laden…', starting: 'Starten…', again: 'Opnieuw spelen', restart: 'Opnieuw starten', closed: 'Tot de volgende keer!',
     crashed: 'Het spel is gestopt: ', cannotStart: 'Kan niet starten', needSecure: 'Deze pagina heeft HTTPS (of localhost) nodig en een browser met SharedArrayBuffer.', noIsolation: 'Deze browser kan het spel niet starten (geen cross-origin isolation).', preparing: 'Voorbereiden…',
     back: '← Terug',
@@ -34,7 +34,7 @@ Start: pauze en instellingen
 Select / View vasthouden: alle knoppen verbergen of tonen`,
   },
   en: {
-    title: 'Grote Groene Muizen – Kolder Keuken', sub: 'The original Dutch CD-ROM from 1997 in your browser',
+    title: 'Grote Groene Muizen – Kolder Keuken', sub: 'The original Dutch CD-ROM from 1997',
     play: 'Play', loading: 'Loading…', starting: 'Starting…', again: 'Play again', restart: 'Restart', closed: 'See you next time!',
     crashed: 'The game stopped: ', cannotStart: 'Cannot start', needSecure: 'This page needs HTTPS (or localhost) and a browser with SharedArrayBuffer.', noIsolation: 'This browser cannot start the game (no cross-origin isolation).', preparing: 'Preparing…',
     back: '← Back',

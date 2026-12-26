@@ -1,15 +1,72 @@
 # Grote Groene Muizen - Kolder Keuken (1997, PC) port
 
-Guide for any AI or developer working in this folder. It was seeded on 26 December 2026 when the specification was written. No implementation exists yet. Keep it current as the project grows.
+The Dutch 1997 CD-ROM runs in the browser and as a desktop app. A build-time recompiler translates the original Director 5.0.5 projector `MMATHS95.EXE` and `SMACKX32.X32` (Smacker films) from x86 to WebAssembly. The projector runs the original Lingo, casts and sounds from the unchanged disc files. Full specification: [docs/request.txt](docs/request.txt).
 
-- [docs/request.txt](docs/request.txt) is the full specification. Read it first.
-- [docs/evidence/](docs/evidence/) holds the disc inventory with hashes, pictures of the original running in Wine and the script that made them.
-- The original disc images are in `/mnt/Storage/Cloud/YouTube/Games/Grote Groene Muizen - Kolder Keuken (1997, PC)/`. They are read-only. Reusable tools go in its `Tools/` subfolder.
-- The closest finished port is `/home/rick/Documents/Rebuilds/RedCat Kleuter - In de Supermarkt (2000, PC)/`, which translates a Director projector to WebAssembly. Copy from it and leave that checkout unchanged.
-- Planned targets: https://games.nostalgiarealm.com/kolderkeuken/, GitHub `NostalgiaRealm/Grote-Groene-Muizen-Kolder-Keuken` and GitLab `Nostalgia_Realm/Grote-Groene-Muizen-Kolder-Keuken`.
-- Edition: Dutch. The disc also holds unused English screens, which belong behind the settings cogwheel.
+## Execution path
 
-Replace this list with the architecture, entry points, directories, files to edit or regenerate, build, run, check and release commands, controller mapping, what was tested, reused code with revisions, and any suspended download providers.
+`public/index.html` → `source/web/main.js` (page: picture, sound, input, settings, saves) → `source/web/worker.js` (game thread) → `source/host/` (Win32 functions in JavaScript) → `public/game/ggmkk.wasm` (translated program) → `disc/FILES/MENU1.DIR` and the other movies. Before a movie's first script runs, `source/host/fixes.js` replaces defective script lines.
+
+| Path | Content |
+|---|---|
+| `source/web/` | page and game thread; `texts.js` all port texts (nl, en); `dev.js` developer section; `fetch-gate.js` downloads and request limits |
+| `source/host/` | kernel32, user32, gdi32, winmm, file system; `fixes.js` corrections; `install.js` maps `C:\GGMKK` to the disc |
+| `tools/recomp/` | the recompiler; output `public/game/` (generated, not tracked) |
+| `original-game-decompiled/` | the decompilation. Start with its `LLM_GUIDE.md`; rules per game in `docs/games/`; `MANIFEST.csv`; `COVERAGE_REPORT.md` |
+| `original-game-decompiled/original/disc/` | the extracted disc, input of every build |
+| `docs/screens.json`, `docs/screens/`, `docs/behavior/` | the comparison with the original |
+| `electron/`, `desktop/`, `electron-builder.json` | desktop apps |
+| `deploy/` | website, release files, server setup |
+| `dist/`, `release/`, `work/` | generated or scratch, not tracked |
+
+Edit `source/`, `public/index.html`, `tools/`, `deploy/`, `docs/about-*.txt` (the information text). Regenerate `public/game/` with `npm run recompile` after a change in `tools/recomp/`, `docs/screens.json` with `tools/make-screen-list.mjs`, `MANIFEST.csv` with `tools/make-manifest.py`.
+
+## Commands
+
+Start everything that can make sound through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-audio`. Checks need Playwright (`PLAYWRIGHT_DIR`, default `../A2 Racer 4/node_modules`) and `npm run serve` (port 8094). Add `--browser firefox` or `webkit` where a check runs in a browser.
+
+| Task | Command |
+|---|---|
+| Recompile, build, serve | `npm run recompile:local`, `npm run build:link`, `npm run serve` |
+| Corrections and rules | `node tools/check-fixes.mjs`, `node tools/check-rules.mjs` |
+| Representative play-through | `node tools/check-play.mjs [--touch]` |
+| Smoke tests | `node tools/check-smoke.mjs --part 1/4` up to `4/4` |
+| Controller, F9 and skipping, settings | `node tools/check-controls.mjs pad`, `overlay`, `overlay2`, `settings` |
+| Screens | `node tools/screens.mjs check docs/screens.json` |
+| Sound | `quiet-audio --record work/sound.wav node tools/check-sound.mjs --sound`, then `python3 tools/check-sound.py work/sound.wav` |
+| Speed and memory | `node tools/measure.mjs` |
+| Request limit, update | `node tools/check-rate-limit.mjs --limit 12`, `node tools/check-upgrade.mjs [--old DIR]` |
+| Android | `node tools/check-android.mjs --serial emulator-5582` |
+| Desktop | `xvfb-run -a node tools/check-desktop.mjs`, `tools/check-wine.sh RELEASE_DIR OUT_DIR` |
+| Original in Wine | `docs/evidence/run-original.sh`, `tools/original/` |
+| Release files, website | `deploy/package-release.sh` (after tagging), `KOLDER_SITE_HOST=SERVER deploy/deploy-site.sh` |
+
+In the page, `__game.state()`, `__game.value("the frame")` and `__game.lingo("go(1, \"Mov07xx\")")` read and steer the running game. `__perf.start()` and `__perf.stop()` measure the picture rate. Details of all checks: [docs/validation.md](docs/validation.md).
+
+Run the focused checks in Chromium, Firefox and WebKit on the first working build and again on the release build.
+
+## Controller
+
+Sticks: pointer. D-pad: next object, keys, sliders. A / Cross: click and drag. B / Circle: the door, and back from the save list. X / Square: skip. Y / Triangle: help. Start: pause and settings. Hold Select / View: hide or show the added buttons. No console version is known and the original has no vibration, so the port has none.
+
+## Timing
+
+The original limits itself with the Director tempo per frame, and most animation waits for sound or ticks. The clock is real time (`nowMs` in `worker.js`). The page draws at display speed, independent of the game. Only game 18 depended on processor speed and is held at 30 steps a second. No picture is drawn between two steps. Skipping runs the game's clock ahead until the spoken line has ended.
+
+## Tested
+
+Game 1 at level 1 with a loss, a retry, its room, a named save, closing and loading. Games 2 to 19, rooms 2, 9 and 19, the credits and the ending were smoke-tested. The full list, the differences and the open suspicions are in [docs/functional-parity.md](docs/functional-parity.md). Never claim full parity.
+
+## Reused code
+
+From RedCat Kleuter – In de Supermarkt (checkout of 26 December 2026, 1.1.0): recompiler, Win32 host, page, Electron wrapper, deploy scripts and several checks, adapted to Director 5.0.5 and this game. Parts of those came from Maisy's Playhouse and Barbie Paardrijclub. `tools/screens.mjs` comes from Rick's Game-Port-Prompts. Each file names its source.
+
+## Publication
+
+- Site: https://games.nostalgiarealm.com/kolderkeuken/ ([docs/hosting.md](docs/hosting.md)). Card: https://www.nostalgiarealm.com/ready-to-play/, from the theme's `inc/games.json` and `assets/images/games/kolderkeuken.jpg`. Keep the card on a sharp picture of real play and check it signed out.
+- GitHub `NostalgiaRealm/Grote-Groene-Muizen-Kolder-Keuken`, GitLab `Nostalgia_Realm/Grote-Groene-Muizen-Kolder-Keuken`, branch `main`, tags `v<version>`.
+- Original disc and reusable scripts: `/mnt/Storage/Cloud/YouTube/Games/Grote Groene Muizen - Kolder Keuken (1997, PC)/` (read-only, scripts in `Tools/`).
+- Editions: only the Dutch one is known (search of 26 December 2026, docs/functional-parity.md).
+- Suspended download providers: none by this project. State is shared in `~/.local/state/game-ports/acquisition/`.
 
 ## Working rules
 

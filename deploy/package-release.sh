@@ -1,18 +1,16 @@
 #!/bin/bash
 # Release files for version $(package.json) into release/<version>/, all from one clean, tagged
 # revision:
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-web.zip            the site (dist/, disc folder copied)
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-win-x64.exe / .zip  Windows installer and portable zip
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-linux-x86_64.AppImage, -linux-x64.tar.gz
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-mac-x64.zip / -mac-arm64.zip   unsigned
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-source.tar.gz                    the repository at the tag
-#   Grote-Groene-Muizen-Kolder-Keuken-<v>-original-game-decompiled.tar.gz  the decompilation package
+#   kolder-keuken-<v>-web.zip            the site (dist/, disc folder copied)
+#   kolder-keuken-<v>-win-x64.exe / .zip  Windows installer and portable zip
+#   kolder-keuken-<v>-linux-x86_64.AppImage, -linux-x64.tar.gz
+#   kolder-keuken-<v>-mac-x64.zip / -mac-arm64.zip   unsigned
 #   CHANGELOG-<v>.md, BUILD-INFO-<v>.json, SHA256SUMS.txt
 # Run after committing and tagging v<version>.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 v=$(node -p "require('./package.json').version")
-tag="v$v"; name="Grote-Groene-Muizen-Kolder-Keuken-$v"
+tag="v$v"; name="kolder-keuken-$v"
 git rev-parse -q --verify "refs/tags/$tag" >/dev/null || { echo "tag $tag missing" >&2; exit 1; }
 [ "$(git rev-parse HEAD)" = "$(git rev-parse "$tag^{commit}")" ] || { echo "HEAD is not $tag" >&2; exit 1; }
 [ -z "$(git status --porcelain)" ] || { echo "working tree not clean" >&2; exit 1; }
@@ -37,8 +35,6 @@ node tools/zip-mac.mjs "$mac"
 [ "$(wine_mtime)" = "$wine0" ] || { echo "~/.wine changed during the Windows build" >&2; exit 1; }
 cp release/"$name"-win-x64.exe release/"$name"-win-x64.zip release/"$name"-linux-x86_64.AppImage release/"$name"-linux-x64.tar.gz "$out/"
 cp "$mac"/"$name"-mac-*.zip "$out/"
-git archive --format=tar.gz --prefix="$name/" -o "$out/$name-source.tar.gz" "$tag" -- . ':!original-game-decompiled'
-git archive --format=tar.gz --prefix="$name-original-game-decompiled/" -o "$out/$name-original-game-decompiled.tar.gz" "$tag" -- original-game-decompiled
 cp CHANGELOG.md "$out/CHANGELOG-$v.md"
 w="dist/v/$v/game/ggmkk.wasm"
 node -e "const fs=require('fs'),c=require('crypto');const h=(p)=>c.createHash('sha256').update(fs.readFileSync(p)).digest('hex');console.log(JSON.stringify({version:'$v',tag:'$tag',commit:'$(git rev-parse HEAD)',built:new Date().toISOString(),node:process.version,electron:require('electron/package.json').version,wasm:{file:'v/$v/game/ggmkk.wasm',sha256:h('$w'),bytes:fs.statSync('$w').size},projector:h('original-game-decompiled/original/disc/MMATHS95.EXE'),signed:false},null,1))" > "$out/BUILD-INFO-$v.json"
