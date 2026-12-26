@@ -129,3 +129,11 @@ Checked signed out at https://games.nostalgiarealm.com/kolderkeuken/ on 26 Decem
 1.0.1 was deployed the same day: `site-check.mjs` 541 of 541, the same answers for missing files and impossible ranges, the files of 1.0.0 kept for open tabs, and a clean launch to the level choice in Chromium without errors. The returning player and the open tab were not watched across this switch, and the new desktop packages were not started.
 
 At 1.0.0 there was no earlier release, so an update of the live site could not be watched. It was rehearsed locally with a simulated earlier version ([hosting.md](hosting.md)).
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A synchronous read that ended early was asked for again, but at the same address. WebKit and Firefox may answer that from their cache with the short body they kept, so every attempt could fail. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: A repeated synchronous read adds `retry=...` to the address, so no browser can answer it from its cache.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `tools/check-rate-limit.mjs --limit 12` passed with 11 data answers also cut in half (local server, Chromium).
+- Not released yet.
