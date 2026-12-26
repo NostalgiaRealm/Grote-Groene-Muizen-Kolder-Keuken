@@ -126,4 +126,6 @@ Checked signed out at https://games.nostalgiarealm.com/kolderkeuken/ on 26 Decem
 - The installed Google Chrome 159 and Firefox 162 (`tools/check-installed.mjs`): game 1 won, saved, the browser restarted, the save opened, 9 of 9 each.
 - The [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) card, its picture and its Play link.
 
-There was no earlier release, so an update of the live site could not be watched. It was rehearsed locally with a simulated earlier version ([hosting.md](hosting.md)).
+1.0.1 was deployed the same day: `site-check.mjs` 541 of 541, the same answers for missing files and impossible ranges, the files of 1.0.0 kept for open tabs, and a clean launch to the level choice in Chromium without errors. The returning player and the open tab were not watched across this switch, and the new desktop packages were not started.
+
+At 1.0.0 there was no earlier release, so an update of the live site could not be watched. It was rehearsed locally with a simulated earlier version ([hosting.md](hosting.md)).
