@@ -5,6 +5,11 @@
 
 const VALUE = 0x004CCFD0;          // (string handle) -> string handle: evaluates an expression, as Lingo's value()
 const RUN_TEXT = 0x004CCF60;       // (string handle, copy, 0, 0): compiles the text as a script of the open movie and runs it
+const COMPILE = 0x004E8970;        // (script context, name table, string handle, kind, 0) -> script, 0 when the text has an error
+const NAMES = 0x004CCD00;          // (cast library index) -> name table
+const LIBRARY = 0x00401030;        // (cast library number) -> index
+const FREE_SCRIPT = 0x00410120;    // (script context, script, 0)
+const CONTEXT = 0x00512618;
 const NEW_HANDLE = 0x00410FA0;     // (size, clear) -> handle
 const FREE_STRING = 0x0040EB20;    // (string handle): drops a reference
 const FRAME = 0x005108D0;          // offset of the running handler's frame on the Lingo stack, -1 when none runs
@@ -36,6 +41,15 @@ export function installDirector(m, host) {
       const h = string(text.replace(/\r?\n/g, '\r'));
       m.call(RUN_TEXT, [h, 0, 0, 0]);
       m.call(FREE_STRING, [h]);
+    },
+    /** True when Director can compile the text as a script with handlers (checks only). */
+    compiles: (text) => {
+      const h = string(text.replace(/\r?\n/g, '\r'));
+      const names = m.call(NAMES, [(m.call(LIBRARY, [1]) << 16) >> 16]);
+      const script = m.call(COMPILE, [g32(CONTEXT), names, h, 1, 0]);
+      if (script) m.call(FREE_SCRIPT, [g32(CONTEXT), script, 0]);
+      m.call(FREE_STRING, [h]);
+      return script !== 0;
     },
   };
   host.director = director;

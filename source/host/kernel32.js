@@ -783,6 +783,7 @@ export function installKernel32(m, host) {
     setErr(0);
     const h = host.newHandle(f);
     if (host.traceFiles) host.log('open ' + path + ' -> ' + h);
+    if (host.fixes) host.fixes.opened(path);
     if (host.onFileOpen) host.onFileOpen(path, h);
     return h;
   };

@@ -84,6 +84,8 @@ const skipState = () => {
 const runCommand = () => {
   const kind = Atomics.load(ctrl, CTRL.LINGO);
   if (!gameRef || busyLingo) return;
+  busyLingo = true;
+  try { gameRef.host.fixes.poll(); } finally { busyLingo = false; }
   const d = gameRef.host.director;
   if (kind && (kind === 1 ? d.idle() : d.ready())) {
     let text = '';

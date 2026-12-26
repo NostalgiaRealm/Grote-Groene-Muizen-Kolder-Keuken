@@ -284,10 +284,13 @@ if (profile.length) {
 } else m.onTrace = (addr, esp, eax, ecx, edx) => console.log(`  trace ${addr.toString(16)} esp=${esp.toString(16)} eax=${eax.toString(16)} ecx=${ecx.toString(16)} edx=${edx.toString(16)} ret=${m.u32[esp >> 2].toString(16)} args=${[1, 2, 3, 4].map((k) => m.u32[(esp + k * 4) >> 2].toString(16)).join(',')}`);
 // --lingo "ms|text;;ms|text": runs Lingo in the player at (or after) these virtual times, when no handler runs
 const lingoJobs = String(opt('lingo', '')).split(';;').filter(Boolean).map((q) => { const k = q.indexOf('|'); return { t: Number(q.slice(0, k)), text: q.slice(k + 1) }; });
-if (lingoJobs.length) {
+host.fixes.strict = true;
+host.fixes.on = !args.includes('--no-fixes');   // --no-fixes: the original Lingo, with its defects
+if (lingoJobs.length || host.fixes.on) {
   const poll = platform.input.poll;
   let busy = false;
   const run = () => {
+    if (!busy) { busy = true; try { if (host.fixes.poll()) console.log(`[${(vt / 1000).toFixed(3)}] fixed ${host.fixes.applied.splice(0).join(', ')}`); } finally { busy = false; } }
     while (!busy && lingoJobs.length && vt >= lingoJobs[0].t && (host.director.idle() || lingoJobs[0].text[0] === '!')) {
       const j = lingoJobs.shift();
       busy = true;

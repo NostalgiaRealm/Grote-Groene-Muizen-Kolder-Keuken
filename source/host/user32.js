@@ -307,6 +307,11 @@ export function installUser32(m, host) {
     const w = { hwnd, inset: exStyle & 0x40 ? 1 : 0, cls, proc: cls.proc, style: style >>> 0, exStyle: exStyle >>> 0, x, y, w: Math.max(0, cx), h: Math.max(0, cy), parent, owner, children: [], visible: false, enabled: !(style & WS_DISABLED), id: child ? hMenu : 0, menu: child ? 0 : hMenu, hInstance: hInst, text: pName ? m.cstr(pName) : '', props: new Map(), extra: new Uint8Array(Math.max(0, cls.wndExtra) + 4), userData: 0, update: null, destroyed: false };
     wins.set(hwnd, w);
     parent.children.unshift(w);
+    // Director's own message box for an error in a script (the third text names the handler or value)
+    if (cname.toLowerCase() === 'static' && (host.scriptErrorOpen === hParent || /^Script error/.test(w.text))) {
+      host.scriptErrorOpen = hParent;
+      if (w.text) { log('SCRIPT ERROR ' + w.text); if (host.onScriptError) host.onScriptError(w.text); }
+    }
     if (host.traceWin) log(`CreateWindowEx ${hwnd.toString(16)} class=${cname} "${w.text}" style=${w.style.toString(16)} ex=${w.exStyle.toString(16)} ${x},${y} ${cx}x${cy} parent=${(hParent >>> 0).toString(16)}`);
     const cs = host.heap.alloc(64);
     writeCreateStruct(cs, w, params, hMenu, pName, pClass);
