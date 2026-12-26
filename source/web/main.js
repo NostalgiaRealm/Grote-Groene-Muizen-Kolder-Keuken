@@ -108,8 +108,8 @@ function draw() {
 
 function tick(t) {
   requestAnimationFrame(tick);
+  pollGamepad(t);                                      // also on the start card and after the end
   if (!running) return;
-  pollGamepad(t);
   if (draw()) fps.pictures++;
   updateOverlays(t);
   // presentation-loop timing (the game's own cadence is independent of this)
@@ -159,6 +159,7 @@ canvas.addEventListener('pointerdown', (e) => {
     if (tap) Atomics.store(ctrl, CTRL.TAP, 1);
     pushInput(1, p.x, p.y);                            // position first: rollover and cursor logic see the pointer arrive
     pushInput(2, p.x, p.y, btn(e));
+    helpText(p.x, p.y);
     activePointer = { id: e.pointerId, button: btn(e), tap };
   }
   if (e.pointerType === 'touch') { touches.add(e.pointerId); if (touches.size >= 3) threeFingers(); }
@@ -251,17 +252,23 @@ function padPointer(x, y) {
   if (nx !== pointerPos.x || ny !== pointerPos.y) { pointerPos = { x: nx, y: ny, inside: true }; pushInput(1, nx, ny); }
   placeVirtualCursor();
 }
+/** The cat basket asks for spoken help that is not on the disc in the kitchen, the level choice and the rooms. */
+async function helpText(x, y) {
+  if (x <= 585 || y < 446 || !/^(MENU1|FIND)/.test(currentMovie)) return;
+  const f = Number(await askWorker('value', 'the frame'));
+  if (currentMovie === 'MENU1' ? f >= 36 && f <= 42 : f > 1) note(currentMovie === 'MENU1' ? T.helpKitchen : T.helpRoom, 7000);
+}
 function padClick([x, y]) {
   if (pad.held) return;
+  helpText(x, y);
   padPointer(x, y);
   pushInput(2, x, y, 0);
   setTimeout(() => pushInput(3, x, y, 0), 120);
 }
 function releasePad() {
   if (pad.held) { pad.held = false; if (running) pushInput(3, pointerPos.x, pointerPos.y, 0); }
-  pad.buttons = [];
 }
-window.addEventListener('gamepaddisconnected', (e) => { if (pad.id === e.gamepad.index) { releasePad(); pad.id = null; } });
+window.addEventListener('gamepaddisconnected', (e) => { if (pad.id === e.gamepad.index) { releasePad(); pad.buttons = []; pad.id = null; } });
 /** Moves the focus in an open panel or overlay card with the D-pad. */
 const focusRoot = () => ['help', 'settings', 'dialog', 'paused', 'start'].map($).find((el) => !el.hidden) || null;
 function moveFocus(root, dx, dy) {
@@ -283,7 +290,7 @@ function pollGamepad(t) {
   for (const p of pads) if (p && p.connected) { gp = p; break; }
   const dt = Math.min(0.05, (t - (pad.lastT || t)) / 1000);
   pad.lastT = t;
-  if (!gp) { if (pad.id !== null) { releasePad(); pad.id = null; } return; }
+  if (!gp) { if (pad.id !== null) { releasePad(); pad.buttons = []; pad.id = null; } return; }
   pad.id = gp.index;
   if (document.hidden || !document.hasFocus()) { releasePad(); return; }
   const dead = (v) => (Math.abs(v) < 0.18 ? 0 : (v - Math.sign(v) * 0.18) / 0.82);
@@ -314,6 +321,7 @@ function pollGamepad(t) {
     pad.held = true;
     pushInput(1, pointerPos.x, pointerPos.y);
     pushInput(2, pointerPos.x, pointerPos.y, 0);
+    helpText(pointerPos.x, pointerPos.y);
   }, () => { if (pad.held) { pad.held = false; pushInput(3, pointerPos.x, pointerPos.y, 0); } });
   edge(1, () => { if (panelOpen()) closePanels(); else if (userPaused) togglePause(); else if (keys && keys.id === 'keyboard') typeKey(8, 8); else if (free && saveList()) listBack(); else if (free) padClick(DOOR); });
   edge(2, () => { if (free) skipPress(); });
@@ -353,6 +361,7 @@ const saveList = () => running && Atomics.load(ctrl, CTRL.NAME) === 2;
 /** Back from the list of saved games to its question: the original's list has no way out. */
 const listBack = () => { if (saveList()) askWorker('run', 'go to frame "loadnl"'); };
 const nameEntry = () => running && Atomics.load(ctrl, CTRL.NAME) === 1;
+const nameLine = document.createElement('output');
 function buildKeys() {
   const add = (box, label, press, cls) => {
     const b = document.createElement('button');
@@ -367,6 +376,7 @@ function buildKeys() {
   };
   for (let d = 1; d <= 9; d++) add($('digits'), String(d), () => typeKey(0x30 + d, 0x30 + d)).setAttribute('aria-label', String(d));
   const kb = $('keyboard');
+  kb.appendChild(nameLine);
   // capitals: the shift key counts for one letter
   const letters = [];
   let upper = false;
@@ -380,19 +390,21 @@ function buildKeys() {
   }
   add(kb, '⌫', () => typeKey(8, 8), 'wide').setAttribute('aria-label', 'Backspace');
   add(kb, ' ', () => typeKey(0x20, 0x20), 'space').dataset.t = 'kbSpace';
+  // the game's own "Echt niet" and OK are behind the keys on a small screen
+  add(kb, ' ', () => { pushInput(1, 270, 285); pushInput(2, 270, 285, 0); setTimeout(() => pushInput(3, 270, 285, 0), 120); }, 'wide').dataset.t = 'kbCancel';
   add(kb, 'OK', () => typeKey(13, 13), 'wide');
 }
 const openKeys = () => (!$('digits').hidden ? $('digits') : !$('keyboard').hidden ? $('keyboard') : null);
 const keySel = (box) => box.querySelector('.sel');
 function moveKey(box, dx, dy) {
-  const list = [...box.children], cur = keySel(box);
+  const list = [...box.querySelectorAll('button')], cur = keySel(box);
   if (!cur) { list[0].classList.add('sel'); return; }
   const r = cur.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
   let best = null, score = Infinity;
   for (const el of list) {
     if (el === cur) continue;
     const q = el.getBoundingClientRect(), ex = q.left + q.width / 2 - x, ey = q.top + q.height / 2 - y;
-    if (ex * dx + ey * dy < 4) continue;
+    if (ex * dx + ey * dy < 4 || (dx && Math.abs(ey) > 12)) continue;   // left and right stay in the row
     const s = Math.abs(ex * dx + ey * dy) + 3 * (Math.abs(ex * dy) + Math.abs(ey * dx));
     if (s < score) { score = s; best = el; }
   }
@@ -423,7 +435,7 @@ function updateOverlays(t) {
   let moved = show(skipBtn, talk && ui.skipButton);
   moved = show($('digits'), keysWanted && currentMovie === 'MOV04XX') || moved;
   if (show($('keyboard'), keysWanted && nameEntry())) moved = true;
-  for (const box of [$('digits'), $('keyboard')]) if (!box.hidden && lastInput === 'pad' && box.id === 'keyboard' && !keySel(box)) box.children[10].classList.add('sel');
+  for (const box of [$('digits'), $('keyboard')]) if (!box.hidden && lastInput === 'pad' && box.id === 'keyboard' && !keySel(box)) box.querySelectorAll('button')[10].classList.add('sel');
   if (lastInput === 'touch') for (const el of document.querySelectorAll('.keys .sel')) el.classList.remove('sel');
   if (moved) placeOverlays();
   fps.frames++;
@@ -708,7 +720,8 @@ function onWorkerMessage(e) {
     case 'net': showNet(msg); break;
     case 'blocks': if (blocksWanted) { blocksWanted(msg.r); blocksWanted = null; } break;
     case 'movie': currentMovie = msg.name; break;
-    case 'missing': { const h = T.helpTexts[/ORG(\d+)\.AIF$/i.exec(msg.name)?.[1]]; if (h) note(h, 7000); break; }
+    case 'name': nameLine.textContent = msg.text || '\u00a0'; break;
+    case 'missing': break;
     case 'film': currentFilm = msg.name; films.push(msg.name); break;
     case 'line': spokenLines.push(msg.file); if (spokenLines.length > 200) spokenLines.shift(); break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
@@ -898,7 +911,7 @@ window.addEventListener('beforeunload', () => { if (worker) worker.terminate(); 
 
 // measurement hook for tools/measure.mjs: presentation-loop frame times over a window
 window.__perf = { start() { perf.samples = []; perf.draws = []; perf.frame0 = ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0; perf.idle0 = ctrl ? Atomics.load(ctrl, 30) : 0; perf.wall0 = ctrl ? Atomics.load(ctrl, 31) : 0; perf.t0 = performance.now(); perf.recording = true; }, stop() { perf.recording = false; return { frameTimes: perf.samples.slice(), drawMs: perf.draws.slice(), gamePresents: (ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0) - perf.frame0, gameThreadBusy: ctrl ? 1 - (Atomics.load(ctrl, 30) - perf.idle0) / Math.max(1, Atomics.load(ctrl, 31) - perf.wall0) : null, seconds: (performance.now() - perf.t0) / 1000 }; }, info: () => ({ canvas: [canvas.width, canvas.height], scene, dpr: window.devicePixelRatio, ui: { ...ui } }) };
-window.__game = { lines: spokenLines, blocks: async () => {
+window.__game = { lines: spokenLines, pointer: () => [pointerPos.x, pointerPos.y], blocks: async () => {
   const r = await new Promise((res) => { blocksWanted = res; Atomics.store(ctrl, CTRL.DEBUG, 1); Atomics.add(ctrl, CTRL.WAKE, 1); Atomics.notify(ctrl, CTRL.WAKE); });
   const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
   return { net: r.net, blocks: await Promise.all(r.blocks.map(async (b) => ({ url: b.url, start: b.start, length: b.bytes.length, sha256: hex(await crypto.subtle.digest('SHA-256', b.bytes)) }))) };

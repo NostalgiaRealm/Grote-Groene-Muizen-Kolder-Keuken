@@ -1,1 +1,14 @@
-Kolder Keuken
+Grote Groene Muizen – Kolder Keuken (1997)
+
+This is the original Dutch CD-ROM from 1997, made by PixelMagic after the book "The Great Green Mouse Disaster" by Martin Waddell and Philippe Dupasquier. The Windows program and the Smacker films were converted to WebAssembly. The games, drawings, voices and music come unchanged from the disc. All speech is Dutch.
+
+How to play
+Choose a level and click an object in the kitchen. There are 19 puzzle games. Win one and you look for the hidden mouse in a room of the hotel. Find all 19 mice to see the final party. The door at the bottom left goes back, the cat basket at the bottom right gives help. Leave the kitchen through the door to save your game under a name.
+
+Different from the disc
+Mistakes that froze games or made them impossible to solve were corrected. In a few places the game asks for spoken help that is not on the disc; a short text appears there now. Pause, skipping, controller support, on-screen keys and these settings were added.
+
+Saved games are kept in this browser or app. Make a backup under Settings, Saved games.
+
+Source and downloads: github.com/NostalgiaRealm/Grote-Groene-Muizen-Kolder-Keuken
+The game remains the property of its original makers. This version is a non-profit fan project.

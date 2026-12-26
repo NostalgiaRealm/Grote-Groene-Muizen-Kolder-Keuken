@@ -2,7 +2,22 @@
 // restarts, may be steered with Lingo (host.director) and never writes the player's saved games.
 const two = (n) => String(n).padStart(2, '0');
 // Speech and effects on the disc that no script plays (docs/hidden-content.md).
-export const UNUSED_SOUNDS = [];
+export const UNUSED_SOUNDS = [
+  'sounds\\g5start.aif', 'sounds\\g19l.aif', 'sounds\\solos\\baritone.aif', 'sounds\\solos\\drums.aif',
+  'sounds\\solos\\guitar.aif', 'sounds\\solos\\guitarr.aif', 'sounds\\solos\\piano.aif', 'sounds\\solos\\pianor.aif',
+  'sounds\\solos\\sax2.aif', 'sounds\\solos\\tenor1.aif', 'sounds\\solos\\tenor2.aif', 'sounds\\solos\\tenor3.aif',
+  'sounds\\solos\\trumpetr.aif', 'sounds\\solos\\vibes.aif', 'fmovies\\roomsnds\\kn1.aif', 'fmovies\\roomsnds\\kn2.aif',
+  'fmovies\\roomsnds\\kn3.aif', 'fmovies\\roomsnds\\kn4.aif', 'fmovies\\roomsnds\\kn5.aif', 'fmovies\\roomsnds\\kn6.aif',
+  'fmovies\\roomsnds\\kn7.aif', 'fmovies\\roomsnds\\kn8.aif', 'fmovies\\roomsnds\\kn9.aif', 'fmovies\\roomsnds\\kn10.aif',
+  'fmovies\\roomsnds\\pu1.aif', 'fmovies\\roomsnds\\pu3.aif', 'fmovies\\roomsnds\\pu4.aif', 'fmovies\\roomsnds\\pu5.aif',
+  'fmovies\\roomsnds\\pu6.aif', 'fmovies\\roomsnds\\pu7.aif', 'fmovies\\roomsnds\\pu8.aif', 'fmovies\\roomsnds\\pu9.aif',
+  'fmovies\\roomsnds\\pu10.aif', 'fmovies\\roomsnds\\att11.aif', 'fmovies\\roomsnds\\att23.aif', 'fmovies\\roomsnds\\att33.aif',
+  'fmovies\\roomsnds\\att41.aif', 'fmovies\\roomsnds\\att43.aif', 'fmovies\\roomsnds\\att53.aif', 'fmovies\\roomsnds\\att62.aif',
+  'fmovies\\roomsnds\\att63.aif', 'fmovies\\roomsnds\\bike.aif', 'fmovies\\roomsnds\\car.aif', 'fmovies\\roomsnds\\plane.aif',
+  'fmovies\\roomsnds\\rocket.aif', 'fmovies\\roomsnds\\gotoroom.aif', 'fmovies\\roomsnds\\fr10.aif', 'fmovies\\roomsnds\\fr11.aif',
+  'fmovies\\roomsnds\\fr12.aif', 'fmovies\\roomsnds\\nw10.aif', 'fmovies\\roomsnds\\pl10.aif', 'fmovies\\roomsnds\\ps2.aif',
+  'fmovies\\roomsnds\\sl2.aif', 'fmovies\\roomsnds\\br7.aif', 'fmovies\\roomsnds\\dr7.aif',
+];
 
 export function createDevTools({ $, texts, ask, restart, close }) {
   const dev = { active: false, english: false, skipRooms: false, level: 1, mice: 0, render };
@@ -51,7 +66,7 @@ export function createDevTools({ $, texts, ask, restart, close }) {
       check(T.devSkipRooms, dev.skipRooms, (v) => { dev.skipRooms = v; ask('run', state()); }),
       check(T.devEnglish, dev.english, (v) => { dev.english = v; restart(); }));
     if (UNUSED_SOUNDS.length) {
-      const [snd, ss] = select(T.devSounds, UNUSED_SOUNDS.length, 1, () => {}, UNUSED_SOUNDS);
+      const [snd, ss] = select(T.devSounds, UNUSED_SOUNDS.length, 1, () => {}, UNUSED_SOUNDS.map((x) => x.split('\\').pop().slice(0, -4)));
       box.append(line(snd, button('▶', () => run(`sound playFile 1, "${UNUSED_SOUNDS[ss.value - 1]}"`))));
     }
   }

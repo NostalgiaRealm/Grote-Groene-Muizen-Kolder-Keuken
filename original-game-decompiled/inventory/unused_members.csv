@@ -1,0 +1,1512 @@
+movie,kind,cast,member_or_frame,name,note
+CREDENG,script,CREDENG,1:1,,on no frame or sprite
+CREDENG,bitmap,CREDENG,1:72,PlayAgainNL,candidate
+CREDENG,script,CREDENG,1:73,,on no frame or sprite
+CREDENG,bitmap,CREDENG,1:77,,candidate
+CREDENG,bitmap,CREDENG,1:93,,candidate
+CREDENG,bitmap,CREDENG,1:95,totaletc.PCT,candidate
+CREDENG,bitmap,CREDENG,1:96,dutch18.PCT,candidate
+CREDENG,bitmap,CREDENG,1:97,screen3.PCT,candidate
+CREDENG,bitmap,CREDENG,1:98,dutch30.PCT,candidate
+CREDENG,bitmap,CREDENG,1:99,screen1.PCT,candidate
+CREDENG,bitmap,CREDENG,1:100,screen3.PCT,candidate
+CREDENG,bitmap,CREDENG,1:102,screen5.PCT,candidate
+CREDENG,bitmap,CREDENG,1:103,screen5.PCT,candidate
+CREDENG,bitmap,CREDENG,1:105,,candidate
+CREDENG,bitmap,CREDENG,1:109,,candidate
+CREDENG,bitmap,CREDENG,1:110,,candidate
+CREDENG,bitmap,CREDENG,1:112,,candidate
+CREDENG,bitmap,CREDENG,1:113,,candidate
+CREDENG,marker,CREDENG,65533,,candidate
+CREDENG,marker,CREDENG,61,Clarin1Loop,candidate
+CREDENG,marker,CREDENG,104,CongasLoop,candidate
+CREDENG,marker,CREDENG,160,BassLoop,candidate
+CREDENG,marker,CREDENG,221,FluteLoop,candidate
+CREDENG,marker,CREDENG,258,Sax1Loop,candidate
+CREDENG,marker,CREDENG,408,Trom1Loop,candidate
+CREDNL,bitmap,CREDNL,1:28,,candidate
+CREDNL,script,CREDNL,1:33,,on no frame or sprite
+CREDNL,script,CREDNL,1:73,,on no frame or sprite
+CREDNL,bitmap,CREDNL,1:77,,candidate
+CREDNL,bitmap,CREDNL,1:93,,candidate
+CREDNL,bitmap,CREDNL,1:99,screen1.PCT,candidate
+CREDNL,bitmap,CREDNL,1:103,screen5.PCT,candidate
+CREDNL,bitmap,CREDNL,1:109,,candidate
+CREDNL,bitmap,CREDNL,1:110,,candidate
+CREDNL,bitmap,CREDNL,1:112,,candidate
+CREDNL,bitmap,CREDNL,1:113,,candidate
+CREDNL,marker,CREDNL,65533,,candidate
+CREDNL,marker,CREDNL,61,Clarin1Loop,candidate
+CREDNL,marker,CREDNL,104,CongasLoop,candidate
+CREDNL,marker,CREDNL,160,BassLoop,candidate
+CREDNL,marker,CREDNL,221,FluteLoop,candidate
+CREDNL,marker,CREDNL,258,Sax1Loop,candidate
+CREDNL,marker,CREDNL,408,Trom1Loop,candidate
+EXIT,script,EXIT,1:120,,on no frame or sprite
+EXIT,marker,EXIT,65533,,candidate
+EXIT,marker,EXIT,56,Clarin1Loop,candidate
+EXIT,marker,EXIT,122,BassLoop,candidate
+EXIT,marker,EXIT,183,FluteLoop,candidate
+EXIT,marker,EXIT,220,Sax1Loop,candidate
+EXIT,marker,EXIT,258,Trump1Loop,candidate
+EXIT,marker,EXIT,369,Trom1Loop,candidate
+EXIT,marker,EXIT,407,CongasLoop,candidate
+EXIT,marker,EXIT,429,loadgame,candidate
+FIND1,script,FIND1,1:24,,on no frame or sprite
+FIND1,script,FIND1,1:85,,on no frame or sprite
+FIND1,bitmap,FIND1,1:100,,candidate
+FIND10,bitmap,FIND10,1:45,,candidate
+FIND10,script,FIND10,1:51,,on no frame or sprite
+FIND10,script,FIND10,1:76,,on no frame or sprite
+FIND10,script,FIND10,1:77,,on no frame or sprite
+FIND11,script,FIND11,1:35,,on no frame or sprite
+FIND11,script,FIND11,1:61,,on no frame or sprite
+FIND11,bitmap,FIND11,1:62,carnew,candidate
+FIND11,sound,FIND11,1:85,Bar.aif,"not in the score, not named"
+FIND12,bitmap,FIND12,1:10,,candidate
+FIND12,bitmap,FIND12,1:53,,candidate
+FIND12,bitmap,FIND12,1:54,,candidate
+FIND12,bitmap,FIND12,1:55,,candidate
+FIND13,bitmap,FIND13,1:7,BARA 5 .01,candidate
+FIND13,bitmap,FIND13,1:32,BARA 5 .03,candidate
+FIND13,bitmap,FIND13,1:33,BARA 5 .05,candidate
+FIND13,bitmap,FIND13,1:34,BARA 5 .07,candidate
+FIND13,bitmap,FIND13,1:35,BARA 5 .09,candidate
+FIND13,bitmap,FIND13,1:42,trumpet,candidate
+FIND13,script,FIND13,1:75,,on no frame or sprite
+FIND13,script,FIND13,1:76,,on no frame or sprite
+FIND14,bitmap,FIND14,1:11,ARA1.B1-97,candidate
+FIND14,bitmap,FIND14,1:54,R1 .01,candidate
+FIND14,bitmap,FIND14,1:79,sax,candidate
+FIND14,bitmap,FIND14,1:80,sax,candidate
+FIND15,bitmap,FIND15,1:77,tromb,candidate
+FIND16,bitmap,FIND16,1:19,"DRA-5 C,G,H .03",candidate
+FIND16,bitmap,FIND16,1:20,"DRA-5 C,G,H .05",candidate
+FIND16,bitmap,FIND16,1:21,"DRA-5 C,G,H .07",candidate
+FIND16,bitmap,FIND16,1:22,"DRA-5 C,G,H .09",candidate
+FIND16,bitmap,FIND16,1:51,dra02.01c,candidate
+FIND16,bitmap,FIND16,1:52,dra01.01f,candidate
+FIND16,bitmap,FIND16,1:53,dra04.01d,candidate
+FIND16,bitmap,FIND16,1:54,dra04.1b,candidate
+FIND18,bitmap,FIND18,1:30,FRA03 iA03,candidate
+FIND18,bitmap,FIND18,1:31,FRA03 iA05,candidate
+FIND18,bitmap,FIND18,1:32,FRA03 iA07,candidate
+FIND18,bitmap,FIND18,1:33,FRA03 iA09,candidate
+FIND18,bitmap,FIND18,1:34,FRA03 iA11,candidate
+FIND18,bitmap,FIND18,1:35,FRA03 iA13,candidate
+FIND18,bitmap,FIND18,1:36,FRA03 iA15,candidate
+FIND18,bitmap,FIND18,1:37,FRA03 iA17,candidate
+FIND18,bitmap,FIND18,1:38,FRA03 iB03,candidate
+FIND18,bitmap,FIND18,1:39,FRA03 iB05,candidate
+FIND18,bitmap,FIND18,1:40,FRA03 iB07,candidate
+FIND18,bitmap,FIND18,1:41,FRA03 iB09,candidate
+FIND18,bitmap,FIND18,1:42,FRA03 iB11,candidate
+FIND18,bitmap,FIND18,1:43,FRA03 iB13,candidate
+FIND18,bitmap,FIND18,1:44,FRA03 iC03,candidate
+FIND18,bitmap,FIND18,1:45,FRA03 iC05,candidate
+FIND18,bitmap,FIND18,1:46,FRA03 iC07,candidate
+FIND18,bitmap,FIND18,1:47,FRA03 iC09,candidate
+FIND18,bitmap,FIND18,1:48,FRA03 iC11,candidate
+FIND18,bitmap,FIND18,1:49,FRA03 iD03,candidate
+FIND18,bitmap,FIND18,1:50,FRA03 iD05,candidate
+FIND18,bitmap,FIND18,1:51,FRA03 iD07,candidate
+FIND18,bitmap,FIND18,1:52,FRA03 iD09,candidate
+FIND18,bitmap,FIND18,1:53,FRA03 iD11,candidate
+FIND18,bitmap,FIND18,1:54,FRA03 iD13,candidate
+FIND18,bitmap,FIND18,1:101,R1 .01,candidate
+FIND18,bitmap,FIND18,1:102,R1 .01,candidate
+FIND18,bitmap,FIND18,1:104,R1 .01,candidate
+FIND19,bitmap,FIND19,1:3,EXA1 B,candidate
+FIND2,bitmap,FIND2,1:66,G2 .23,candidate
+FIND2,bitmap,FIND2,1:67,G2 .24,candidate
+FIND2,bitmap,FIND2,1:68,G2 .25BACKTO3,candidate
+FIND2,bitmap,FIND2,1:69,G2 .26,candidate
+FIND2,bitmap,FIND2,1:70,G2 .27,candidate
+FIND3,bitmap,FIND3,1:6,ms.mad01 (HELD),candidate
+FIND3,script,FIND3,1:63,,on no frame or sprite
+FIND3,script,FIND3,1:67,,on no frame or sprite
+FIND4,bitmap,FIND4,1:34,presents 1,candidate
+FIND4,bitmap,FIND4,1:35,,candidate
+FIND4,bitmap,FIND4,1:38,presents 7,candidate
+FIND4,bitmap,FIND4,1:39,,candidate
+FIND4,bitmap,FIND4,1:41,presents 2,candidate
+FIND4,bitmap,FIND4,1:42,presents 6,candidate
+FIND4,bitmap,FIND4,1:43,presents 3,candidate
+FIND4,bitmap,FIND4,1:44,presents 5,candidate
+FIND4,bitmap,FIND4,1:59,F1 .14,candidate
+FIND4,bitmap,FIND4,1:60,F1 .15,candidate
+FIND4,bitmap,FIND4,1:61,F1 .16,candidate
+FIND4,bitmap,FIND4,1:62,F1 .17,candidate
+FIND4,bitmap,FIND4,1:63,F1 .18,candidate
+FIND4,bitmap,FIND4,1:64,F1 .19,candidate
+FIND4,bitmap,FIND4,1:65,F1 .20,candidate
+FIND4,bitmap,FIND4,1:87,flute,candidate
+FIND5,script,FIND5,1:9,,on no frame or sprite
+FIND5,bitmap,FIND5,1:17,clarin,candidate
+FIND5,bitmap,FIND5,1:18,clarin,candidate
+FIND5,script,FIND5,1:62,,on no frame or sprite
+FIND5,script,FIND5,1:63,,on no frame or sprite
+FIND6,bitmap,FIND6,1:3,RLOB372.TIF,candidate
+FIND6,bitmap,FIND6,1:7,,candidate
+FIND6,bitmap,FIND6,1:8,,candidate
+FIND6,bitmap,FIND6,1:9,,candidate
+FIND6,bitmap,FIND6,1:10,,candidate
+FIND6,bitmap,FIND6,1:12,,candidate
+FIND6,bitmap,FIND6,1:13,,candidate
+FIND6,bitmap,FIND6,1:50,clarin,candidate
+FIND6,bitmap,FIND6,1:51,clarin,candidate
+FIND6,marker,FIND6,95,end,candidate
+FIND7,script,FIND7,1:68,,on no frame or sprite
+FIND8,script,FIND8,1:47,,on no frame or sprite
+FIND8,sound,FIND8,1:67,Slobs.aif,"not in the score, not named"
+FIND8,script,FIND8,1:73,,on no frame or sprite
+MENU1,bitmap,MENU1,1:11,...01,candidate
+MENU1,script,MENU1,1:16,,on no frame or sprite
+MENU1,script,MENU1,1:19,,on no frame or sprite
+MENU1,bitmap,MENU1,1:20,,candidate
+MENU1,bitmap,MENU1,1:22,RBEWAR~1.TIF,candidate
+MENU1,script,MENU1,1:23,,on no frame or sprite
+MENU1,sound,MENU1,1:56,ar7,"not in the score, not named"
+MENU1,bitmap,MENU1,1:64,KNA3B.02,candidate
+MENU1,bitmap,MENU1,1:65,KNA3B.03,candidate
+MENU1,bitmap,MENU1,1:66,KNA3B.04,candidate
+MENU1,bitmap,MENU1,1:67,KNA3B.05,candidate
+MENU1,bitmap,MENU1,1:68,KNA3B.06,candidate
+MENU1,bitmap,MENU1,1:69,KNA3B.07,candidate
+MENU1,bitmap,MENU1,1:102,KNA3D.04,candidate
+MENU1,bitmap,MENU1,1:103,,candidate
+MENU1,bitmap,MENU1,1:104,,candidate
+MENU1,script,MENU1,1:115,,on no frame or sprite
+MENU1,script,MENU1,1:117,,on no frame or sprite
+MENU1,script,MENU1,1:119,,on no frame or sprite
+MENU1,bitmap,MENU1,1:138,RPLATE.TIF,candidate
+MENU1,bitmap,MENU1,1:139,,candidate
+MENU1,bitmap,MENU1,1:140,,candidate
+MENU1,bitmap,MENU1,1:153,Door2,candidate
+MENU1,script,MENU1,1:154,,on no frame or sprite
+MENU1,bitmap,MENU1,1:187,,candidate
+MENU1,bitmap,MENU1,1:218,01MC024.TIF,candidate
+MENU1,bitmap,MENU1,1:219,01MC025.TIF,candidate
+MENU1,bitmap,MENU1,1:220,01MC026.TIF,candidate
+MENU1,bitmap,MENU1,1:221,01MC027.TIF,candidate
+MENU1,bitmap,MENU1,1:222,01MC028.TIF,candidate
+MENU1,bitmap,MENU1,1:223,01MC029.TIF,candidate
+MENU1,bitmap,MENU1,1:226,,candidate
+MENU1,bitmap,MENU1,1:230,,candidate
+MENU1,bitmap,MENU1,1:231,,candidate
+MENU1,bitmap,MENU1,1:232,,candidate
+MENU1,bitmap,MENU1,1:233,,candidate
+MENU1,bitmap,MENU1,1:234,,candidate
+MENU1,bitmap,MENU1,1:235,,candidate
+MENU1,bitmap,MENU1,1:236,,candidate
+MENU1,bitmap,MENU1,1:238,mice1,candidate
+MENU1,bitmap,MENU1,1:239,mice2,candidate
+MENU1,bitmap,MENU1,1:240,mice3,candidate
+MENU1,bitmap,MENU1,1:241,mice4,candidate
+MENU1,bitmap,MENU1,1:242,mice5,candidate
+MENU1,bitmap,MENU1,1:243,mice6,candidate
+MENU1,bitmap,MENU1,1:244,mice7,candidate
+MENU1,bitmap,MENU1,1:245,mice8,candidate
+MENU1,bitmap,MENU1,1:246,mice9,candidate
+MENU1,bitmap,MENU1,1:247,mice10,candidate
+MENU1,bitmap,MENU1,1:248,mice11,candidate
+MENU1,bitmap,MENU1,1:249,mice12,candidate
+MENU1,bitmap,MENU1,1:250,mice13,candidate
+MENU1,bitmap,MENU1,1:251,mice14,candidate
+MENU1,bitmap,MENU1,1:252,mice15,candidate
+MENU1,bitmap,MENU1,1:253,mice16,candidate
+MENU1,bitmap,MENU1,1:254,mice17,candidate
+MENU1,bitmap,MENU1,1:255,mice18,candidate
+MENU1,bitmap,MENU1,1:256,mice19,candidate
+MENU1,sound,MENU1,1:257,g2.wav,"not in the score, not named"
+MENU1,bitmap,MENU1,1:338,,candidate
+MENU1,bitmap,MENU1,1:339,kitchen0010,candidate
+MENU1,bitmap,MENU1,1:340,,candidate
+MENU1,bitmap,MENU1,1:341,,candidate
+MENU1,sound,MENU1,1:342,Kcycle1.aif,"not in the score, not named"
+MENU1,sound,MENU1,1:343,Kcycle2.aif,"not in the score, not named"
+MENU1,script,MENU1,2:16,,on no frame or sprite
+MENU1,script,MENU1,2:25,,on no frame or sprite
+MENU1,script,MENU1,2:28,,on no frame or sprite
+MENU1,marker,MENU1,28,jmpeng,candidate
+MENU1,marker,MENU1,35,jmpnl,candidate
+MENU1,marker,MENU1,507,Mosaics,candidate
+MOV01XX,bitmap,MOV01XX,1:1,orange1,candidate
+MOV01XX,bitmap,MOV01XX,1:2,orange2,candidate
+MOV01XX,bitmap,MOV01XX,1:3,orange3,candidate
+MOV01XX,bitmap,MOV01XX,1:4,orange4,candidate
+MOV01XX,bitmap,MOV01XX,1:5,BGOR172.TIF,candidate
+MOV01XX,bitmap,MOV01XX,1:6,BGOR172.TIF,candidate
+MOV01XX,bitmap,MOV01XX,1:7,BGOR172.TIF,candidate
+MOV01XX,bitmap,MOV01XX,1:8,BGOR172.TIF,candidate
+MOV01XX,bitmap,MOV01XX,1:9,orange1,candidate
+MOV01XX,bitmap,MOV01XX,1:10,orange2,candidate
+MOV01XX,bitmap,MOV01XX,1:11,orange3,candidate
+MOV01XX,bitmap,MOV01XX,1:12,orange4,candidate
+MOV01XX,bitmap,MOV01XX,1:13,orange1,candidate
+MOV01XX,bitmap,MOV01XX,1:14,orange2,candidate
+MOV01XX,bitmap,MOV01XX,1:15,orange3,candidate
+MOV01XX,bitmap,MOV01XX,1:16,orange4,candidate
+MOV01XX,bitmap,MOV01XX,1:17,BGOR172.TIF,candidate
+MOV01XX,script,MOV01XX,1:21,,on no frame or sprite
+MOV01XX,script,MOV01XX,1:34,,on no frame or sprite
+MOV01XX,script,MOV01XX,1:35,,on no frame or sprite
+MOV01XX,script,MOV01XX,1:37,,on no frame or sprite
+MOV01XX,script,MOV01XX,1:40,,on no frame or sprite
+MOV02XX,script,MOV02XX,1:3,,on no frame or sprite
+MOV02XX,bitmap,MOV02XX,1:53,03C0001.TIF,candidate
+MOV02XX,bitmap,MOV02XX,1:76,03MA023.TIF,candidate
+MOV02XX,bitmap,MOV02XX,1:92,04MB015.TIF,candidate
+MOV02XX,bitmap,MOV02XX,1:128,06MD019.TIF,candidate
+MOV02XX,bitmap,MOV02XX,1:129,06MD020.TIF,candidate
+MOV02XX,script,MOV02XX,1:235,,on no frame or sprite
+MOV02XX,bitmap,MOV02XX,1:327,Feet1wst,candidate
+MOV02XX,bitmap,MOV02XX,1:328,Feet3wst,candidate
+MOV02XX,bitmap,MOV02XX,1:329,Feet4wst,candidate
+MOV02XX,bitmap,MOV02XX,1:330,Feet7wst,candidate
+MOV02XX,bitmap,MOV02XX,1:339,Feet1wst,candidate
+MOV02XX,sound,MOV02_CST,2:4,Laugh,"not in the score, not named"
+MOV02XX,marker,MOV02XX,68,scratch,candidate
+MOV02XX,marker,MOV02XX,108,H1,candidate
+MOV02XX,marker,MOV02XX,144,H2,candidate
+MOV02XX,marker,MOV02XX,179,H3,candidate
+MOV02XX,marker,MOV02XX,214,H4,candidate
+MOV02XX,marker,MOV02XX,260,H5,candidate
+MOV02XX,marker,MOV02XX,315,H6,candidate
+MOV02XX,marker,MOV02XX,787,scare1,candidate
+MOV02XX,marker,MOV02XX,869,scare2,candidate
+MOV02XX,marker,MOV02XX,953,scare3,candidate
+MOV02XX,marker,MOV02XX,1039,scare4,candidate
+MOV02XX,marker,MOV02XX,1130,scare5,candidate
+MOV02XX,marker,MOV02XX,1222,scare6,candidate
+MOV03XX,bitmap,MOV03XX,1:12,RBOWLS.TIF,candidate
+MOV03XX,script,MOV03XX,1:17,,on no frame or sprite
+MOV03XX,bitmap,MOV03XX,1:26,01A0001.TIF,candidate
+MOV03XX,bitmap,MOV03XX,1:31,,candidate
+MOV03XX,bitmap,MOV03XX,1:52,Noback.TIF,candidate
+MOV03XX,bitmap,MOV03XX,1:53,back.TIF,candidate
+MOV03XX,bitmap,MOV03XX,1:81,Symbol1,candidate
+MOV03XX,bitmap,MOV03XX,1:82,Symbol2,candidate
+MOV03XX,bitmap,MOV03XX,1:83,Symbol3,candidate
+MOV03XX,bitmap,MOV03XX,1:84,symbol4,candidate
+MOV03XX,bitmap,MOV03XX,1:85,symbol5,candidate
+MOV03XX,script,MOV03XX,1:127,,on no frame or sprite
+MOV03XX,script,MOV03XX,1:132,,on no frame or sprite
+MOV03XX,bitmap,MOV03XX,1:140,symbol5,candidate
+MOV03XX,sound,MOV03_CST,2:3,Alarm,"not in the score, not named"
+MOV03XX,sound,MOV03_CST,2:4,Boing,"not in the score, not named"
+MOV03XX,marker,MOV03XX,5,l1,candidate
+MOV03XX,marker,MOV03XX,8,l2,candidate
+MOV03XX,marker,MOV03XX,18,l3,candidate
+MOV03XX,marker,MOV03XX,33,breakl,candidate
+MOV03XX,marker,MOV03XX,60,breakr,candidate
+MOV03XX,marker,MOV03XX,91,done,candidate
+MOV04XX,script,MOV04XX,1:8,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:14,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:16,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:29,,on no frame or sprite
+MOV04XX,bitmap,MOV04XX,1:30,,candidate
+MOV04XX,bitmap,MOV04XX,1:31,,candidate
+MOV04XX,bitmap,MOV04XX,1:32,,candidate
+MOV04XX,bitmap,MOV04XX,1:33,,candidate
+MOV04XX,bitmap,MOV04XX,1:34,,candidate
+MOV04XX,bitmap,MOV04XX,1:35,,candidate
+MOV04XX,bitmap,MOV04XX,1:36,,candidate
+MOV04XX,bitmap,MOV04XX,1:37,,candidate
+MOV04XX,bitmap,MOV04XX,1:39,,candidate
+MOV04XX,bitmap,MOV04XX,1:40,,candidate
+MOV04XX,bitmap,MOV04XX,1:41,,candidate
+MOV04XX,bitmap,MOV04XX,1:42,1,candidate
+MOV04XX,bitmap,MOV04XX,1:43,2,candidate
+MOV04XX,bitmap,MOV04XX,1:44,3,candidate
+MOV04XX,bitmap,MOV04XX,1:45,4,candidate
+MOV04XX,bitmap,MOV04XX,1:46,5,candidate
+MOV04XX,bitmap,MOV04XX,1:47,6,candidate
+MOV04XX,bitmap,MOV04XX,1:48,7,candidate
+MOV04XX,bitmap,MOV04XX,1:49,8,candidate
+MOV04XX,bitmap,MOV04XX,1:50,9,candidate
+MOV04XX,script,MOV04XX,1:54,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:55,,on no frame or sprite
+MOV04XX,bitmap,MOV04XX,1:67,1-,candidate
+MOV04XX,bitmap,MOV04XX,1:68,2-,candidate
+MOV04XX,bitmap,MOV04XX,1:69,3-,candidate
+MOV04XX,bitmap,MOV04XX,1:70,4-,candidate
+MOV04XX,bitmap,MOV04XX,1:71,5-,candidate
+MOV04XX,bitmap,MOV04XX,1:72,6-,candidate
+MOV04XX,bitmap,MOV04XX,1:73,7-,candidate
+MOV04XX,bitmap,MOV04XX,1:74,8-,candidate
+MOV04XX,bitmap,MOV04XX,1:75,9-,candidate
+MOV04XX,bitmap,MOV04XX,1:76,0-,candidate
+MOV04XX,script,MOV04XX,1:94,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:105,,on no frame or sprite
+MOV04XX,script,MOV04XX,1:106,,on no frame or sprite
+MOV04XX,sound,MOV04_CST,2:5,clap1.aif,"not in the score, not named"
+MOV05XX,bitmap,MOV05XX,1:26,01GH002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:27,01GH002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:46,01XW001.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:47,01XW002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:48,01XW003.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:49,01XW004.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:50,01XW005.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:51,01XW006.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:52,01XW007.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:53,01XW008.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:54,01XW009.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:55,01XW010.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:56,01XW011.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:57,01XW012.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:58,01XW013.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:59,01XW014.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:64,3,candidate
+MOV05XX,bitmap,MOV05XX,1:65,4,candidate
+MOV05XX,bitmap,MOV05XX,1:66,5,candidate
+MOV05XX,bitmap,MOV05XX,1:67,6,candidate
+MOV05XX,bitmap,MOV05XX,1:68,7,candidate
+MOV05XX,bitmap,MOV05XX,1:69,8,candidate
+MOV05XX,bitmap,MOV05XX,1:70,9,candidate
+MOV05XX,bitmap,MOV05XX,1:77,01S0001.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:78,01S0002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:79,01S0003.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:80,01S0004.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:98,01W0014.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:99,01XS001.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:100,01XS002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:101,01XS003.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:102,01XS004.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:103,01XT001.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:104,01XT002.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:105,01XT003.TIF,candidate
+MOV05XX,bitmap,MOV05XX,1:106,01XT004.TIF,candidate
+MOV05XX,sound,MOV05_CST,2:5,Hit,"not in the score, not named"
+MOV05XX,sound,MOV05_CST,2:6,Liquid,"not in the score, not named"
+MOV06XX,bitmap,MOV06XX,1:1,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:2,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:3,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:4,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:5,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:6,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:7,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:8,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:9,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:10,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:11,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:17,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:18,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,1:25,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:1,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:2,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:3,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:4,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:5,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:6,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:7,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:8,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:9,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:10,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:11,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:12,02C0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:13,02C0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:14,02C0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:15,02C0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:16,02C0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:17,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:18,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:19,02C0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:20,02C0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:21,02C0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:22,02C0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:23,02C0023.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:24,02C0024.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:25,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:26,02C0026.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:27,02C0027.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:28,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:29,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:30,02C0030.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:31,02C0031.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:32,02C0032.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:33,02C0033.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:34,02C0034.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:35,02C0035.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:36,02C0036.TIF,candidate
+MOV06XX,bitmap,MOV06XX,3:38,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:1,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:2,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:3,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:4,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:5,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:6,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:7,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:8,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:9,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:10,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:11,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:12,02C0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:13,02C0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:14,02C0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:15,02C0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:16,02C0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:17,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:18,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:19,02C0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:20,02C0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:21,02C0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:22,02C0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:23,02C0023.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:24,02C0024.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:25,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:26,02C0026.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:27,02C0027.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:28,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:29,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:30,02C0030.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:31,02C0031.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:32,02C0032.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:33,02C0033.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:34,02C0034.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:35,02C0035.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:36,02C0036.TIF,candidate
+MOV06XX,bitmap,MOV06XX,4:38,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:1,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:2,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:3,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:4,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:5,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:6,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:7,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:8,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:9,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:10,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:11,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:12,02C0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:13,02C0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:14,02C0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:15,02C0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:16,02C0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:17,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:18,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:19,02C0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:20,02C0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:21,02C0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:22,02C0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:23,02C0023.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:24,02C0024.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:25,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:26,02C0026.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:27,02C0027.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:28,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:29,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:30,02C0030.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:31,02C0031.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:32,02C0032.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:33,02C0033.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:34,02C0034.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:35,02C0035.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:36,02C0036.TIF,candidate
+MOV06XX,bitmap,MOV06XX,7:38,02C0029.TIF,candidate
+MOV06XX,script,MOV06XX,8:3,L1 cake script,on no frame or sprite
+MOV06XX,bitmap,MOV06XX,8:12,01B0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:13,01E0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:14,01E0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:15,01E0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:16,01E0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:19,01E0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:20,01E0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:21,01E0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:22,01E0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:23,01E0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:24,01E0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:26,01E0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:27,01E0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:28,01E0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:29,01E0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:30,01E0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:31,01E0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:32,01E0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:33,01E0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:34,01E0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:35,01E0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:36,01E0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:37,01E0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:38,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:39,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:40,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:41,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:42,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:43,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:44,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:45,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:46,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:47,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:48,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:49,02C0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:50,02C0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:51,02C0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:52,02C0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:53,02C0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:54,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:55,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:56,02C0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:57,02C0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:58,02C0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:59,02C0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:60,02C0023.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:61,02C0024.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:62,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:63,02C0026.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:64,02C0027.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:65,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:66,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:67,02C0030.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:68,02C0033.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:69,02C0034.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:70,02C0035.TIF,candidate
+MOV06XX,bitmap,MOV06XX,8:71,02C0036.TIF,candidate
+MOV06XX,script,MOV06XX,8:80,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:81,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:82,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:83,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:84,,on no frame or sprite
+MOV06XX,bitmap,MOV06XX,8:86,cake0050,candidate
+MOV06XX,bitmap,MOV06XX,8:87,,candidate
+MOV06XX,script,MOV06XX,8:88,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:89,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:90,,on no frame or sprite
+MOV06XX,script,MOV06XX,8:91,level 1 setup ,on no frame or sprite
+MOV06XX,bitmap,MOV06XX,8:95,,candidate
+MOV06XX,bitmap,MOV06XX,8:98,,candidate
+MOV06XX,bitmap,MOV06XX,8:99,,candidate
+MOV06XX,bitmap,MOV06XX,9:1,02C0001.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:2,02C0002.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:3,02C0003.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:4,02C0004.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:5,02C0005.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:6,02C0006.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:7,02C0007.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:8,02C0008.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:9,02C0009.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:10,02C0010.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:11,02C0011.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:12,02C0012.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:13,02C0013.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:14,02C0014.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:15,02C0015.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:16,02C0016.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:17,02C0017.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:18,02C0018.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:19,02C0019.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:20,02C0020.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:21,02C0021.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:22,02C0022.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:23,02C0023.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:24,02C0024.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:25,02C0025.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:26,02C0026.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:27,02C0027.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:28,02C0028.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:29,02C0029.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:30,02C0030.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:31,02C0031.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:32,02C0032.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:33,02C0033.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:34,02C0034.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:35,02C0035.TIF,candidate
+MOV06XX,bitmap,MOV06XX,9:36,02C0036.TIF,candidate
+MOV06XX,marker,MOV06XX,6,level2,candidate
+MOV06XX,marker,MOV06XX,10,level3,candidate
+MOV06XX,marker,MOV06XX,17,level1,candidate
+MOV07XX,bitmap,MOV07XX,1:215,,candidate
+MOV07XX,bitmap,MOV07XX,1:216,,candidate
+MOV07XX,bitmap,MOV07XX,1:244,1dot,candidate
+MOV07XX,bitmap,MOV07XX,1:250,7dot,candidate
+MOV07XX,bitmap,MOV07XX,1:251,8dot,candidate
+MOV07XX,bitmap,MOV07XX,1:252,9dot,candidate
+MOV07XX,bitmap,MOV07XX,1:253,10dot,candidate
+MOV07XX,bitmap,MOV07XX,1:254,11dot,candidate
+MOV07XX,bitmap,MOV07XX,1:255,12dot,candidate
+MOV07XX,script,MOV07XX,2:6,,on no frame or sprite
+MOV07XX,script,MOV07XX,2:8,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:163,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:168,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:177,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:183,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:187,,on no frame or sprite
+MOV08XX,bitmap,MOV08XX,1:211,,candidate
+MOV08XX,script,MOV08XX,1:212,,on no frame or sprite
+MOV08XX,script,MOV08XX,1:215,,on no frame or sprite
+MOV08XX,bitmap,MOV08XX,1:235,Colour1,candidate
+MOV08XX,bitmap,MOV08XX,1:236,Colour2,candidate
+MOV08XX,bitmap,MOV08XX,1:237,Colour3,candidate
+MOV08XX,bitmap,MOV08XX,1:238,Colour4,candidate
+MOV08XX,sound,MOV08_CST,2:14,win.aif,"not in the score, not named"
+MOV08XX,marker,MOV08XX,210,PotsSwining,candidate
+MOV08XX,marker,MOV08XX,250,PotsCrash,candidate
+MOV08XX,marker,MOV08XX,280,PotsUpToPegs,candidate
+MOV09XX,bitmap,MOV09XX,1:31,l11,candidate
+MOV09XX,bitmap,MOV09XX,1:32,l12,candidate
+MOV09XX,bitmap,MOV09XX,1:33,l13,candidate
+MOV09XX,bitmap,MOV09XX,1:34,l14,candidate
+MOV09XX,bitmap,MOV09XX,1:35,l21,candidate
+MOV09XX,bitmap,MOV09XX,1:36,l22,candidate
+MOV09XX,bitmap,MOV09XX,1:37,l23,candidate
+MOV09XX,bitmap,MOV09XX,1:38,l24,candidate
+MOV09XX,bitmap,MOV09XX,1:39,l31,candidate
+MOV09XX,bitmap,MOV09XX,1:40,l32,candidate
+MOV09XX,bitmap,MOV09XX,1:41,l33,candidate
+MOV09XX,bitmap,MOV09XX,1:42,l34,candidate
+MOV09XX,script,MOV09XX,1:74,,on no frame or sprite
+MOV09XX,script,MOV09XX,1:80,,on no frame or sprite
+MOV09XX,script,MOV09XX,1:87,,on no frame or sprite
+MOV09XX,script,MOV09XX,1:107,,on no frame or sprite
+MOV09XX,script,MOV09XX,1:108,,on no frame or sprite
+MOV09XX,script,MOV09XX,1:110,,on no frame or sprite
+MOV09XX,sound,MOV09_CST,2:4,Gong,"not in the score, not named"
+MOV09XX,marker,MOV09XX,1,setup1,candidate
+MOV09XX,marker,MOV09XX,2,level1,candidate
+MOV10XX,bitmap,MOV10XX,1:3,ver1,candidate
+MOV10XX,bitmap,MOV10XX,1:4,ver2,candidate
+MOV10XX,bitmap,MOV10XX,1:5,ver3,candidate
+MOV10XX,bitmap,MOV10XX,1:6,hor1,candidate
+MOV10XX,bitmap,MOV10XX,1:7,hor2,candidate
+MOV10XX,bitmap,MOV10XX,1:8,hor3,candidate
+MOV10XX,bitmap,MOV10XX,1:50,01M0001.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:51,01M0002.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:52,01M0003.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:53,01M0004.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:54,01M0005.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:57,01M0008.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:58,01M0009.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:59,01M0010.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:60,01M0011.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:61,01M0012.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:62,01M0013.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:63,01M0014.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:64,01M0015.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:65,01M0016.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:66,01M0017.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:67,01M0018.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:68,01M0019.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:69,01M0020.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:70,01M0021.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:71,01M0022.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:72,01M0023.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:73,01M0024.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:74,01M0025.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:75,01M0026.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:76,01M0027.TIF,candidate
+MOV10XX,bitmap,MOV10XX,1:77,01M0028.TIF,candidate
+MOV10XX,marker,MOV10XX,2,l1,candidate
+MOV10XX,marker,MOV10XX,5,l2,candidate
+MOV10XX,marker,MOV10XX,9,l3,candidate
+MOV11XX,bitmap,MOV11XX,1:17,Bowl,candidate
+MOV11XX,bitmap,MOV11XX,1:18,cream1.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:30,01C0010.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:44,02L0008.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:48,03A0001.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:58,03Z0006.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:59,03Z0007.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:60,04B0001.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:70,04YO007.TIF,candidate
+MOV11XX,bitmap,MOV11XX,1:113,Leeks1,candidate
+MOV11XX,bitmap,MOV11XX,1:118,Sausages1,candidate
+MOV11XX,bitmap,MOV11XX,1:121,Cabbage1,candidate
+MOV11XX,bitmap,MOV11XX,1:123,orange,candidate
+MOV11XX,bitmap,MOV11XX,1:131,Ham2,candidate
+MOV11XX,bitmap,MOV11XX,1:132,ketchup2,candidate
+MOV11XX,bitmap,MOV11XX,1:133,Leeks2,candidate
+MOV11XX,bitmap,MOV11XX,1:134,Butter2,candidate
+MOV11XX,bitmap,MOV11XX,1:135,Pickles2,candidate
+MOV11XX,bitmap,MOV11XX,1:136,Vinegar2,candidate
+MOV11XX,bitmap,MOV11XX,1:137,Chicken2,candidate
+MOV11XX,bitmap,MOV11XX,1:138,Sausages2,candidate
+MOV11XX,bitmap,MOV11XX,1:139,Yoghurt2,candidate
+MOV11XX,bitmap,MOV11XX,1:140,Carrots2,candidate
+MOV11XX,bitmap,MOV11XX,1:141,Cabbage2,candidate
+MOV11XX,bitmap,MOV11XX,1:142,jug2,candidate
+MOV11XX,bitmap,MOV11XX,1:143,orange2,candidate
+MOV11XX,script,MOV11XX,2:3,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:4,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:5,empty channel script,on no frame or sprite
+MOV11XX,script,MOV11XX,2:6,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:7,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:8,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:9,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:10,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:11,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:12,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:13,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:14,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:16,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:17,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:18,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:19,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:20,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:21,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:22,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:23,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:24,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:25,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:26,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:27,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:28,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:29,,on no frame or sprite
+MOV11XX,script,MOV11XX,2:31,,on no frame or sprite
+MOV11XX,bitmap,MOV11XX,3:1,cream2,candidate
+MOV11XX,bitmap,MOV11XX,3:3,03HC001.TIF,candidate
+MOV11XX,bitmap,MOV11XX,3:4,03HC001.TIF,candidate
+MOV11XX,bitmap,MOV11XX,3:5,03HC001.TIF,candidate
+MOV11XX,script,MOV11XX,3:6,,on no frame or sprite
+MOV12XX,script,MOV12XX,1:2,,on no frame or sprite
+MOV12XX,script,MOV12XX,1:3,,on no frame or sprite
+MOV12XX,bitmap,MOV12XX,1:7,mov12l0216,candidate
+MOV12XX,bitmap,MOV12XX,1:9,mov12l0216,candidate
+MOV12XX,bitmap,MOV12XX,1:11,mov12l0216,candidate
+MOV12XX,bitmap,MOV12XX,1:13,mov12l0190,candidate
+MOV12XX,bitmap,MOV12XX,1:15,mov12l0190,candidate
+MOV12XX,bitmap,MOV12XX,1:103,r1MC002.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:112,r1MB001.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:125,r1MC001.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:126,r1MC002.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:130,r1MC006.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:131,r1MC007.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:132,r1MC008.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:133,r1MC009.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:137,r1MC011.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:141,02MB001.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:142,02MB002.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:143,02MB003.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:155,03MB004.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:156,03MB005.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:157,03MB006.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:158,03MB007.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:159,03MB008.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:162,01MC012.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:163,02MC001.TIF,candidate
+MOV12XX,bitmap,MOV12XX,1:164,r1MC003.TIF,candidate
+MOV12XX,marker,MOV12XX,1,setup,candidate
+MOV12XX,marker,MOV12XX,12,"Mice A,B,C Idle loop",candidate
+MOV12XX,marker,MOV12XX,64,"Mice A, B, C in happy loop",candidate
+MOV12XX,marker,MOV12XX,103,Mice sad,candidate
+MOV13XX,script,MOV13XX,1:4,,on no frame or sprite
+MOV13XX,script,MOV13XX,1:6,,on no frame or sprite
+MOV13XX,script,MOV13XX,1:15,,on no frame or sprite
+MOV13XX,bitmap,MOV13XX,1:45,01B0005.TIF,candidate
+MOV13XX,bitmap,MOV13XX,1:46,01B0006.TIF,candidate
+MOV13XX,bitmap,MOV13XX,1:47,01B0007.TIF,candidate
+MOV13XX,bitmap,MOV13XX,1:48,01B0008.TIF,candidate
+MOV13XX,bitmap,MOV13XX,1:49,01B0009.TIF,candidate
+MOV13XX,script,MOV13XX,1:56,restore script,on no frame or sprite
+MOV13XX,script,MOV13XX,1:58,,on no frame or sprite
+MOV13XX,script,MOV13XX,1:65,,on no frame or sprite
+MOV14XX,script,MOV14XX,1:7,,on no frame or sprite
+MOV14XX,bitmap,MOV14XX,1:14,,candidate
+MOV14XX,bitmap,MOV14XX,1:17,,candidate
+MOV14XX,bitmap,MOV14XX,1:23,,candidate
+MOV14XX,script,MOV14XX,1:26,,on no frame or sprite
+MOV14XX,script,MOV14XX,1:30,,on no frame or sprite
+MOV14XX,script,MOV14XX,1:33,,on no frame or sprite
+MOV14XX,bitmap,MOV14XX,1:62,Small,candidate
+MOV14XX,bitmap,MOV14XX,1:65,Level2-C,candidate
+MOV14XX,bitmap,MOV14XX,1:72,level3-B,candidate
+MOV14XX,bitmap,MOV14XX,1:74,level3-d,candidate
+MOV14XX,marker,MOV14XX,3,setup,candidate
+MOV15XX,bitmap,MOV15XX,1:8,AS03003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:9,AS03004.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:49,Ducksect.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:50,Ducksect.TIF,candidate
+MOV15XX,script,MOV15XX,1:55,,on no frame or sprite
+MOV15XX,bitmap,MOV15XX,1:109,AS03003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:128,19,candidate
+MOV15XX,bitmap,MOV15XX,1:130,21,candidate
+MOV15XX,bitmap,MOV15XX,1:132,23,candidate
+MOV15XX,bitmap,MOV15XX,1:133,24,candidate
+MOV15XX,script,MOV15XX,1:163,,on no frame or sprite
+MOV15XX,bitmap,MOV15XX,1:187,AS02003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:188,d1,candidate
+MOV15XX,bitmap,MOV15XX,1:189,d2,candidate
+MOV15XX,bitmap,MOV15XX,1:190,d3,candidate
+MOV15XX,bitmap,MOV15XX,1:191,d4,candidate
+MOV15XX,bitmap,MOV15XX,1:192,d5,candidate
+MOV15XX,bitmap,MOV15XX,1:193,d6,candidate
+MOV15XX,bitmap,MOV15XX,1:194,d7,candidate
+MOV15XX,bitmap,MOV15XX,1:195,d8,candidate
+MOV15XX,bitmap,MOV15XX,1:196,d9,candidate
+MOV15XX,bitmap,MOV15XX,1:197,d10,candidate
+MOV15XX,bitmap,MOV15XX,1:198,d11,candidate
+MOV15XX,bitmap,MOV15XX,1:199,d12,candidate
+MOV15XX,bitmap,MOV15XX,1:200,d13,candidate
+MOV15XX,bitmap,MOV15XX,1:201,d14,candidate
+MOV15XX,bitmap,MOV15XX,1:202,d15,candidate
+MOV15XX,bitmap,MOV15XX,1:203,d16,candidate
+MOV15XX,bitmap,MOV15XX,1:204,d17,candidate
+MOV15XX,bitmap,MOV15XX,1:205,d18,candidate
+MOV15XX,bitmap,MOV15XX,1:206,d19,candidate
+MOV15XX,bitmap,MOV15XX,1:207,d20,candidate
+MOV15XX,bitmap,MOV15XX,1:208,d21,candidate
+MOV15XX,bitmap,MOV15XX,1:209,d22,candidate
+MOV15XX,bitmap,MOV15XX,1:210,d23,candidate
+MOV15XX,bitmap,MOV15XX,1:211,d24,candidate
+MOV15XX,bitmap,MOV15XX,1:212,d25,candidate
+MOV15XX,bitmap,MOV15XX,1:253,AS06003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:254,c1,candidate
+MOV15XX,bitmap,MOV15XX,1:255,c2,candidate
+MOV15XX,bitmap,MOV15XX,1:256,c3,candidate
+MOV15XX,bitmap,MOV15XX,1:257,c4,candidate
+MOV15XX,bitmap,MOV15XX,1:258,c5,candidate
+MOV15XX,bitmap,MOV15XX,1:259,c6,candidate
+MOV15XX,bitmap,MOV15XX,1:260,c7,candidate
+MOV15XX,bitmap,MOV15XX,1:261,c8,candidate
+MOV15XX,bitmap,MOV15XX,1:262,c9,candidate
+MOV15XX,bitmap,MOV15XX,1:263,c10,candidate
+MOV15XX,bitmap,MOV15XX,1:264,c11,candidate
+MOV15XX,bitmap,MOV15XX,1:265,c12,candidate
+MOV15XX,bitmap,MOV15XX,1:266,c13,candidate
+MOV15XX,bitmap,MOV15XX,1:267,c14,candidate
+MOV15XX,bitmap,MOV15XX,1:268,c15,candidate
+MOV15XX,bitmap,MOV15XX,1:269,c16,candidate
+MOV15XX,bitmap,MOV15XX,1:270,c17,candidate
+MOV15XX,bitmap,MOV15XX,1:271,c18,candidate
+MOV15XX,bitmap,MOV15XX,1:272,c19,candidate
+MOV15XX,bitmap,MOV15XX,1:273,c20,candidate
+MOV15XX,bitmap,MOV15XX,1:274,c21,candidate
+MOV15XX,bitmap,MOV15XX,1:275,c22,candidate
+MOV15XX,bitmap,MOV15XX,1:276,c23,candidate
+MOV15XX,bitmap,MOV15XX,1:277,c24,candidate
+MOV15XX,bitmap,MOV15XX,1:278,c25,candidate
+MOV15XX,bitmap,MOV15XX,1:319,AS07003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:320,s1,candidate
+MOV15XX,bitmap,MOV15XX,1:321,s2,candidate
+MOV15XX,bitmap,MOV15XX,1:322,s3,candidate
+MOV15XX,bitmap,MOV15XX,1:323,s4,candidate
+MOV15XX,bitmap,MOV15XX,1:324,s5,candidate
+MOV15XX,bitmap,MOV15XX,1:325,s6,candidate
+MOV15XX,bitmap,MOV15XX,1:326,s7,candidate
+MOV15XX,bitmap,MOV15XX,1:327,s8,candidate
+MOV15XX,bitmap,MOV15XX,1:328,s9,candidate
+MOV15XX,bitmap,MOV15XX,1:329,s10,candidate
+MOV15XX,bitmap,MOV15XX,1:330,s12,candidate
+MOV15XX,bitmap,MOV15XX,1:331,s13,candidate
+MOV15XX,bitmap,MOV15XX,1:332,s14,candidate
+MOV15XX,bitmap,MOV15XX,1:333,s15,candidate
+MOV15XX,bitmap,MOV15XX,1:334,s16,candidate
+MOV15XX,bitmap,MOV15XX,1:335,s17,candidate
+MOV15XX,bitmap,MOV15XX,1:336,s18,candidate
+MOV15XX,bitmap,MOV15XX,1:337,s19,candidate
+MOV15XX,bitmap,MOV15XX,1:338,s20,candidate
+MOV15XX,bitmap,MOV15XX,1:339,s21,candidate
+MOV15XX,bitmap,MOV15XX,1:340,s22,candidate
+MOV15XX,bitmap,MOV15XX,1:341,s23,candidate
+MOV15XX,bitmap,MOV15XX,1:342,s24,candidate
+MOV15XX,bitmap,MOV15XX,1:343,s25,candidate
+MOV15XX,bitmap,MOV15XX,1:344,AS07003b,candidate
+MOV15XX,bitmap,MOV15XX,1:397,AS08003.TIF,candidate
+MOV15XX,bitmap,MOV15XX,1:398,m1,candidate
+MOV15XX,bitmap,MOV15XX,1:399,m2,candidate
+MOV15XX,bitmap,MOV15XX,1:400,m3,candidate
+MOV15XX,bitmap,MOV15XX,1:401,m4,candidate
+MOV15XX,bitmap,MOV15XX,1:402,m5,candidate
+MOV15XX,bitmap,MOV15XX,1:403,m6,candidate
+MOV15XX,bitmap,MOV15XX,1:404,m7,candidate
+MOV15XX,bitmap,MOV15XX,1:405,m8,candidate
+MOV15XX,bitmap,MOV15XX,1:406,m9,candidate
+MOV15XX,bitmap,MOV15XX,1:407,m10,candidate
+MOV15XX,bitmap,MOV15XX,1:408,m11,candidate
+MOV15XX,bitmap,MOV15XX,1:409,m12,candidate
+MOV15XX,bitmap,MOV15XX,1:410,m13,candidate
+MOV15XX,bitmap,MOV15XX,1:411,m14,candidate
+MOV15XX,bitmap,MOV15XX,1:412,m15,candidate
+MOV15XX,bitmap,MOV15XX,1:413,m16,candidate
+MOV15XX,bitmap,MOV15XX,1:414,m17,candidate
+MOV15XX,bitmap,MOV15XX,1:415,m18,candidate
+MOV15XX,bitmap,MOV15XX,1:416,m19,candidate
+MOV15XX,bitmap,MOV15XX,1:417,m19,candidate
+MOV15XX,bitmap,MOV15XX,1:418,m20,candidate
+MOV15XX,bitmap,MOV15XX,1:419,m21,candidate
+MOV15XX,bitmap,MOV15XX,1:420,m22,candidate
+MOV15XX,bitmap,MOV15XX,1:421,m23,candidate
+MOV15XX,bitmap,MOV15XX,1:422,m24,candidate
+MOV15XX,sound,MOV15_CST,2:9,Forestlp,"not in the score, not named"
+MOV16XX,bitmap,MOV16XX,1:28,,candidate
+MOV16XX,sound,MOV16XX,1:54,Select15,"not in the score, not named"
+MOV16XX,bitmap,MOV16XX,1:80,01M0012.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:81,01M0013.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:82,01M0014.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:83,01M0015.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:84,01M0016.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:85,01M0017.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:86,01M0033.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:87,01M0034.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:88,01M0035.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:89,01M0036.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:91,,candidate
+MOV16XX,bitmap,MOV16XX,1:101,,candidate
+MOV16XX,bitmap,MOV16XX,1:119,16_1001.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:120,16_1002.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:121,16_1003.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:122,16_1004.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:123,16_1005.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:124,16_1006.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:125,16_1007.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:126,16_1008.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:127,16_1009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:128,16_1010.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:151,01M0001.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:152,01M0002.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:153,01M0003.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:154,01M0004.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:155,01M0005.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:156,01M0006.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:157,01M0007.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:158,01M0001.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:161,01M0009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:162,01M0010.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:163,01M0011.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:164,01M0012.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:165,01M0013.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:166,01M0014.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:167,01M0015.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:168,01M0016.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:169,01M0011.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:170,01M0010.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:171,01M0009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:181,reverse1.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:182,reverse2.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:183,reverse3.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:184,reverse4.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:185,reverse5.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:186,reverse6.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:187,reverse7.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:188,reverse8.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:189,reverse2.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:190,reverse1.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:201,01M0009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:202,01M0010.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:203,01M0011.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:204,01M0022.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:205,01M0023.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:206,16_1001.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:207,16_1002.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:208,16_1003.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:209,16_1004.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:210,16_1005.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:211,16_1006.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:212,16_1005.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:213,16_1006.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:214,16_1007.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:215,16_1008.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:216,16_1009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:217,01M0010.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:218,01M0009.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:221,01M0029.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:222,01M0030.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:223,01M0031.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:224,01M0032.TIF,candidate
+MOV16XX,bitmap,MOV16XX,1:248,,candidate
+MOV17XX,bitmap,MOV17XX,1:3,,candidate
+MOV17XX,bitmap,MOV17XX,1:4,,candidate
+MOV17XX,bitmap,MOV17XX,1:5,,candidate
+MOV17XX,bitmap,MOV17XX,1:6,,candidate
+MOV17XX,bitmap,MOV17XX,1:7,,candidate
+MOV17XX,bitmap,MOV17XX,1:9,,candidate
+MOV17XX,bitmap,MOV17XX,1:10,,candidate
+MOV17XX,bitmap,MOV17XX,1:11,,candidate
+MOV17XX,bitmap,MOV17XX,1:12,,candidate
+MOV17XX,bitmap,MOV17XX,1:13,,candidate
+MOV17XX,bitmap,MOV17XX,1:14,,candidate
+MOV17XX,bitmap,MOV17XX,1:15,,candidate
+MOV17XX,bitmap,MOV17XX,1:16,,candidate
+MOV17XX,bitmap,MOV17XX,1:17,,candidate
+MOV17XX,bitmap,MOV17XX,1:18,,candidate
+MOV17XX,bitmap,MOV17XX,1:19,,candidate
+MOV17XX,script,MOV17XX,2:3,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:4,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:5,,on no frame or sprite
+MOV17XX,bitmap,MOV17XX,2:8,marker,candidate
+MOV17XX,script,MOV17XX,2:11,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:12,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:13,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:14,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:15,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:16,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:17,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:32,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:42,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:45,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:48,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:49,,on no frame or sprite
+MOV17XX,bitmap,MOV17XX,2:52,01IB001.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:53,01IB002.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:54,01IB003.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:55,01IB004.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:56,01IB005.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:57,01IB006.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:58,01IB007.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:59,01IB008.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:60,01IB009.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:61,01IB010.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:62,01IB011.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:64,01IB001.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:65,01IB002.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:66,01IB003.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:67,01IB004.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:68,01IB005.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:69,01IB006.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:70,01IB007.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:71,01IB008.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:72,01IB009.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:73,01IB010.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:74,01IB011.TIF,candidate
+MOV17XX,bitmap,MOV17XX,2:79,marker,candidate
+MOV17XX,bitmap,MOV17XX,2:80,marker,candidate
+MOV17XX,bitmap,MOV17XX,2:81,marker,candidate
+MOV17XX,bitmap,MOV17XX,2:82,marker,candidate
+MOV17XX,bitmap,MOV17XX,2:83,marker,candidate
+MOV17XX,bitmap,MOV17XX,2:84,marker,candidate
+MOV17XX,script,MOV17XX,2:98,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:101,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:118,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:119,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:120,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:121,,on no frame or sprite
+MOV17XX,bitmap,MOV17XX,2:128,,candidate
+MOV17XX,script,MOV17XX,2:129,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:130,,on no frame or sprite
+MOV17XX,bitmap,MOV17XX,2:132,1,candidate
+MOV17XX,bitmap,MOV17XX,2:133,2,candidate
+MOV17XX,bitmap,MOV17XX,2:134,3,candidate
+MOV17XX,bitmap,MOV17XX,2:135,4,candidate
+MOV17XX,bitmap,MOV17XX,2:136,5,candidate
+MOV17XX,bitmap,MOV17XX,2:137,6,candidate
+MOV17XX,bitmap,MOV17XX,2:138,7,candidate
+MOV17XX,bitmap,MOV17XX,2:139,8,candidate
+MOV17XX,bitmap,MOV17XX,2:140,9,candidate
+MOV17XX,bitmap,MOV17XX,2:141,0,candidate
+MOV17XX,script,MOV17XX,2:166,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:187,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:188,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:189,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:191,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:193,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:194,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:195,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:197,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:198,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:202,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:205,,on no frame or sprite
+MOV17XX,script,MOV17XX,2:206,,on no frame or sprite
+MOV17XX,bitmap,MOV17XX,3:3,,candidate
+MOV17XX,bitmap,MOV17XX,3:4,,candidate
+MOV17XX,bitmap,MOV17XX,3:5,,candidate
+MOV17XX,bitmap,MOV17XX,3:6,,candidate
+MOV17XX,bitmap,MOV17XX,3:7,,candidate
+MOV17XX,bitmap,MOV17XX,3:8,,candidate
+MOV17XX,bitmap,MOV17XX,3:9,,candidate
+MOV17XX,bitmap,MOV17XX,3:10,,candidate
+MOV17XX,bitmap,MOV17XX,3:11,,candidate
+MOV17XX,bitmap,MOV17XX,3:12,,candidate
+MOV17XX,bitmap,MOV17XX,3:13,,candidate
+MOV17XX,bitmap,MOV17XX,3:14,,candidate
+MOV17XX,bitmap,MOV17XX,3:16,,candidate
+MOV17XX,bitmap,MOV17XX,3:17,,candidate
+MOV17XX,bitmap,MOV17XX,3:18,,candidate
+MOV17XX,bitmap,MOV17XX,3:19,,candidate
+MOV17XX,bitmap,MOV17XX,4:3,,candidate
+MOV17XX,bitmap,MOV17XX,4:4,,candidate
+MOV17XX,bitmap,MOV17XX,4:5,,candidate
+MOV17XX,bitmap,MOV17XX,4:6,,candidate
+MOV17XX,bitmap,MOV17XX,4:7,,candidate
+MOV17XX,bitmap,MOV17XX,4:8,,candidate
+MOV17XX,bitmap,MOV17XX,4:9,,candidate
+MOV17XX,bitmap,MOV17XX,4:10,,candidate
+MOV17XX,bitmap,MOV17XX,4:11,,candidate
+MOV17XX,bitmap,MOV17XX,4:12,,candidate
+MOV17XX,bitmap,MOV17XX,4:13,,candidate
+MOV17XX,bitmap,MOV17XX,4:14,,candidate
+MOV17XX,bitmap,MOV17XX,4:16,,candidate
+MOV17XX,bitmap,MOV17XX,4:17,,candidate
+MOV17XX,bitmap,MOV17XX,4:18,,candidate
+MOV17XX,bitmap,MOV17XX,4:19,,candidate
+MOV17XX,bitmap,MOV17XX,5:3,,candidate
+MOV17XX,bitmap,MOV17XX,5:4,,candidate
+MOV17XX,bitmap,MOV17XX,5:5,,candidate
+MOV17XX,bitmap,MOV17XX,5:6,,candidate
+MOV17XX,bitmap,MOV17XX,5:7,,candidate
+MOV17XX,bitmap,MOV17XX,5:8,,candidate
+MOV17XX,bitmap,MOV17XX,5:9,,candidate
+MOV17XX,bitmap,MOV17XX,5:10,,candidate
+MOV17XX,bitmap,MOV17XX,5:11,,candidate
+MOV17XX,bitmap,MOV17XX,5:12,,candidate
+MOV17XX,bitmap,MOV17XX,5:13,,candidate
+MOV17XX,bitmap,MOV17XX,5:14,,candidate
+MOV17XX,bitmap,MOV17XX,5:16,,candidate
+MOV17XX,bitmap,MOV17XX,5:17,,candidate
+MOV17XX,bitmap,MOV17XX,5:18,,candidate
+MOV17XX,bitmap,MOV17XX,5:19,,candidate
+MOV17XX,bitmap,MOV17XX,6:3,,candidate
+MOV17XX,bitmap,MOV17XX,6:4,,candidate
+MOV17XX,bitmap,MOV17XX,6:5,,candidate
+MOV17XX,bitmap,MOV17XX,6:6,,candidate
+MOV17XX,bitmap,MOV17XX,6:7,,candidate
+MOV17XX,bitmap,MOV17XX,6:8,,candidate
+MOV17XX,bitmap,MOV17XX,6:9,,candidate
+MOV17XX,bitmap,MOV17XX,6:10,,candidate
+MOV17XX,bitmap,MOV17XX,6:11,,candidate
+MOV17XX,bitmap,MOV17XX,6:12,,candidate
+MOV17XX,bitmap,MOV17XX,6:13,,candidate
+MOV17XX,bitmap,MOV17XX,6:14,,candidate
+MOV17XX,bitmap,MOV17XX,6:16,,candidate
+MOV17XX,bitmap,MOV17XX,6:17,,candidate
+MOV17XX,bitmap,MOV17XX,6:18,,candidate
+MOV17XX,bitmap,MOV17XX,6:19,,candidate
+MOV17XX,bitmap,MOV17XX,7:3,,candidate
+MOV17XX,bitmap,MOV17XX,7:4,,candidate
+MOV17XX,bitmap,MOV17XX,7:5,,candidate
+MOV17XX,bitmap,MOV17XX,7:6,,candidate
+MOV17XX,bitmap,MOV17XX,7:7,,candidate
+MOV17XX,bitmap,MOV17XX,7:8,,candidate
+MOV17XX,bitmap,MOV17XX,7:9,,candidate
+MOV17XX,bitmap,MOV17XX,7:10,,candidate
+MOV17XX,bitmap,MOV17XX,7:11,,candidate
+MOV17XX,bitmap,MOV17XX,7:12,,candidate
+MOV17XX,bitmap,MOV17XX,7:13,,candidate
+MOV17XX,bitmap,MOV17XX,7:14,,candidate
+MOV17XX,bitmap,MOV17XX,7:16,,candidate
+MOV17XX,bitmap,MOV17XX,7:17,,candidate
+MOV17XX,bitmap,MOV17XX,7:18,,candidate
+MOV17XX,bitmap,MOV17XX,7:19,,candidate
+MOV17XX,bitmap,MOV17XX,8:3,,candidate
+MOV17XX,bitmap,MOV17XX,8:4,,candidate
+MOV17XX,bitmap,MOV17XX,8:5,,candidate
+MOV17XX,bitmap,MOV17XX,8:6,,candidate
+MOV17XX,bitmap,MOV17XX,8:7,,candidate
+MOV17XX,bitmap,MOV17XX,8:8,,candidate
+MOV17XX,bitmap,MOV17XX,8:9,,candidate
+MOV17XX,bitmap,MOV17XX,8:10,,candidate
+MOV17XX,bitmap,MOV17XX,8:11,,candidate
+MOV17XX,bitmap,MOV17XX,8:12,,candidate
+MOV17XX,bitmap,MOV17XX,8:13,,candidate
+MOV17XX,bitmap,MOV17XX,8:14,,candidate
+MOV17XX,bitmap,MOV17XX,8:16,,candidate
+MOV17XX,bitmap,MOV17XX,8:17,,candidate
+MOV17XX,bitmap,MOV17XX,8:18,,candidate
+MOV17XX,bitmap,MOV17XX,8:19,,candidate
+MOV17XX,bitmap,MOV17XX,9:3,,candidate
+MOV17XX,bitmap,MOV17XX,9:4,,candidate
+MOV17XX,bitmap,MOV17XX,9:5,,candidate
+MOV17XX,bitmap,MOV17XX,9:6,,candidate
+MOV17XX,bitmap,MOV17XX,9:7,,candidate
+MOV17XX,bitmap,MOV17XX,9:8,,candidate
+MOV17XX,bitmap,MOV17XX,9:9,,candidate
+MOV17XX,bitmap,MOV17XX,9:10,,candidate
+MOV17XX,bitmap,MOV17XX,9:11,,candidate
+MOV17XX,bitmap,MOV17XX,9:12,,candidate
+MOV17XX,bitmap,MOV17XX,9:13,,candidate
+MOV17XX,bitmap,MOV17XX,9:14,,candidate
+MOV17XX,bitmap,MOV17XX,9:16,,candidate
+MOV17XX,bitmap,MOV17XX,9:17,,candidate
+MOV17XX,bitmap,MOV17XX,9:18,,candidate
+MOV17XX,bitmap,MOV17XX,9:19,,candidate
+MOV17XX,bitmap,MOV17XX,10:3,,candidate
+MOV17XX,bitmap,MOV17XX,10:4,,candidate
+MOV17XX,bitmap,MOV17XX,10:5,,candidate
+MOV17XX,bitmap,MOV17XX,10:6,,candidate
+MOV17XX,bitmap,MOV17XX,10:7,,candidate
+MOV17XX,bitmap,MOV17XX,10:8,,candidate
+MOV17XX,bitmap,MOV17XX,10:9,,candidate
+MOV17XX,bitmap,MOV17XX,10:10,,candidate
+MOV17XX,bitmap,MOV17XX,10:11,,candidate
+MOV17XX,bitmap,MOV17XX,10:12,,candidate
+MOV17XX,bitmap,MOV17XX,10:13,,candidate
+MOV17XX,bitmap,MOV17XX,10:14,,candidate
+MOV17XX,bitmap,MOV17XX,10:16,,candidate
+MOV17XX,bitmap,MOV17XX,10:17,,candidate
+MOV17XX,bitmap,MOV17XX,10:18,,candidate
+MOV17XX,bitmap,MOV17XX,10:19,,candidate
+MOV17XX,bitmap,MOV17XX,11:3,,candidate
+MOV17XX,bitmap,MOV17XX,11:4,,candidate
+MOV17XX,bitmap,MOV17XX,11:5,,candidate
+MOV17XX,bitmap,MOV17XX,11:6,,candidate
+MOV17XX,bitmap,MOV17XX,11:7,,candidate
+MOV17XX,bitmap,MOV17XX,11:8,,candidate
+MOV17XX,bitmap,MOV17XX,11:9,,candidate
+MOV17XX,bitmap,MOV17XX,11:10,,candidate
+MOV17XX,bitmap,MOV17XX,11:11,,candidate
+MOV17XX,bitmap,MOV17XX,11:12,,candidate
+MOV17XX,bitmap,MOV17XX,11:13,,candidate
+MOV17XX,bitmap,MOV17XX,11:14,,candidate
+MOV17XX,bitmap,MOV17XX,11:16,,candidate
+MOV17XX,bitmap,MOV17XX,11:17,,candidate
+MOV17XX,bitmap,MOV17XX,11:18,,candidate
+MOV17XX,bitmap,MOV17XX,11:19,,candidate
+MOV17XX,bitmap,MOV17XX,12:3,,candidate
+MOV17XX,bitmap,MOV17XX,12:4,,candidate
+MOV17XX,bitmap,MOV17XX,12:5,,candidate
+MOV17XX,bitmap,MOV17XX,12:6,,candidate
+MOV17XX,bitmap,MOV17XX,12:7,,candidate
+MOV17XX,bitmap,MOV17XX,12:8,,candidate
+MOV17XX,bitmap,MOV17XX,12:9,,candidate
+MOV17XX,bitmap,MOV17XX,12:10,,candidate
+MOV17XX,bitmap,MOV17XX,12:11,,candidate
+MOV17XX,bitmap,MOV17XX,12:12,,candidate
+MOV17XX,bitmap,MOV17XX,12:13,,candidate
+MOV17XX,bitmap,MOV17XX,12:14,,candidate
+MOV17XX,bitmap,MOV17XX,12:16,,candidate
+MOV17XX,bitmap,MOV17XX,12:17,,candidate
+MOV17XX,bitmap,MOV17XX,12:18,,candidate
+MOV17XX,bitmap,MOV17XX,12:19,,candidate
+MOV17XX,bitmap,MOV17XX,13:3,,candidate
+MOV17XX,bitmap,MOV17XX,13:4,,candidate
+MOV17XX,bitmap,MOV17XX,13:5,,candidate
+MOV17XX,bitmap,MOV17XX,13:6,,candidate
+MOV17XX,bitmap,MOV17XX,13:7,,candidate
+MOV17XX,bitmap,MOV17XX,13:8,,candidate
+MOV17XX,bitmap,MOV17XX,13:9,,candidate
+MOV17XX,bitmap,MOV17XX,13:10,,candidate
+MOV17XX,bitmap,MOV17XX,13:11,,candidate
+MOV17XX,bitmap,MOV17XX,13:12,,candidate
+MOV17XX,bitmap,MOV17XX,13:13,,candidate
+MOV17XX,bitmap,MOV17XX,13:14,,candidate
+MOV17XX,bitmap,MOV17XX,13:16,,candidate
+MOV17XX,bitmap,MOV17XX,13:17,,candidate
+MOV17XX,bitmap,MOV17XX,13:18,,candidate
+MOV17XX,bitmap,MOV17XX,13:19,,candidate
+MOV17XX,bitmap,MOV17XX,14:3,,candidate
+MOV17XX,bitmap,MOV17XX,14:4,,candidate
+MOV17XX,bitmap,MOV17XX,14:5,,candidate
+MOV17XX,bitmap,MOV17XX,14:6,,candidate
+MOV17XX,bitmap,MOV17XX,14:7,,candidate
+MOV17XX,bitmap,MOV17XX,14:8,,candidate
+MOV17XX,bitmap,MOV17XX,14:9,,candidate
+MOV17XX,bitmap,MOV17XX,14:10,,candidate
+MOV17XX,bitmap,MOV17XX,14:11,,candidate
+MOV17XX,bitmap,MOV17XX,14:12,,candidate
+MOV17XX,bitmap,MOV17XX,14:13,,candidate
+MOV17XX,bitmap,MOV17XX,14:14,,candidate
+MOV17XX,bitmap,MOV17XX,14:16,,candidate
+MOV17XX,bitmap,MOV17XX,14:17,,candidate
+MOV17XX,bitmap,MOV17XX,14:18,,candidate
+MOV17XX,bitmap,MOV17XX,14:19,,candidate
+MOV17XX,bitmap,MOV17XX,15:3,,candidate
+MOV17XX,bitmap,MOV17XX,15:4,,candidate
+MOV17XX,bitmap,MOV17XX,15:5,,candidate
+MOV17XX,bitmap,MOV17XX,15:6,,candidate
+MOV17XX,bitmap,MOV17XX,15:7,,candidate
+MOV17XX,bitmap,MOV17XX,15:8,,candidate
+MOV17XX,bitmap,MOV17XX,15:9,,candidate
+MOV17XX,bitmap,MOV17XX,15:10,,candidate
+MOV17XX,bitmap,MOV17XX,15:11,,candidate
+MOV17XX,bitmap,MOV17XX,15:12,,candidate
+MOV17XX,bitmap,MOV17XX,15:13,,candidate
+MOV17XX,bitmap,MOV17XX,15:14,,candidate
+MOV17XX,bitmap,MOV17XX,15:16,,candidate
+MOV17XX,bitmap,MOV17XX,15:17,,candidate
+MOV17XX,bitmap,MOV17XX,15:18,,candidate
+MOV17XX,bitmap,MOV17XX,15:19,,candidate
+MOV17XX,bitmap,MOV17XX,16:3,,candidate
+MOV17XX,bitmap,MOV17XX,16:4,,candidate
+MOV17XX,bitmap,MOV17XX,16:5,,candidate
+MOV17XX,bitmap,MOV17XX,16:6,,candidate
+MOV17XX,bitmap,MOV17XX,16:7,,candidate
+MOV17XX,bitmap,MOV17XX,16:8,,candidate
+MOV17XX,bitmap,MOV17XX,16:9,,candidate
+MOV17XX,bitmap,MOV17XX,16:10,,candidate
+MOV17XX,bitmap,MOV17XX,16:11,,candidate
+MOV17XX,bitmap,MOV17XX,16:12,,candidate
+MOV17XX,bitmap,MOV17XX,16:13,,candidate
+MOV17XX,bitmap,MOV17XX,16:14,,candidate
+MOV17XX,bitmap,MOV17XX,16:16,,candidate
+MOV17XX,bitmap,MOV17XX,16:17,,candidate
+MOV17XX,bitmap,MOV17XX,16:18,,candidate
+MOV17XX,bitmap,MOV17XX,16:19,,candidate
+MOV17XX,bitmap,MOV17XX,17:3,,candidate
+MOV17XX,bitmap,MOV17XX,17:4,,candidate
+MOV17XX,bitmap,MOV17XX,17:5,,candidate
+MOV17XX,bitmap,MOV17XX,17:6,,candidate
+MOV17XX,bitmap,MOV17XX,17:7,,candidate
+MOV17XX,bitmap,MOV17XX,17:8,,candidate
+MOV17XX,bitmap,MOV17XX,17:9,,candidate
+MOV17XX,bitmap,MOV17XX,17:10,,candidate
+MOV17XX,bitmap,MOV17XX,17:11,,candidate
+MOV17XX,bitmap,MOV17XX,17:12,,candidate
+MOV17XX,bitmap,MOV17XX,17:13,,candidate
+MOV17XX,bitmap,MOV17XX,17:14,,candidate
+MOV17XX,bitmap,MOV17XX,17:16,,candidate
+MOV17XX,bitmap,MOV17XX,17:17,,candidate
+MOV17XX,bitmap,MOV17XX,17:18,,candidate
+MOV17XX,bitmap,MOV17XX,17:19,,candidate
+MOV17XX,bitmap,MOV17XX,18:3,,candidate
+MOV17XX,bitmap,MOV17XX,18:4,,candidate
+MOV17XX,bitmap,MOV17XX,18:5,,candidate
+MOV17XX,bitmap,MOV17XX,18:6,,candidate
+MOV17XX,bitmap,MOV17XX,18:7,,candidate
+MOV17XX,bitmap,MOV17XX,18:8,,candidate
+MOV17XX,bitmap,MOV17XX,18:9,,candidate
+MOV17XX,bitmap,MOV17XX,18:10,,candidate
+MOV17XX,bitmap,MOV17XX,18:11,,candidate
+MOV17XX,bitmap,MOV17XX,18:12,,candidate
+MOV17XX,bitmap,MOV17XX,18:13,,candidate
+MOV17XX,bitmap,MOV17XX,18:14,,candidate
+MOV17XX,bitmap,MOV17XX,18:16,,candidate
+MOV17XX,bitmap,MOV17XX,18:17,,candidate
+MOV17XX,bitmap,MOV17XX,18:18,,candidate
+MOV17XX,bitmap,MOV17XX,18:19,,candidate
+MOV17XX,bitmap,MOV17XX,19:3,,candidate
+MOV17XX,bitmap,MOV17XX,19:4,,candidate
+MOV17XX,bitmap,MOV17XX,19:5,,candidate
+MOV17XX,bitmap,MOV17XX,19:6,,candidate
+MOV17XX,bitmap,MOV17XX,19:7,,candidate
+MOV17XX,bitmap,MOV17XX,19:8,,candidate
+MOV17XX,bitmap,MOV17XX,19:9,,candidate
+MOV17XX,bitmap,MOV17XX,19:10,,candidate
+MOV17XX,bitmap,MOV17XX,19:11,,candidate
+MOV17XX,bitmap,MOV17XX,19:12,,candidate
+MOV17XX,bitmap,MOV17XX,19:13,,candidate
+MOV17XX,bitmap,MOV17XX,19:14,,candidate
+MOV17XX,bitmap,MOV17XX,19:16,,candidate
+MOV17XX,bitmap,MOV17XX,19:17,,candidate
+MOV17XX,bitmap,MOV17XX,19:18,,candidate
+MOV17XX,bitmap,MOV17XX,19:19,,candidate
+MOV17XX,bitmap,MOV17XX,20:3,,candidate
+MOV17XX,bitmap,MOV17XX,20:4,,candidate
+MOV17XX,bitmap,MOV17XX,20:5,,candidate
+MOV17XX,bitmap,MOV17XX,20:6,,candidate
+MOV17XX,bitmap,MOV17XX,20:7,,candidate
+MOV17XX,bitmap,MOV17XX,20:8,,candidate
+MOV17XX,bitmap,MOV17XX,20:9,,candidate
+MOV17XX,bitmap,MOV17XX,20:10,,candidate
+MOV17XX,bitmap,MOV17XX,20:11,,candidate
+MOV17XX,bitmap,MOV17XX,20:12,,candidate
+MOV17XX,bitmap,MOV17XX,20:13,,candidate
+MOV17XX,bitmap,MOV17XX,20:14,,candidate
+MOV17XX,bitmap,MOV17XX,20:16,,candidate
+MOV17XX,bitmap,MOV17XX,20:17,,candidate
+MOV17XX,bitmap,MOV17XX,20:18,,candidate
+MOV17XX,bitmap,MOV17XX,20:19,,candidate
+MOV17XX,bitmap,MOV17XX,21:3,,candidate
+MOV17XX,bitmap,MOV17XX,21:4,,candidate
+MOV17XX,bitmap,MOV17XX,21:5,,candidate
+MOV17XX,bitmap,MOV17XX,21:6,,candidate
+MOV17XX,bitmap,MOV17XX,21:7,,candidate
+MOV17XX,bitmap,MOV17XX,21:8,,candidate
+MOV17XX,bitmap,MOV17XX,21:9,,candidate
+MOV17XX,bitmap,MOV17XX,21:10,,candidate
+MOV17XX,bitmap,MOV17XX,21:11,,candidate
+MOV17XX,bitmap,MOV17XX,21:12,,candidate
+MOV17XX,bitmap,MOV17XX,21:13,,candidate
+MOV17XX,bitmap,MOV17XX,21:14,,candidate
+MOV17XX,bitmap,MOV17XX,21:16,,candidate
+MOV17XX,bitmap,MOV17XX,21:17,,candidate
+MOV17XX,bitmap,MOV17XX,21:18,,candidate
+MOV17XX,bitmap,MOV17XX,21:19,,candidate
+MOV17XX,bitmap,MOV17XX,22:3,,candidate
+MOV17XX,bitmap,MOV17XX,22:4,,candidate
+MOV17XX,bitmap,MOV17XX,22:5,,candidate
+MOV17XX,bitmap,MOV17XX,22:6,,candidate
+MOV17XX,bitmap,MOV17XX,22:7,,candidate
+MOV17XX,bitmap,MOV17XX,22:8,,candidate
+MOV17XX,bitmap,MOV17XX,22:9,,candidate
+MOV17XX,bitmap,MOV17XX,22:10,,candidate
+MOV17XX,bitmap,MOV17XX,22:11,,candidate
+MOV17XX,bitmap,MOV17XX,22:12,,candidate
+MOV17XX,bitmap,MOV17XX,22:13,,candidate
+MOV17XX,bitmap,MOV17XX,22:14,,candidate
+MOV17XX,bitmap,MOV17XX,22:16,,candidate
+MOV17XX,bitmap,MOV17XX,22:17,,candidate
+MOV17XX,bitmap,MOV17XX,22:18,,candidate
+MOV17XX,bitmap,MOV17XX,22:19,,candidate
+MOV17XX,bitmap,MOV17XX,23:3,,candidate
+MOV17XX,bitmap,MOV17XX,23:4,,candidate
+MOV17XX,bitmap,MOV17XX,23:5,,candidate
+MOV17XX,bitmap,MOV17XX,23:6,,candidate
+MOV17XX,bitmap,MOV17XX,23:7,,candidate
+MOV17XX,bitmap,MOV17XX,23:8,,candidate
+MOV17XX,bitmap,MOV17XX,23:9,,candidate
+MOV17XX,bitmap,MOV17XX,23:10,,candidate
+MOV17XX,bitmap,MOV17XX,23:11,,candidate
+MOV17XX,bitmap,MOV17XX,23:12,,candidate
+MOV17XX,bitmap,MOV17XX,23:13,,candidate
+MOV17XX,bitmap,MOV17XX,23:14,,candidate
+MOV17XX,bitmap,MOV17XX,23:16,,candidate
+MOV17XX,bitmap,MOV17XX,23:17,,candidate
+MOV17XX,bitmap,MOV17XX,23:18,,candidate
+MOV17XX,bitmap,MOV17XX,23:19,,candidate
+MOV17XX,bitmap,MOV17XX,24:3,,candidate
+MOV17XX,bitmap,MOV17XX,24:4,,candidate
+MOV17XX,bitmap,MOV17XX,24:5,,candidate
+MOV17XX,bitmap,MOV17XX,24:6,,candidate
+MOV17XX,bitmap,MOV17XX,24:7,,candidate
+MOV17XX,bitmap,MOV17XX,24:8,,candidate
+MOV17XX,bitmap,MOV17XX,24:9,,candidate
+MOV17XX,bitmap,MOV17XX,24:10,,candidate
+MOV17XX,bitmap,MOV17XX,24:11,,candidate
+MOV17XX,bitmap,MOV17XX,24:12,,candidate
+MOV17XX,bitmap,MOV17XX,24:13,,candidate
+MOV17XX,bitmap,MOV17XX,24:14,,candidate
+MOV17XX,bitmap,MOV17XX,24:16,,candidate
+MOV17XX,bitmap,MOV17XX,24:17,,candidate
+MOV17XX,bitmap,MOV17XX,24:18,,candidate
+MOV17XX,bitmap,MOV17XX,24:19,,candidate
+MOV17XX,bitmap,MOV17XX,25:3,,candidate
+MOV17XX,bitmap,MOV17XX,25:4,,candidate
+MOV17XX,bitmap,MOV17XX,25:5,,candidate
+MOV17XX,bitmap,MOV17XX,25:6,,candidate
+MOV17XX,bitmap,MOV17XX,25:7,,candidate
+MOV17XX,bitmap,MOV17XX,25:8,,candidate
+MOV17XX,bitmap,MOV17XX,25:9,,candidate
+MOV17XX,bitmap,MOV17XX,25:10,,candidate
+MOV17XX,bitmap,MOV17XX,25:11,,candidate
+MOV17XX,bitmap,MOV17XX,25:12,,candidate
+MOV17XX,bitmap,MOV17XX,25:13,,candidate
+MOV17XX,bitmap,MOV17XX,25:14,,candidate
+MOV17XX,bitmap,MOV17XX,25:16,,candidate
+MOV17XX,bitmap,MOV17XX,25:17,,candidate
+MOV17XX,bitmap,MOV17XX,25:18,,candidate
+MOV17XX,bitmap,MOV17XX,25:19,,candidate
+MOV17XX,bitmap,MOV17XX,26:3,,candidate
+MOV17XX,bitmap,MOV17XX,26:4,,candidate
+MOV17XX,bitmap,MOV17XX,26:5,,candidate
+MOV17XX,bitmap,MOV17XX,26:6,,candidate
+MOV17XX,bitmap,MOV17XX,26:7,,candidate
+MOV17XX,bitmap,MOV17XX,26:8,,candidate
+MOV17XX,bitmap,MOV17XX,26:9,,candidate
+MOV17XX,bitmap,MOV17XX,26:10,,candidate
+MOV17XX,bitmap,MOV17XX,26:11,,candidate
+MOV17XX,bitmap,MOV17XX,26:12,,candidate
+MOV17XX,bitmap,MOV17XX,26:13,,candidate
+MOV17XX,bitmap,MOV17XX,26:14,,candidate
+MOV17XX,bitmap,MOV17XX,26:16,,candidate
+MOV17XX,bitmap,MOV17XX,26:17,,candidate
+MOV17XX,bitmap,MOV17XX,26:18,,candidate
+MOV17XX,bitmap,MOV17XX,26:19,,candidate
+MOV17XX,marker,MOV17XX,62,I win,candidate
+MOV17XX,marker,MOV17XX,67,You win,candidate
+MOV18XX,bitmap,MOV18XX,1:31,,candidate
+MOV18XX,bitmap,MOV18XX,1:32,,candidate
+MOV19XX,bitmap,MOV19XX,1:50,catshps,candidate
+MOV19XX,bitmap,MOV19XX,1:52,Duckshps,candidate
+MOV19XX,bitmap,MOV19XX,1:54,Pigshps,candidate
+MOV19XX,bitmap,MOV19XX,1:56,dogshps,candidate
+MOV19XX,bitmap,MOV19XX,1:58,henshps,candidate
+MOV19XX,bitmap,MOV19XX,1:60,rabbitshps,candidate
+MOV19XX,bitmap,MOV19XX,1:62,s13,candidate
+MOV19XX,bitmap,MOV19XX,1:63,s12,candidate
+MOV19XX,bitmap,MOV19XX,1:67,s22,candidate
+MOV19XX,bitmap,MOV19XX,1:75,s43,candidate
+MOV19XX,bitmap,MOV19XX,1:76,s44,candidate
+MOV19XX,bitmap,MOV19XX,1:79,s53,candidate
+MOV19XX,bitmap,MOV19XX,1:86,s72,candidate
+MOV19XX,bitmap,MOV19XX,1:88,s74,candidate
+MOV19XX,bitmap,MOV19XX,1:90,s82,candidate
+MOV19XX,bitmap,MOV19XX,1:94,s92,candidate
+MOV19XX,bitmap,MOV19XX,1:96,s94,candidate
+MOV19XX,sound,MOV19_CST,2:4,Cat1,"not in the score, not named"
+MOV19XX,sound,MOV19_CST,2:5,Pig2,"not in the score, not named"
+MOV19XX,sound,MOV19_CST,2:7,Dog2,"not in the score, not named"
+MOV19XX,sound,MOV19_CST,2:8,Hen2,"not in the score, not named"
+MOV19XX,marker,MOV19XX,2,setup,candidate
+MOV19XX,marker,MOV19XX,7,done1,candidate
+MOV19XX,marker,MOV19XX,14,done2,candidate
+MOV19XX,marker,MOV19XX,22,done3,candidate
+MOV19XX,marker,MOV19XX,32,done4,candidate
+MOV19XX,marker,MOV19XX,44,done5,candidate
+MOV19XX,marker,MOV19XX,56,done6,candidate

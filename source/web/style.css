@@ -69,6 +69,8 @@ button.primary:disabled { opacity: .5; cursor: default; }
 .keys button.sel { background: var(--accent); color: #000; }
 #digits button { min-width: 44px; min-height: 44px; font-size: 22px; }
 #keyboard { left: 50%; transform: translateX(-50%); width: min(620px, 100% - 12px); grid-template-columns: repeat(10, 1fr); }
+#keyboard output { grid-column: 1 / -1; height: 30px; background: #fff; color: #000; border-radius: 6px; font: 18px/30px Arial, sans-serif; padding: 0 10px; white-space: nowrap; overflow: hidden; text-align: left; }
+@media (max-height: 420px) { #keyboard { gap: 4px; } #keyboard button { min-height: 44px; } }
 #keyboard .wide { grid-column: span 2; }
 #keyboard .space { grid-column: span 4; }
 #fps { position: absolute; left: max(8px, env(safe-area-inset-left)); top: max(8px, env(safe-area-inset-top)); z-index: 4; font: 12px ui-monospace, monospace; background: rgba(0, 0, 0, .6); color: #cfe; padding: 2px 6px; border-radius: 5px; pointer-events: none; }

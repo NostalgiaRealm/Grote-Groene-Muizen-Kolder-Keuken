@@ -76,7 +76,7 @@ try {
   const typed = await p.value('field "username"');
   check('the name is typed', typed === NAME, typed);
   await p.shot('9-name');
-  await p.click(362, 285);
+  if (touch) await p.page.locator('#keyboard button').filter({ hasText: /^OK$/ }).tap(); else await p.click(362, 285);
   await movie('CRED', 30000); await frame((f) => f > 90, 60000); await p.shot('10-credits');
   await p.click(320, 240);
   await p.page.waitForFunction(() => !document.getElementById('start').hidden, null, { timeout: 60000 });

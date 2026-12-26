@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // The game on a web host with a request limit (docs/hosting.md, shared rule web-host-request-limits.md).
 // A local proxy in front of tools/serve.mjs answers 429 (or 503) to everything past --limit requests
-// in --window seconds. The game has to start, reach the menu, change to GM05, skip a line and go back
-// to the menu, with every cached file piece byte for byte the release file. Simulated limit only:
+// in --window seconds. The game has to start, reach the kitchen, open game 7, skip its speech, go back and
+// save, with every cached file piece byte for byte the release file. Simulated limit only:
 // never run this against the live site.
 //   node tools/check-rate-limit.mjs [--limit 12] [--window 10] [--retry-after 0] [--status 429]
 //                                   [--refuse-once] [--browser chromium] [--json out.json]
@@ -80,45 +80,39 @@ try {
   await page.goto(`http://127.0.0.1:${PORT}/?debug`);
   await page.waitForFunction(() => crossOriginIsolated && !document.getElementById('play').disabled, null, { timeout: 120000 });
   await page.click('#play');
-  const film = await until((s) => s.film === 1 && s.movie === 'MAIN', 180000);
-  check('the logo film starts', film, `${T()} s`);
-  await page.keyboard.press('KeyE');
-  await until((s) => s.movie === 'INTRO', 120000);
-  await sleep(1500);
-  await page.keyboard.press('KeyE');
-  const menu = await until((s) => s.movie === 'MENU' && s.talk === 1, 180000);
-  check('the menu starts (RedCat talks)', menu, `${T()} s`);
-  mark('menu');
-  for (let k = 0; k < 2; k++) { await until((s) => s.talk === 1, 15000); await page.keyboard.press('KeyE'); await sleep(700); }
-  await until((s) => s.talk === 0, 15000);
-  await sleep(1000);
-  if (refuseOnce) refuseAll = true;
+  const film = await until((s) => s.film === 1, 180000);
+  check('the first film starts', film, `${T()} s`);
+  const val = (e) => page.evaluate((x) => __game.value(x), e);
+  const frame = async (n, ms) => { const end = Date.now() + ms; while (Date.now() < end) { if (Number(await val('the frame')) === n) return true; await sleep(200); } return false; };
   const box = await page.locator('#screen').boundingBox();
   const info = await page.evaluate(() => __perf.info());
-  const at = (x, y) => ({ x: box.x + (info.scene.x + x * info.scene.w / 640) * box.width / info.canvas[0], y: box.y + (info.scene.y + y * info.scene.h / 480) * box.height / info.canvas[1] });
-  let p = at(175, 120);
-  mark('click-gm05');
-  await page.mouse.move(p.x, p.y, { steps: 3 }); await sleep(300); await page.mouse.down(); await sleep(80); await page.mouse.up();
+  const click = async (x, y) => { const px = box.x + (info.scene.x + x * info.scene.w / 640) * box.width / info.canvas[0], py = box.y + (info.scene.y + y * info.scene.h / 480) * box.height / info.canvas[1]; await page.mouse.move(px, py, { steps: 3 }); await sleep(200); await page.mouse.down(); await sleep(100); await page.mouse.up(); };
+  for (let k = 0; k < 200 && Number(await val('the frame')) < 36; k++) { if ((await st()).film === 1) await page.keyboard.press('KeyE'); await sleep(900); }
+  check('the level choice', await frame(36, 180000), `${T()} s`);
+  await click(328, 185);
+  check('the kitchen', await frame(42, 180000), `${T()} s`);
+  mark('kitchen');
+  if (refuseOnce) refuseAll = true;
+  await click(220, 321);                               // the oven door: game 7
   if (refuseOnce) {
     const offered = await page.waitForFunction(() => !document.getElementById('net-retry').hidden, null, { timeout: 150000 }).then(() => true, () => false);
-    const b = await banner();
-    check('when every request is refused the page names the file and offers a retry', offered, JSON.stringify(b));
+    check('when every request is refused the page names the file and offers a retry', offered, JSON.stringify(await banner()));
     refuseAll = false;
     await page.click('#net-retry');
   }
-  const gm05 = await until((s) => s.movie === 'GM05' && s.talk === 1, 240000);
-  check('GM05 starts (activity change)', gm05, `${T()} s`);
-  mark('gm05');
+  check('game 7 starts and speaks', await until((s) => s.movie === 'MOV07XX' && s.talk === 1, 240000), `${T()} s`);
+  mark('game 7');
   await page.keyboard.press('KeyE');
-  const skipped = await until((s) => s.skip === 1 || s.talk === 0, 5000);
-  check('a line in GM05 skips', skipped);
+  check('its speech skips', await until((s) => s.skip === 1 || s.talk === 0, 8000));
   await sleep(1500);
-  p = at(45, 45);
-  await page.mouse.move(p.x, p.y, { steps: 2 }); await page.mouse.down(); await sleep(80); await page.mouse.up();
-  const back = await until((s) => s.movie === 'MENU', 240000);
-  check('back to the menu', back, `${T()} s`);
-  await sleep(2000);
-  mark('menu-again');
+  for (let k = 0; k < 8 && (await st()).movie !== 'MENU1'; k++) { await click(20, 463); await sleep(1500); }
+  check('back to the kitchen', await frame(42, 240000), `${T()} s`);
+  mark('kitchen again');
+  // leave and save: progress must survive a refusing server
+  await click(20, 463); await until((s) => s.movie === 'EXIT', 120000); await sleep(3000); await click(362, 286); await sleep(900);
+  await page.keyboard.type('Limiet', { delay: 80 }); await page.keyboard.press('Enter');
+  await until((s) => /^CRED/.test(s.movie), 120000);
+  check('the game is saved', await page.evaluate(() => (localStorage.getItem('ggmkk.saves') || '').length > 1000 && atob(localStorage.getItem('ggmkk.saves')).includes('Limiet')));
   const r = await page.evaluate(() => __game.blocks());
   let wrong = 0;
   for (const b of r.blocks) {

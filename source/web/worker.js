@@ -104,10 +104,13 @@ const runCommand = () => {
   if (t - nameAt < 200 || !d.ready()) return;
   nameAt = t;
   busyLingo = true;
-  try { nameShown = movie === 'MENU1' ? (/^(1[89]|2[0-5])$/.test(d.value('the frame')) ? 2 : 0) : d.value('the visible of sprite 11 and the editableText of sprite 11') === '1' ? 1 : 0; } finally { busyLingo = false; }
+  try {
+    nameShown = movie === 'MENU1' ? (/^(1[89]|2[0-5])$/.test(d.value('the frame')) ? 2 : 0) : d.value('the visible of sprite 11 and the editableText of sprite 11') === '1' ? 1 : 0;
+    if (nameShown === 1) { const v = d.value('field "username"'); if (v !== nameText) post({ t: 'name', text: nameText = v }); }
+  } finally { busyLingo = false; }
   Atomics.store(ctrl, CTRL.NAME, nameShown);
 };
-let nameShown = 0, nameAt = 0;
+let nameShown = 0, nameAt = 0, nameText = '';
 /** [left, top, right, bottom] of every visible sprite that has a script or a cast member with one. */
 const spots = (d) => {
   const out = [];
