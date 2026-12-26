@@ -5,7 +5,7 @@ Per module: decompiled/<id>/ (exports) and analysis-projects/<id>/ (reusable Ghi
 Each job runs in a systemd scope with a memory ceiling so a runaway native decompiler cannot take the desktop down."""
 import argparse, json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
-ap = argparse.ArgumentParser(); ap.add_argument('root'); ap.add_argument('--only', default=''); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--force', action='store_true')
+ap = argparse.ArgumentParser(); ap.add_argument('root'); ap.add_argument('--only', default=''); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--force', action='store_true'); ap.add_argument('--copy', default='', help='analyse this copy of the --only module (see ne_entry_workaround.py)')
 a = ap.parse_args(); ROOT = os.path.abspath(a.root)
 GH = os.path.expanduser('~/.local/bin/ghidra-headless'); LOGD = os.path.join(ROOT, 'logs/ghidra'); os.makedirs(LOGD, exist_ok=True)
 def job(m):
@@ -15,7 +15,7 @@ def job(m):
     if os.path.exists(os.path.join(dst, 'summary.json')) and not a.force: return mid, 'skip'
     shutil.rmtree(proj, ignore_errors=True); os.makedirs(proj); os.makedirs(dst, exist_ok=True); shutil.rmtree(os.path.join(dst, 'functions'), ignore_errors=True)
     big = m['size'] > 800000
-    cmd = [GH, proj, 'analysis', '-import', os.path.join(ROOT, m['primary_location']), '-overwrite', '-scriptPath', os.path.join(ROOT, 'scripts/ghidra'),
+    cmd = [GH, proj, 'analysis', '-import', os.path.abspath(a.copy) if a.copy else os.path.join(ROOT, m['primary_location']), '-overwrite', '-scriptPath', os.path.join(ROOT, 'scripts/ghidra'),
            '-preScript', 'ConfigureAnalysis.java', 'deep' if m['group'] in ('game', 'xtra', 'projector-embedded') else 'standard', '-max-cpu', '4', '-analysisTimeoutPerFile', '7200',
            '-postScript', 'RecoverGaps.java', dst, '1', '-postScript', 'ExportModule.java', dst, '1', '4' if big else '2']
     heap = 6 if big else 2

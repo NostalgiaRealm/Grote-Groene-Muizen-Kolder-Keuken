@@ -282,6 +282,24 @@ if (profile.length) {
     last = st;
   };
 } else m.onTrace = (addr, esp, eax, ecx, edx) => console.log(`  trace ${addr.toString(16)} esp=${esp.toString(16)} eax=${eax.toString(16)} ecx=${ecx.toString(16)} edx=${edx.toString(16)} ret=${m.u32[esp >> 2].toString(16)} args=${[1, 2, 3, 4].map((k) => m.u32[(esp + k * 4) >> 2].toString(16)).join(',')}`);
+// --lingo "ms|text;;ms|text": runs Lingo in the player at (or after) these virtual times, when no handler runs
+const lingoJobs = String(opt('lingo', '')).split(';;').filter(Boolean).map((q) => { const k = q.indexOf('|'); return { t: Number(q.slice(0, k)), text: q.slice(k + 1) }; });
+if (lingoJobs.length) {
+  const poll = platform.input.poll;
+  let busy = false;
+  const run = () => {
+    while (!busy && lingoJobs.length && vt >= lingoJobs[0].t && (host.director.idle() || lingoJobs[0].text[0] === '!')) {
+      const j = lingoJobs.shift();
+      busy = true;
+      const t = j.text.replace(/^!/, '');
+      const r = t[0] === '=' ? host.director.value(t.slice(1)) : host.director.run(t);
+      busy = false;
+      console.log(`[${(vt / 1000).toFixed(3)}] lingo> ${j.text}${r ? '\n    = ' + r.replace(/\r/g, '\n      ') : ''}`);
+    }
+  };
+  platform.input.poll = () => { run(); return poll(); };
+  host.input.poll = platform.input.poll;
+}
 const apiCounts = new Map();
 if (trace.has('count')) m.traceApi = (id) => apiCounts.set(m.thunkNames[id], (apiCounts.get(m.thunkNames[id]) || 0) + 1);
 

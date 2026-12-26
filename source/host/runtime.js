@@ -10,6 +10,7 @@ import { installEh } from './eh.js';
 import { installExtra } from './extra.js';
 import { installMci } from './mci.js';
 import { installDsound } from './dsound.js';
+import { installDirector } from './director.js';
 import { Vfs } from './vfs.js';
 
 export { GameExit, GAME_DIR };
@@ -84,6 +85,7 @@ export async function createGame({ wasm, meta, codeMap, platform, files, options
   installEh(m, host);
   installExtra(m, host);
   installDsound(m, host);
+  installDirector(m, host);
 
   const unbound = Object.values(meta.thunks).filter((n) => !m.bound.has(n));
   host.unbound = unbound;
