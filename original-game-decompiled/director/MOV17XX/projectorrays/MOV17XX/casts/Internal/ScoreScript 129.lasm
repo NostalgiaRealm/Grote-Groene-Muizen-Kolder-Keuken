@@ -1,0 +1,103 @@
+on enterFrame
+  [  0] pushsymb 84 ............................. <#gPlayedList>
+  [  2] pusharglist 1 ........................... <gPlayedList>
+  [  4] pushvarref 83 ........................... <voidp>
+  [  6] objcallv4 1 ............................. <voidp(gPlayedList)>
+  [  8] pushint8 1 .............................. <1>
+  [ 10] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 11] jmpifz [ 83] ............................ if voidp(gPlayedList) <> 1 then
+  [ 14] pushsymb 84 ............................. <#gPlayedList>
+  [ 16] getmovieprop 86 ......................... <the movieName>
+  [ 18] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 20] pushvarref 85 ........................... <getProp>
+  [ 22] objcallv4 1 ............................. <getProp(gPlayedList, the movieName)>
+  [ 24] pushzero ................................ <0>
+  [ 25] eq ...................................... <getProp(gPlayedList, the movieName) = 0>
+  [ 26] jmpifz [ 83] ............................ if getProp(gPlayedList, the movieName) = 0 then
+  [ 29] pushsymb 87 ............................. <#playFile>
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] pushcons 0 .............................. <"sounds\\G17_">
+  [ 35] getglobal 89 ............................ <gLevel>
+  [ 37] joinstr ................................. <"sounds\\G17_" & gLevel>
+  [ 38] pushcons 8 .............................. <".aif">
+  [ 40] joinstr ................................. <"sounds\\G17_" & gLevel & ".aif">
+  [ 41] pusharglistnoret 3 ...................... <1, "sounds\\G17_" & gLevel & ".aif">
+  [ 43] extcall 88 .............................. sound playFile 1, "sounds\\G17_" & gLevel & ".aif"
+  [ 45] pushsymb 84 ............................. <#gPlayedList>
+  [ 47] getmovieprop 86 ......................... <the movieName>
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 53] pushvarref 90 ........................... <setaProp>
+  [ 55] objcallv4 1 ............................. setaProp(gPlayedList, the movieName, 1)
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglist 1 ........................... <1>
+  [ 61] extcall 70 .............................. <soundBusy(1)>
+  [ 63] jmpifz [ 83] ............................ repeat while soundBusy(1)
+  [ 66] pusharglist 0 ........................... <>
+  [ 68] thebuiltin 38 ........................... <the mouseDown>
+  [ 70] jmpifz [ 81] ............................ if the mouseDown then
+  [ 73] pushsymb 91 ............................. <#stop>
+  [ 75] pushint8 1 .............................. <1>
+  [ 77] pusharglistnoret 2 ...................... <1>
+  [ 79] extcall 88 .............................. sound stop 1
+  [ 81] endrepeat [ 57]
+  [ 83] ret
+end
+
+on exitFrame
+  [  0] getglobal 84 ............................ <gPlayedList>
+  [  2] setlocal 0 .............................. set oldplaylist to gPlayedList
+  [  4] getglobal 89 ............................ <gLevel>
+  [  6] setlocal 8 .............................. set oldlevel to gLevel
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 150 ............................. clearGlobals()
+  [ 12] getlocal 0 .............................. <oldplaylist>
+  [ 14] setglobal 84 ............................ set gPlayedList to oldplaylist
+  [ 16] getlocal 8 .............................. <oldlevel>
+  [ 18] setglobal 89 ............................ set gLevel to oldlevel
+  [ 20] pushzero ................................ <0>
+  [ 21] setglobal 151 ........................... set gSnd to 0
+  [ 23] pushint8 6 .............................. <6>
+  [ 25] pushzero ................................ <0>
+  [ 26] pushint8 25 ............................. <25>
+  [ 28] set 6 ................................... set the visible of sprite 6 to 0
+  [ 30] pushint8 11 ............................. <11>
+  [ 32] pushzero ................................ <0>
+  [ 33] pushint8 25 ............................. <25>
+  [ 35] set 6 ................................... set the visible of sprite 11 to 0
+  [ 37] pusharglistnoret 0 ...................... <>
+  [ 39] extcall 19 .............................. updateStage()
+  [ 41] pushint8 6 .............................. <6>
+  [ 43] pushzero ................................ <0>
+  [ 44] pusharglistnoret 2 ...................... <6, 0>
+  [ 46] extcall 2 ............................... puppetSprite(6, 0)
+  [ 48] pushint8 11 ............................. <11>
+  [ 50] pushzero ................................ <0>
+  [ 51] pusharglistnoret 2 ...................... <11, 0>
+  [ 53] extcall 2 ............................... puppetSprite(11, 0)
+  [ 55] pusharglistnoret 0 ...................... <>
+  [ 57] extcall 19 .............................. updateStage()
+  [ 59] getglobal 89 ............................ <gLevel>
+  [ 61] pushint8 3 .............................. <3>
+  [ 63] eq ...................................... <gLevel = 3>
+  [ 64] jmpifz [ 73] ............................ if gLevel = 3 then
+  [ 67] pushcons 16 ............................. <"L3">
+  [ 69] pusharglistnoret 1 ...................... <"L3">
+  [ 71] extcall 69 .............................. go("L3")
+  [ 73] pushint8 32 ............................. <32>
+  [ 75] setlocal 16
+  [ 77] getlocal 16
+  [ 79] pushint8 48 ............................. <48>
+  [ 81] lteq
+  [ 82] jmpifz [102] ............................ repeat with x = 32 to 48
+  [ 85] getlocal 16 ............................. <x>
+  [ 87] pushint8 1 .............................. <1>
+  [ 89] pushint8 25 ............................. <25>
+  [ 91] set 6 ................................... set the visible of sprite x to 1
+  [ 93] pushint8 1
+  [ 95] getlocal 16
+  [ 97] add
+  [ 98] setlocal 16
+  [100] endrepeat [ 77]
+  [102] ret
+end

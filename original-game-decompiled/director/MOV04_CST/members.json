@@ -1,0 +1,124 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RBGOR72.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   468,
+   -70,
+   1119,
+   382
+  ],
+  "width": 651,
+  "height": 452,
+  "regY": 161,
+  "regX": 793,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffba01d4017e045f0d4f004a023402ed00a103190008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 645598,
+  "children": [
+   "BITD:11@0x756",
+   "THUM:25@0xd8e98"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "Tiles.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 645694,
+  "children": [
+   "CLUT:14@0x23544"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "pfright.aif",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 645810,
+  "children": [
+   "snd :16@0x23b4c"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "PFWRONG.AIF",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 645878,
+  "children": [
+   "snd :18@0x3b9a2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "clap1.aif",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 7,
+  "castOffset": 645946,
+  "children": [
+   "snd :9@0x9dc4a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Swirl.aif",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 646012,
+  "children": [
+   "snd :22@0x80a16"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "click.aif",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 646078,
+  "children": [
+   "snd :24@0x9c96c"
+  ]
+ }
+]

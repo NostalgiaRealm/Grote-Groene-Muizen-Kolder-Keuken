@@ -1,0 +1,51 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,2,27,Global Handlers,movie,startMovie,,,92,0x605e6,8
+1,2,27,Global Handlers,movie,badone,,,106,0x605f4,53
+1,2,27,Global Handlers,movie,hPuppetsOff,,vX,172,0x60636,29
+1,2,27,Global Handlers,movie,hSetUp,,,208,0x6065a,69
+1,2,27,Global Handlers,movie,hGames1,,,296,0x606b2,40
+1,2,27,Global Handlers,movie,hGames2,,,342,0x606e0,57
+1,2,27,Global Handlers,movie,hGames3,,,406,0x60720,74
+1,3,4,,score,mouseDown,,vloch vlocv vTmp gMove,92,0x609d2,216
+1,4,5,,score,enterFrame,,,92,0x60bac,27
+1,4,5,,score,exitFrame,,,126,0x60bce,13
+1,4,5,,score,hCheck,,vZ vX vCount,148,0x60be4,140
+1,5,7,,score,exitFrame,,vX,92,0x60ddc,29
+1,6,6,,score,mouseUp,,,92,0x60eae,127
+1,7,26,,score,enterFrame,,,92,0x61008,27
+1,7,26,,score,exitFrame,,,126,0x6102a,13
+1,7,26,,score,hCheck,,vZ vX vCount,144,0x6103c,137
+1,8,29,,score,enterFrame,,,92,0x61230,27
+1,8,29,,score,exitFrame,,,126,0x61252,13
+1,8,29,,score,hCheck,,vZ vX vCount,144,0x61264,144
+1,9,30,,score,enterFrame,,,92,0x61460,27
+1,9,30,,score,exitFrame,,,126,0x61482,13
+1,9,30,,score,hCheck,,vZ vX vCount,144,0x61494,144
+1,10,31,,score,enterFrame,,,92,0x61690,27
+1,10,31,,score,exitFrame,,,126,0x616b2,13
+1,10,31,,score,hCheck,,vZ vY vX vCount,144,0x616c4,171
+1,11,32,,score,enterFrame,,,92,0x618e0,27
+1,11,32,,score,exitFrame,,,126,0x61902,13
+1,11,32,,score,hCheck,,vZ vY vX vCount,144,0x61914,171
+1,12,33,,score,enterFrame,,,92,0x61b30,27
+1,12,33,,score,exitFrame,,,126,0x61b52,13
+1,12,33,,score,hCheck,,vZ vY vX vCount,144,0x61b64,171
+1,13,34,,score,enterFrame,,,92,0x61d82,27
+1,13,34,,score,exitFrame,,,126,0x61da4,13
+1,13,34,,score,hCheck,,vZ vY vX vCount,144,0x61db6,171
+1,14,35,,score,enterFrame,,,92,0x61fd2,27
+1,14,35,,score,exitFrame,,,126,0x61ff4,13
+1,14,35,,score,hCheck,,vZ vY vA vX vCount,144,0x62006,198
+1,15,36,,score,enterFrame,,,92,0x62240,27
+1,15,36,,score,exitFrame,,,126,0x62262,13
+1,15,36,,score,hCheck,,vZ vY vA vX vCount,144,0x62274,198
+1,16,37,,score,enterFrame,,,92,0x624ae,27
+1,16,37,,score,exitFrame,,,126,0x624d0,13
+1,16,37,,score,hCheck,,vZ vY vA vX vCount,144,0x624e2,198
+1,17,38,,score,enterFrame,,,92,0x6271c,27
+1,17,38,,score,exitFrame,,,126,0x6273e,13
+1,17,38,,score,hCheck,,vZ vY vA vX vCount,144,0x62750,198
+1,18,40,,score,exitFrame,,vX,92,0x6298a,153
+1,19,48,,,mouseUp,,,92,0x62b12,118
+1,20,41,,score,exitFrame,,,92,0x62c6e,9
+1,21,46,,score,exitFrame,,,92,0x62d3a,25

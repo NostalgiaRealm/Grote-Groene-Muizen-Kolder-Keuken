@@ -1,0 +1,8 @@
+on exitFrame
+  [  0] getglobal 29 ............................ <oldcolor>
+  [  2] pushint8 6 .............................. <6>
+  [  4] set 7 ................................... set the colorDepth to oldcolor
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 3 ............................... quit()
+  [ 10] ret
+end

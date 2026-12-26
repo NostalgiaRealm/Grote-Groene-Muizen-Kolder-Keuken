@@ -1,0 +1,11 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,Tilesbg,,0,645,484,354,224,8,2,10,0x688,BITD:11@0x950 THUM:7@0x9d60c
+1,2,palette,Palette 11,,0,,,,,,,32,0x6e4,CLUT:33@0x35f7a
+1,3,sound,rabbit,,0,,,,,,,15,0x726,snd :16@0x36582
+1,4,sound,Cat1,,0,,,,,,,17,0x764,snd :18@0x38006
+1,5,sound,Pig2,,0,,,,,,,19,0x7a0,snd :20@0x3e6d0
+1,6,sound,duck,,0,,,,,,,21,0x7dc,snd :22@0x4fba6
+1,7,sound,Dog2,,0,,,,,,,23,0x818,snd :24@0x59460
+1,8,sound,Hen2,,0,,,,,,,25,0x854,snd :26@0x8b60e
+1,9,sound,Turn,,0,,,,,,,27,0x890,snd :28@0x94c60
+1,10,sound,Plce,,0,,,,,,,29,0x8cc,snd :30@0x9a1b6

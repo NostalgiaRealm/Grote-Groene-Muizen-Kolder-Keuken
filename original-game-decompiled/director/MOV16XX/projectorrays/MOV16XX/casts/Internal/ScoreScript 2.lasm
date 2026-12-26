@@ -1,0 +1,562 @@
+on mouseUp
+  [  0] getglobal 42 ............................ <gClick>
+  [  2] setglobal 41 ............................ set gClickLast to gClick
+  [  4] pusharglist 0 ........................... <>
+  [  6] thebuiltin 1 ............................ <the clickOn>
+  [  8] setglobal 42 ............................ set gClick to the clickOn
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] thebuiltin 1 ............................ <the clickOn>
+  [ 14] pushint8 3 .............................. <3>
+  [ 16] sub ..................................... <the clickOn - 3>
+  [ 17] setglobal 11 ............................ set ind to the clickOn - 3
+  [ 19] getglobal 42 ............................ <gClick>
+  [ 21] pushint8 35 ............................. <35>
+  [ 23] get 6 ................................... <the memberNum of sprite gClick>
+  [ 25] pushint8 226 ............................ <226>
+  [ 28] eq ...................................... <the memberNum of sprite gClick = 226>
+  [ 29] jmpifz [ 47] ............................ if the memberNum of sprite gClick = 226 then / else
+  [ 32] getglobal 42 ............................ <gClick>
+  [ 34] pushint8 3 .............................. <3>
+  [ 36] pushint8 35 ............................. <35>
+  [ 38] set 6 ................................... set the memberNum of sprite gClick to 3
+  [ 40] pushsymb 81 ............................. <#true>
+  [ 42] setlocal 0 .............................. set current to #true
+  [ 44] jmp [ 51]
+  [ 47] pushsymb 82 ............................. <#false>
+  [ 49] setlocal 0 .............................. set current to #false
+  [ 51] getglobal 11 ............................ <ind>
+  [ 53] getglobal 3 ............................. <square>
+  [ 55] sub ..................................... <ind - square>
+  [ 56] pusharglist 1 ........................... <ind - square>
+  [ 58] extcall 2 ............................... <abs(ind - square)>
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] eq ...................................... <abs(ind - square) = 1>
+  [ 63] getglobal 11 ............................ <ind>
+  [ 65] getglobal 3 ............................. <square>
+  [ 67] sub ..................................... <ind - square>
+  [ 68] pusharglist 1 ........................... <ind - square>
+  [ 70] extcall 2 ............................... <abs(ind - square)>
+  [ 72] pushint8 6 .............................. <6>
+  [ 74] eq ...................................... <abs(ind - square) = 6>
+  [ 75] or ...................................... <(abs(ind - square) = 1) or (abs(ind - square) = 6)>
+  [ 76] jmpifz [586] ............................ if (abs(ind - square) = 1) or (abs(ind - square) = 6) then / else
+  [ 79] pushint8 1 .............................. <1>
+  [ 81] pushcons 0 .............................. <"Micerun">
+  [ 83] pusharglistnoret 2 ...................... <1, "Micerun">
+  [ 85] extcall 60 .............................. puppetSound(1, "Micerun")
+  [ 87] getglobal 41 ............................ <gClickLast>
+  [ 89] pushint8 13 ............................. <13>
+  [ 91] get 6 ................................... <the locH of sprite gClickLast>
+  [ 93] setglobal 55 ............................ set gLochClickLast to the locH of sprite gClickLast
+  [ 95] getglobal 41 ............................ <gClickLast>
+  [ 97] pushint8 14 ............................. <14>
+  [ 99] get 6 ................................... <the locV of sprite gClickLast>
+  [101] setglobal 56 ............................ set gLocvClickLast to the locV of sprite gClickLast
+  [103] getglobal 42 ............................ <gClick>
+  [105] pushint8 13 ............................. <13>
+  [107] get 6 ................................... <the locH of sprite gClick>
+  [109] getglobal 55 ............................ <gLochClickLast>
+  [111] sub ..................................... <the locH of sprite gClick - gLochClickLast>
+  [112] setlocal 8 .............................. set vTmph to the locH of sprite gClick - gLochClickLast
+  [114] getglobal 42 ............................ <gClick>
+  [116] pushint8 14 ............................. <14>
+  [118] get 6 ................................... <the locV of sprite gClick>
+  [120] getglobal 56 ............................ <gLocvClickLast>
+  [122] sub ..................................... <the locV of sprite gClick - gLocvClickLast>
+  [123] setlocal 16 ............................. set vTmpv to the locV of sprite gClick - gLocvClickLast
+  [125] getlocal 8 .............................. <vTmph>
+  [127] pusharglist 1 ........................... <vTmph>
+  [129] extcall 2 ............................... <abs(vTmph)>
+  [131] pushint8 50 ............................. <50>
+  [133] gt ...................................... <abs(vTmph) > 50>
+  [134] jmpifz [159] ............................ if abs(vTmph) > 50 then / else
+  [137] getlocal 8 .............................. <vTmph>
+  [139] pushint8 50 ............................. <50>
+  [141] gt ...................................... <vTmph > 50>
+  [142] jmpifz [152] ............................ if vTmph > 50 then / else
+  [145] pusharglistnoret 0 ...................... <>
+  [147] localcall 3 ............................. hRight()
+  [149] jmp [156]
+  [152] pusharglistnoret 0 ...................... <>
+  [154] localcall 4 ............................. hLeft()
+  [156] jmp [178]
+  [159] getlocal 16 ............................. <vTmpv>
+  [161] pushint8 30 ............................. <30>
+  [163] lt ...................................... <vTmpv < 30>
+  [164] jmpifz [174] ............................ if vTmpv < 30 then / else
+  [167] pusharglistnoret 0 ...................... <>
+  [169] localcall 2 ............................. hJup()
+  [171] jmp [178]
+  [174] pusharglistnoret 0 ...................... <>
+  [176] localcall 5 ............................. hDown()
+  [178] getglobal 80 ............................ <gtagged>
+  [180] pushsymb 81 ............................. <#true>
+  [182] eq ...................................... <gtagged = #true>
+  [183] jmpifz [202] ............................ if gtagged = #true then / else
+  [186] getglobal 41 ............................ <gClickLast>
+  [188] pushint8 226 ............................ <226>
+  [191] pushint8 35 ............................. <35>
+  [193] set 6 ................................... set the memberNum of sprite gClickLast to 226
+  [195] pushsymb 82 ............................. <#false>
+  [197] setglobal 80 ............................ set gtagged to #false
+  [199] jmp [210]
+  [202] getglobal 41 ............................ <gClickLast>
+  [204] pushint8 3 .............................. <3>
+  [206] pushint8 35 ............................. <35>
+  [208] set 6 ................................... set the memberNum of sprite gClickLast to 3
+  [210] getlocal 0 .............................. <current>
+  [212] setglobal 80 ............................ set gtagged to current
+  [214] getglobal 11 ............................ <ind>
+  [216] pushint8 3 .............................. <3>
+  [218] add ..................................... <ind + 3>
+  [219] pushint8 1 .............................. <1>
+  [221] pushint8 35 ............................. <35>
+  [223] set 6 ................................... set the memberNum of sprite (ind + 3) to 1
+  [225] getglobal 41 ............................ <gClickLast>
+  [227] getglobal 55 ............................ <gLochClickLast>
+  [229] pushint8 13 ............................. <13>
+  [231] set 6 ................................... set the locH of sprite gClickLast to gLochClickLast
+  [233] getglobal 41 ............................ <gClickLast>
+  [235] getglobal 56 ............................ <gLocvClickLast>
+  [237] pushint8 14 ............................. <14>
+  [239] set 6 ................................... set the locV of sprite gClickLast to gLocvClickLast
+  [241] getglobal 11 ............................ <ind>
+  [243] setglobal 3 ............................. set square to ind
+  [245] getglobal 5 ............................. <array>
+  [247] getglobal 11 ............................ <ind>
+  [249] pusharglist 2 ........................... <array, ind>
+  [251] extcall 4 ............................... <getAt(array, ind)>
+  [253] pushint8 1 .............................. <1>
+  [255] eq ...................................... <getAt(array, ind) = 1>
+  [256] jmpifz [363] ............................ if getAt(array, ind) = 1 then
+  [259] pusharglistnoret 0 ...................... <>
+  [261] localcall 6 ............................. hTrap()
+  [263] pushint8 2 .............................. <2>
+  [265] setlocal 24
+  [267] getlocal 24
+  [269] pushint8 35 ............................. <35>
+  [271] lteq
+  [272] jmpifz [323] ............................ repeat with a = 2 to 35
+  [275] getglobal 5 ............................. <array>
+  [277] getlocal 24 ............................. <a>
+  [279] pusharglist 2 ........................... <array, a>
+  [281] extcall 4 ............................... <getAt(array, a)>
+  [283] pushint8 1 .............................. <1>
+  [285] eq ...................................... <getAt(array, a) = 1>
+  [286] jmpifz [303] ............................ if getAt(array, a) = 1 then
+  [289] getlocal 24 ............................. <a>
+  [291] pushint8 3 .............................. <3>
+  [293] add ..................................... <a + 3>
+  [294] pushint8 4 .............................. <4>
+  [296] pushint8 35 ............................. <35>
+  [298] set 6 ................................... set the memberNum of sprite (a + 3) to 4
+  [300] jmp [314] ............................... next repeat
+  [303] getlocal 24 ............................. <a>
+  [305] pushint8 3 .............................. <3>
+  [307] add ..................................... <a + 3>
+  [308] pushint8 3 .............................. <3>
+  [310] pushint8 35 ............................. <35>
+  [312] set 6 ................................... set the memberNum of sprite (a + 3) to 3
+  [314] pushint8 1
+  [316] getlocal 24
+  [318] add
+  [319] setlocal 24
+  [321] endrepeat [267]
+  [323] pusharglistnoret 0 ...................... <>
+  [325] extcall 6 ............................... updateStage()
+  [327] pushsymb 68 ............................. <#playFile>
+  [329] pushint8 2 .............................. <2>
+  [331] pushcons 8 .............................. <"sounds\\g16L.aif">
+  [333] pusharglistnoret 3 ...................... <2, "sounds\\g16L.aif">
+  [335] extcall 69 .............................. sound playFile 2, "sounds\\g16L.aif"
+  [337] pushint8 2 .............................. <2>
+  [339] pusharglist 1 ........................... <2>
+  [341] extcall 67 .............................. <soundBusy(2)>
+  [343] jmpifz [348] ............................ repeat while soundBusy(2)
+  [346] endrepeat [337]
+  [348] pusharglistnoret 0 ...................... <>
+  [350] extcall 75 .............................. hPuppetsOff()
+  [352] pusharglistnoret 0 ...................... <>
+  [354] extcall 6 ............................... updateStage()
+  [356] pushcons 16 ............................. <"lose">
+  [358] pusharglistnoret 1 ...................... <"lose">
+  [360] extcall 18 .............................. go("lose")
+  [362] ret ..................................... exit
+  [363] pushzero ................................ <0>
+  [364] setlocal 32 ............................. set traps to 0
+  [366] getglobal 11 ............................ <ind>
+  [368] pushint8 1 .............................. <1>
+  [370] sub ..................................... <ind - 1>
+  [371] pushint8 6 .............................. <6>
+  [373] mod ..................................... <(ind - 1) mod 6>
+  [374] pushint8 1 .............................. <1>
+  [376] add ..................................... <((ind - 1) mod 6) + 1>
+  [377] setlocal 40 ............................. set xind to ((ind - 1) mod 6) + 1
+  [379] getlocal 40 ............................. <xind>
+  [381] pushint8 1 .............................. <1>
+  [383] gt ...................................... <xind > 1>
+  [384] jmpifz [406] ............................ if xind > 1 then
+  [387] getlocal 32 ............................. <traps>
+  [389] getglobal 5 ............................. <array>
+  [391] getglobal 3 ............................. <square>
+  [393] pushint8 1 .............................. <1>
+  [395] sub ..................................... <square - 1>
+  [396] pusharglist 2 ........................... <array, square - 1>
+  [398] extcall 4 ............................... <getAt(array, square - 1)>
+  [400] pushint8 1 .............................. <1>
+  [402] eq ...................................... <getAt(array, square - 1) = 1>
+  [403] add ..................................... <traps + (getAt(array, square - 1) = 1)>
+  [404] setlocal 32 ............................. set traps to traps + (getAt(array, square - 1) = 1)
+  [406] getlocal 40 ............................. <xind>
+  [408] pushint8 6 .............................. <6>
+  [410] lt ...................................... <xind < 6>
+  [411] jmpifz [433] ............................ if xind < 6 then
+  [414] getlocal 32 ............................. <traps>
+  [416] getglobal 5 ............................. <array>
+  [418] getglobal 3 ............................. <square>
+  [420] pushint8 1 .............................. <1>
+  [422] add ..................................... <square + 1>
+  [423] pusharglist 2 ........................... <array, square + 1>
+  [425] extcall 4 ............................... <getAt(array, square + 1)>
+  [427] pushint8 1 .............................. <1>
+  [429] eq ...................................... <getAt(array, square + 1) = 1>
+  [430] add ..................................... <traps + (getAt(array, square + 1) = 1)>
+  [431] setlocal 32 ............................. set traps to traps + (getAt(array, square + 1) = 1)
+  [433] getglobal 3 ............................. <square>
+  [435] pushint8 6 .............................. <6>
+  [437] gt ...................................... <square > 6>
+  [438] jmpifz [460] ............................ if square > 6 then
+  [441] getlocal 32 ............................. <traps>
+  [443] getglobal 5 ............................. <array>
+  [445] getglobal 3 ............................. <square>
+  [447] pushint8 6 .............................. <6>
+  [449] sub ..................................... <square - 6>
+  [450] pusharglist 2 ........................... <array, square - 6>
+  [452] extcall 4 ............................... <getAt(array, square - 6)>
+  [454] pushint8 1 .............................. <1>
+  [456] eq ...................................... <getAt(array, square - 6) = 1>
+  [457] add ..................................... <traps + (getAt(array, square - 6) = 1)>
+  [458] setlocal 32 ............................. set traps to traps + (getAt(array, square - 6) = 1)
+  [460] getglobal 3 ............................. <square>
+  [462] pushint8 31 ............................. <31>
+  [464] lt ...................................... <square < 31>
+  [465] jmpifz [487] ............................ if square < 31 then
+  [468] getlocal 32 ............................. <traps>
+  [470] getglobal 5 ............................. <array>
+  [472] getglobal 3 ............................. <square>
+  [474] pushint8 6 .............................. <6>
+  [476] add ..................................... <square + 6>
+  [477] pusharglist 2 ........................... <array, square + 6>
+  [479] extcall 4 ............................... <getAt(array, square + 6)>
+  [481] pushint8 1 .............................. <1>
+  [483] eq ...................................... <getAt(array, square + 6) = 1>
+  [484] add ..................................... <traps + (getAt(array, square + 6) = 1)>
+  [485] setlocal 32 ............................. set traps to traps + (getAt(array, square + 6) = 1)
+  [487] getlocal 32 ............................. <traps>
+  [489] peek 0 .................................. case traps of
+  [491] pushzero ................................ <0>
+  [492] eq
+  [493] jmpifz [511] ............................ (case) 0:
+  [496] getglobal 42 ............................ <gClick>
+  [498] pushcons 24 ............................. <"Mgreen">
+  [500] pusharglist 1 ........................... <"Mgreen">
+  [502] extcall 8 ............................... <member "Mgreen">
+  [504] pushint8 37 ............................. <37>
+  [506] set 6 ................................... set the member of sprite gClick to member "Mgreen"
+  [508] jmp [577]
+  [511] peek 0
+  [513] pushint8 1 .............................. <1>
+  [515] eq
+  [516] jmpifz [534] ............................ (case) 1:
+  [519] getglobal 42 ............................ <gClick>
+  [521] pushcons 32 ............................. <"Morange">
+  [523] pusharglist 1 ........................... <"Morange">
+  [525] extcall 8 ............................... <member "Morange">
+  [527] pushint8 37 ............................. <37>
+  [529] set 6 ................................... set the member of sprite gClick to member "Morange"
+  [531] jmp [577]
+  [534] peek 0
+  [536] pushint8 2 .............................. <2>
+  [538] eq
+  [539] jmpifz [557] ............................ (case) 2:
+  [542] getglobal 42 ............................ <gClick>
+  [544] pushcons 40 ............................. <"mred">
+  [546] pusharglist 1 ........................... <"mred">
+  [548] extcall 8 ............................... <member "mred">
+  [550] pushint8 37 ............................. <37>
+  [552] set 6 ................................... set the member of sprite gClick to member "mred"
+  [554] jmp [577]
+  [557] peek 0
+  [559] pushint8 3 .............................. <3>
+  [561] eq
+  [562] jmpifz [577] ............................ (case) 3:
+  [565] getglobal 42 ............................ <gClick>
+  [567] pushcons 48 ............................. <"mred">
+  [569] pusharglist 1 ........................... <"mred">
+  [571] extcall 8 ............................... <member "mred">
+  [573] pushint8 37 ............................. <37>
+  [575] set 6 ................................... set the member of sprite gClick to member "mred"
+  [577] pop 1 ................................... end case
+  [579] pusharglistnoret 0 ...................... <>
+  [581] extcall 6 ............................... updateStage()
+  [583] jmp [590]
+  [586] getglobal 41 ............................ <gClickLast>
+  [588] setglobal 42 ............................ set gClick to gClickLast
+  [590] ret
+end
+
+on countTime
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 45 .............................. startTimer()
+  [  4] pushint8 34 ............................. <34>
+  [  6] get 7 ................................... <the timer>
+  [  8] pushint8 60 ............................. <60>
+  [ 10] lt ...................................... <the timer < 60>
+  [ 11] jmpifz [ 20] ............................ repeat while the timer < 60
+  [ 14] pusharglistnoret 0 ...................... <>
+  [ 16] extcall 46 .............................. nothing()
+  [ 18] endrepeat [  4]
+  [ 20] ret
+end
+
+on hJup
+  [  0] getglobal 41 ............................ <gClickLast>
+  [  2] pushint8 14 ............................. <14>
+  [  4] get 6 ................................... <the locV of sprite gClickLast>
+  [  6] setlocal 0 .............................. set vlocv to the locV of sprite gClickLast
+  [  8] getglobal 41 ............................ <gClickLast>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <gClickLast, 1>
+  [ 14] extcall 29 .............................. puppetSprite(gClickLast, 1)
+  [ 16] pushint8 151 ............................ <151>
+  [ 19] setlocal 8
+  [ 21] getlocal 8
+  [ 23] pushint8 158 ............................ <158>
+  [ 26] lteq
+  [ 27] jmpifz [ 92] ............................ repeat with vX = 151 to 158
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] setlocal 16
+  [ 34] getlocal 16
+  [ 36] pushint8 10000 .......................... <10000>
+  [ 39] lteq
+  [ 40] jmpifz [ 56] ............................ repeat with vY = 1 to 10000
+  [ 43] pusharglistnoret 0 ...................... <>
+  [ 45] extcall 46 .............................. nothing()
+  [ 47] pushint8 1
+  [ 49] getlocal 16
+  [ 51] add
+  [ 52] setlocal 16
+  [ 54] endrepeat [ 34]
+  [ 56] getglobal 41 ............................ <gClickLast>
+  [ 58] getlocal 8 .............................. <vX>
+  [ 60] pushint8 35 ............................. <35>
+  [ 62] set 6 ................................... set the memberNum of sprite gClickLast to vX
+  [ 64] getlocal 0 .............................. <vlocv>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] sub ..................................... <vlocv - 5>
+  [ 69] setlocal 0 .............................. set vlocv to vlocv - 5
+  [ 71] getglobal 41 ............................ <gClickLast>
+  [ 73] getlocal 0 .............................. <vlocv>
+  [ 75] pushint8 14 ............................. <14>
+  [ 77] set 6 ................................... set the locV of sprite gClickLast to vlocv
+  [ 79] pusharglistnoret 0 ...................... <>
+  [ 81] extcall 6 ............................... updateStage()
+  [ 83] pushint8 1
+  [ 85] getlocal 8
+  [ 87] add
+  [ 88] setlocal 8
+  [ 90] endrepeat [ 21]
+  [ 92] ret
+end
+
+on hRight
+  [  0] getglobal 41 ............................ <gClickLast>
+  [  2] pushint8 13 ............................. <13>
+  [  4] get 6 ................................... <the locH of sprite gClickLast>
+  [  6] setlocal 0 .............................. set vloch to the locH of sprite gClickLast
+  [  8] getglobal 41 ............................ <gClickLast>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <gClickLast, 1>
+  [ 14] extcall 29 .............................. puppetSprite(gClickLast, 1)
+  [ 16] pushint8 161 ............................ <161>
+  [ 19] setlocal 8
+  [ 21] getlocal 8
+  [ 23] pushint8 171 ............................ <171>
+  [ 26] lteq
+  [ 27] jmpifz [ 92] ............................ repeat with vX = 161 to 171
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] setlocal 16
+  [ 34] getlocal 16
+  [ 36] pushint8 10000 .......................... <10000>
+  [ 39] lteq
+  [ 40] jmpifz [ 56] ............................ repeat with vY = 1 to 10000
+  [ 43] pusharglistnoret 0 ...................... <>
+  [ 45] extcall 46 .............................. nothing()
+  [ 47] pushint8 1
+  [ 49] getlocal 16
+  [ 51] add
+  [ 52] setlocal 16
+  [ 54] endrepeat [ 34]
+  [ 56] getglobal 41 ............................ <gClickLast>
+  [ 58] getlocal 8 .............................. <vX>
+  [ 60] pushint8 35 ............................. <35>
+  [ 62] set 6 ................................... set the memberNum of sprite gClickLast to vX
+  [ 64] getlocal 0 .............................. <vloch>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] add ..................................... <vloch + 5>
+  [ 69] setlocal 0 .............................. set vloch to vloch + 5
+  [ 71] getglobal 41 ............................ <gClickLast>
+  [ 73] getlocal 0 .............................. <vloch>
+  [ 75] pushint8 13 ............................. <13>
+  [ 77] set 6 ................................... set the locH of sprite gClickLast to vloch
+  [ 79] pusharglistnoret 0 ...................... <>
+  [ 81] extcall 6 ............................... updateStage()
+  [ 83] pushint8 1
+  [ 85] getlocal 8
+  [ 87] add
+  [ 88] setlocal 8
+  [ 90] endrepeat [ 21]
+  [ 92] ret
+end
+
+on hLeft
+  [  0] getglobal 41 ............................ <gClickLast>
+  [  2] pushint8 13 ............................. <13>
+  [  4] get 6 ................................... <the locH of sprite gClickLast>
+  [  6] setlocal 0 .............................. set vloch to the locH of sprite gClickLast
+  [  8] getglobal 41 ............................ <gClickLast>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <gClickLast, 1>
+  [ 14] extcall 29 .............................. puppetSprite(gClickLast, 1)
+  [ 16] pushint8 181 ............................ <181>
+  [ 19] setlocal 8
+  [ 21] getlocal 8
+  [ 23] pushint8 190 ............................ <190>
+  [ 26] lteq
+  [ 27] jmpifz [ 92] ............................ repeat with vX = 181 to 190
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] setlocal 16
+  [ 34] getlocal 16
+  [ 36] pushint8 10000 .......................... <10000>
+  [ 39] lteq
+  [ 40] jmpifz [ 56] ............................ repeat with vY = 1 to 10000
+  [ 43] pusharglistnoret 0 ...................... <>
+  [ 45] extcall 46 .............................. nothing()
+  [ 47] pushint8 1
+  [ 49] getlocal 16
+  [ 51] add
+  [ 52] setlocal 16
+  [ 54] endrepeat [ 34]
+  [ 56] getglobal 41 ............................ <gClickLast>
+  [ 58] getlocal 8 .............................. <vX>
+  [ 60] pushint8 35 ............................. <35>
+  [ 62] set 6 ................................... set the memberNum of sprite gClickLast to vX
+  [ 64] getlocal 0 .............................. <vloch>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] sub ..................................... <vloch - 5>
+  [ 69] setlocal 0 .............................. set vloch to vloch - 5
+  [ 71] getglobal 41 ............................ <gClickLast>
+  [ 73] getlocal 0 .............................. <vloch>
+  [ 75] pushint8 13 ............................. <13>
+  [ 77] set 6 ................................... set the locH of sprite gClickLast to vloch
+  [ 79] pusharglistnoret 0 ...................... <>
+  [ 81] extcall 6 ............................... updateStage()
+  [ 83] pushint8 1
+  [ 85] getlocal 8
+  [ 87] add
+  [ 88] setlocal 8
+  [ 90] endrepeat [ 21]
+  [ 92] ret
+end
+
+on hDown
+  [  0] getglobal 41 ............................ <gClickLast>
+  [  2] pushint8 14 ............................. <14>
+  [  4] get 6 ................................... <the locV of sprite gClickLast>
+  [  6] setlocal 0 .............................. set vlocv to the locV of sprite gClickLast
+  [  8] getglobal 41 ............................ <gClickLast>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <gClickLast, 1>
+  [ 14] extcall 29 .............................. puppetSprite(gClickLast, 1)
+  [ 16] pushint8 201 ............................ <201>
+  [ 19] setlocal 8
+  [ 21] getlocal 8
+  [ 23] pushint8 218 ............................ <218>
+  [ 26] lteq
+  [ 27] jmpifz [ 92] ............................ repeat with vX = 201 to 218
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] setlocal 16
+  [ 34] getlocal 16
+  [ 36] pushint8 10000 .......................... <10000>
+  [ 39] lteq
+  [ 40] jmpifz [ 56] ............................ repeat with vY = 1 to 10000
+  [ 43] pusharglistnoret 0 ...................... <>
+  [ 45] extcall 46 .............................. nothing()
+  [ 47] pushint8 1
+  [ 49] getlocal 16
+  [ 51] add
+  [ 52] setlocal 16
+  [ 54] endrepeat [ 34]
+  [ 56] getglobal 41 ............................ <gClickLast>
+  [ 58] getlocal 8 .............................. <vX>
+  [ 60] pushint8 35 ............................. <35>
+  [ 62] set 6 ................................... set the memberNum of sprite gClickLast to vX
+  [ 64] getlocal 0 .............................. <vlocv>
+  [ 66] pushint8 3 .............................. <3>
+  [ 68] add ..................................... <vlocv + 3>
+  [ 69] setlocal 0 .............................. set vlocv to vlocv + 3
+  [ 71] getglobal 41 ............................ <gClickLast>
+  [ 73] getlocal 0 .............................. <vlocv>
+  [ 75] pushint8 14 ............................. <14>
+  [ 77] set 6 ................................... set the locV of sprite gClickLast to vlocv
+  [ 79] pusharglistnoret 0 ...................... <>
+  [ 81] extcall 6 ............................... updateStage()
+  [ 83] pushint8 1
+  [ 85] getlocal 8
+  [ 87] add
+  [ 88] setlocal 8
+  [ 90] endrepeat [ 21]
+  [ 92] ret
+end
+
+on hTrap
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 56 ............................. <"Drop2">
+  [  4] pusharglistnoret 2 ...................... <1, "Drop2">
+  [  6] extcall 60 .............................. puppetSound(1, "Drop2")
+  [  8] getglobal 42 ............................ <gClick>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <gClick, 1>
+  [ 14] extcall 29 .............................. puppetSprite(gClick, 1)
+  [ 16] pushint8 221 ............................ <221>
+  [ 19] setlocal 0
+  [ 21] getlocal 0
+  [ 23] pushint8 224 ............................ <224>
+  [ 26] lteq
+  [ 27] jmpifz [ 77] ............................ repeat with vX = 221 to 224
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] setlocal 8
+  [ 34] getlocal 8
+  [ 36] pushint8 10000 .......................... <10000>
+  [ 39] lteq
+  [ 40] jmpifz [ 56] ............................ repeat with vY = 1 to 10000
+  [ 43] pusharglistnoret 0 ...................... <>
+  [ 45] extcall 46 .............................. nothing()
+  [ 47] pushint8 1
+  [ 49] getlocal 8
+  [ 51] add
+  [ 52] setlocal 8
+  [ 54] endrepeat [ 34]
+  [ 56] getglobal 42 ............................ <gClick>
+  [ 58] getlocal 0 .............................. <vX>
+  [ 60] pushint8 35 ............................. <35>
+  [ 62] set 6 ................................... set the memberNum of sprite gClick to vX
+  [ 64] pusharglistnoret 0 ...................... <>
+  [ 66] extcall 6 ............................... updateStage()
+  [ 68] pushint8 1
+  [ 70] getlocal 0
+  [ 72] add
+  [ 73] setlocal 0
+  [ 75] endrepeat [ 21]
+  [ 77] ret
+end

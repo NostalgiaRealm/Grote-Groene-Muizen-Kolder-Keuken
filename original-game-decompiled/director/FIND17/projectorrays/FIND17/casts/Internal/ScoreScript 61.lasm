@@ -1,0 +1,25 @@
+on mouseUp
+  [  0] getglobal 16 ............................ <stuff>
+  [  2] pushcons 0 .............................. <"pots">
+  [  4] pusharglist 2 ........................... <stuff, "pots">
+  [  6] extcall 18 .............................. <getOne(stuff, "pots")>
+  [  8] setlocal 0 .............................. set soundnum to getOne(stuff, "pots")
+  [ 10] pushsymb 11 ............................. <#playFile>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pusharglist 0 ........................... <>
+  [ 16] thebuiltin 19 ........................... <the pathName>
+  [ 18] pushcons 8 .............................. <"roomsnds\\">
+  [ 20] joinstr ................................. <the pathName & "roomsnds\\">
+  [ 21] getglobal 17 ............................ <room>
+  [ 23] joinstr ................................. <the pathName & "roomsnds\\" & room>
+  [ 24] getlocal 0 .............................. <soundnum>
+  [ 26] joinstr ................................. <the pathName & "roomsnds\\" & room & soundnum>
+  [ 27] pushcons 16 ............................. <".aif">
+  [ 29] joinstr ................................. <the pathName & "roomsnds\\" & room & soundnum & ".aif">
+  [ 30] pusharglistnoret 3 ...................... <1, the pathName & "roomsnds\\" & room & soundnum & ".aif">
+  [ 32] extcall 12 .............................. sound playFile 1, the pathName & "roomsnds\\" & room & soundnum & ".aif"
+  [ 34] pushcons 24 ............................. <"pots">
+  [ 36] pusharglistnoret 1 ...................... <"pots">
+  [ 38] extcall 3 ............................... go("pots")
+  [ 40] ret
+end

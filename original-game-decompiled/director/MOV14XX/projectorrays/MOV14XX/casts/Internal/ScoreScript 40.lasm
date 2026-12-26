@@ -1,0 +1,81 @@
+on exitFrame
+  [  0] pusharglist 0 ........................... <[:]>
+  [  2] pushproplist ............................ <[:]>
+  [  3] setglobal 67 ............................ set gSpritePosh to [:]
+  [  5] pusharglist 0 ........................... <[:]>
+  [  7] pushproplist ............................ <[:]>
+  [  8] setglobal 68 ............................ set gSpritePosv to [:]
+  [ 10] getglobal 72 ............................ <gPlayedList>
+  [ 12] pusharglist 1 ........................... <gPlayedList>
+  [ 14] extcall 57 .............................. <voidp(gPlayedList)>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 19] jmpifz [ 55] ............................ if voidp(gPlayedList) <> 1 then
+  [ 22] getglobal 72 ............................ <gPlayedList>
+  [ 24] getmovieprop 74 ......................... <the movieName>
+  [ 26] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 28] extcall 71 .............................. <getaProp(gPlayedList, the movieName)>
+  [ 30] pushzero ................................ <0>
+  [ 31] eq ...................................... <getaProp(gPlayedList, the movieName) = 0>
+  [ 32] jmpifz [ 55] ............................ if getaProp(gPlayedList, the movieName) = 0 then
+  [ 35] pushsymb 59 ............................. <#playFile>
+  [ 37] pushint8 2 .............................. <2>
+  [ 39] pushcons 0 .............................. <"sounds\\G14.aif">
+  [ 41] pusharglistnoret 3 ...................... <2, "sounds\\G14.aif">
+  [ 43] extcall 60 .............................. sound playFile 2, "sounds\\G14.aif"
+  [ 45] getglobal 72 ............................ <gPlayedList>
+  [ 47] getmovieprop 74 ......................... <the movieName>
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 53] extcall 75 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 55] pushint8 26 ............................. <26>
+  [ 57] setlocal 0
+  [ 59] getlocal 0
+  [ 61] pushint8 44 ............................. <44>
+  [ 63] lteq
+  [ 64] jmpifz [115] ............................ repeat with vX = 26 to 44
+  [ 67] getlocal 0 .............................. <vX>
+  [ 69] pushint8 35 ............................. <35>
+  [ 71] get 6 ................................... <the memberNum of sprite vX>
+  [ 73] pushzero ................................ <0>
+  [ 74] nteq .................................... <the memberNum of sprite vX <> 0>
+  [ 75] jmpifz [106] ............................ if the memberNum of sprite vX <> 0 then
+  [ 78] getglobal 67 ............................ <gSpritePosh>
+  [ 80] getlocal 0 .............................. <vX>
+  [ 82] getlocal 0 .............................. <vX>
+  [ 84] pushint8 13 ............................. <13>
+  [ 86] get 6 ................................... <the locH of sprite vX>
+  [ 88] pusharglistnoret 3 ...................... <gSpritePosh, vX, the locH of sprite vX>
+  [ 90] extcall 66 .............................. addProp(gSpritePosh, vX, the locH of sprite vX)
+  [ 92] getglobal 68 ............................ <gSpritePosv>
+  [ 94] getlocal 0 .............................. <vX>
+  [ 96] getlocal 0 .............................. <vX>
+  [ 98] pushint8 14 ............................. <14>
+  [100] get 6 ................................... <the locV of sprite vX>
+  [102] pusharglistnoret 3 ...................... <gSpritePosv, vX, the locV of sprite vX>
+  [104] extcall 66 .............................. addProp(gSpritePosv, vX, the locV of sprite vX)
+  [106] pushint8 1
+  [108] getlocal 0
+  [110] add
+  [111] setlocal 0
+  [113] endrepeat [ 59]
+  [115] pushint8 2 .............................. <2>
+  [117] pusharglist 1 ........................... <2>
+  [119] extcall 61 .............................. <soundBusy(2)>
+  [121] jmpifz [141] ............................ repeat while soundBusy(2)
+  [124] pusharglist 0 ........................... <>
+  [126] thebuiltin 76 ........................... <the mouseDown>
+  [128] jmpifz [139] ............................ if the mouseDown then
+  [131] pushsymb 88 ............................. <#stop>
+  [133] pushint8 2 .............................. <2>
+  [135] pusharglistnoret 2 ...................... <2>
+  [137] extcall 60 .............................. sound stop 2
+  [139] endrepeat [115]
+  [141] pusharglist 0 ........................... <>
+  [143] thebuiltin 12 ........................... <the frame>
+  [145] pushint8 1 .............................. <1>
+  [147] add ..................................... <the frame + 1>
+  [148] pusharglistnoret 1 ...................... <the frame + 1>
+  [150] extcall 13 .............................. go(the frame + 1)
+  [152] ret
+end

@@ -1,0 +1,195 @@
+{
+ "movie": "MOV17XX",
+ "file": "MOV17XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 3,
+  "maxMember": 17,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 25,
+  "platform": 2,
+  "protection": 10604,
+  "checksum": 612915942
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 1
+  },
+  {
+   "name": "C1",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C2",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C3",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C4",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C5",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C6",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C7",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C8",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C9",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C10",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C11",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C12",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C13",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C14",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C15",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C16",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C17",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C18",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C19",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C20",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C21",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C22",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C23",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C24",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "C25",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "mov17",
+   "filePath": "C:\\MMaths\\files\\mov17.cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 465,
+  "CAS*": 26,
+  "CASt": 538,
+  "CLUT": 2,
+  "Cinf": 26,
+  "FXmp": 1,
+  "Fmap": 2,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 2,
+  "Lscr": 145,
+  "MCsL": 1,
+  "RIFX": 1,
+  "SCRF": 1,
+  "SCVW": 2,
+  "STXT": 2,
+  "Sord": 1,
+  "THUM": 9,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "ccl ": 25,
+  "imap": 1,
+  "mmap": 1,
+  "snd ": 1
+ },
+ "members": 537,
+ "scripts": 59,
+ "handlers": 71
+}

@@ -1,0 +1,69 @@
+{
+ "movie": "MOV19XX",
+ "file": "MOV19XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 96,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 15,
+  "platform": 2,
+  "protection": 3088,
+  "checksum": 98112774
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "mov19",
+   "filePath": "C:\\MMaths\\files\\mov19.cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 48,
+  "CAS*": 10,
+  "CASt": 60,
+  "CLUT": 2,
+  "Cinf": 10,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 2,
+  "Lscr": 17,
+  "MCsL": 1,
+  "RIFX": 1,
+  "SCRF": 2,
+  "STXT": 1,
+  "Sord": 1,
+  "THUM": 21,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "ccl ": 7,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 60,
+ "scripts": 9,
+ "handlers": 11
+}

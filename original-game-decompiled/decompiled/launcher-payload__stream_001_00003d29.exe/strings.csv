@@ -1,0 +1,227 @@
+address,length,type,value,referenced_from_functions
+1010:6cac,16,string,INSTALL_RESULT,
+1010:6cbc,12,string,GLBSINST.%$,
+1010:6cc8,12,string,GLBSInstall,
+1010:6cd4,16,string,Internal Error,
+1010:6ce4,22,string,Installation Aborted!,
+1010:6cfa,54,string,Software\Microsoft\Windows\CurrentVersion\SharedDLLs,
+1010:6d30,17,string,CreateDirectoryA,
+1010:6d42,18,string,RemoveDirectoryA,
+1010:6d54,12,string,DeleteFileA,
+1010:6d60,20,string,SetFileAttributesA,
+1010:6d74,21,string,GetCurrentDirectoryA,
+1010:6d8a,15,string,FindFirstFileA,
+1010:6d9a,14,string,FindNextFileA,
+1010:6da8,10,string,FindClose,
+1010:6db2,10,string,MoveFileA,
+1010:6dbc,12,string,CreateFileA,
+1010:6dc8,9,string,ReadFile,
+1010:6dd2,10,string,WriteFile,
+1010:6ddc,16,string,SetFilePointer,
+1010:6dec,22,string,DosDateTimeToFileTime,
+1010:6e02,12,string,SetFileTime,
+1010:6e0e,12,string,GetFileTime,
+1010:6e1a,22,string,FileTimeToDosDateTime,
+1010:6e30,24,string,LocalFileTimeToFileTime,
+1010:6e48,24,string,FileTimeToLocalFileTime,
+1010:6e60,12,string,CloseHandle,
+1010:6e6c,22,string,GetVolumeInformationA,
+1010:6e82,14,string,GetVersionExA,
+1010:6e90,20,string,GetSystemDirectoryA,
+1010:6ea4,20,string,GetFileAttributesA,
+1010:6eb8,18,string,GetDiskFreeSpaceA,
+1010:6eca,12,string,MoveFileExA,
+1010:6ed6,15,string,CreateProcessA,
+1010:6ee6,19,string,GetExitCodeProcess,
+1010:6efa,16,string,RegCreateKeyExA,
+1010:6f0a,14,string,RegOpenKeyExA,
+1010:6f18,16,string,RegSetValueExA,
+1010:6f28,17,string,RegQueryValueExA,
+1010:6f3a,12,string,RegCloseKey,
+1010:6f46,14,string,RegDeleteKeyA,
+1010:6f54,14,string,RegEnumKeyExA,
+1010:6f62,16,string,RegDeleteValueA,
+1010:6f72,14,string,VerFindFileA,
+1010:6f80,16,string,VerInstallFileA,
+1010:6f90,20,string,GetFileVersionInfoA,
+1010:6fa4,16,string,VerQueryValueA,
+1010:6fb4,12,string,GLBSWizard,
+1010:6fc4,8,string,Update,
+1010:6fe2,14,string,Ctl3dRegister,
+1010:6ff0,16,string,Ctl3dUnregister,
+1010:7000,18,string,Ctl3dAutoSubclass,
+1010:7012,19,string,Ctl3dDlgFramePaint,
+1010:7026,19,string,Ctl3dSubclassDlgEx,
+1010:703a,10,string,WiseInst,
+1010:7044,10,string,%CMDLINE%,
+1010:7050,16,string,All files (*.*),
+1010:706a,12,string,Environment,
+1010:7076,10,string,%RESTART%,
+1010:7080,22,string,/C %WIN%\_MSRSTRT.EXE,
+1010:7098,8,string,COMSPEC,
+1010:70a4,20,string,%WIN%\_MSRSTRT.EXE,
+1010:70b8,9,string,HELPFILE,
+1010:70cc,36,string,%s	%02d/%02d/%02d	   %02d:%02d	%ld,
+1010:70f0,8,string,CANCEL,
+1010:7110,24,string,"INI New: Created INI
+",
+1010:712a,8,string,PROGMAN,
+1010:7142,12,string,MSVIDEO.DLL,
+1010:714e,14,string,_MCIWNDCREATE,
+1010:715c,13,string,ODBCCP32.DLL,
+1010:716a,14,string,ODBCINST.DLL,
+1010:7178,24,string,SQLInstallDriverManager,
+1010:7190,17,string,SQLInstallDriver,
+1010:71a2,20,string,SQLConfigDataSource,
+1010:71ba,12,string,%ld.%ld.%ld,
+1010:71d0,28,string,%02d/%02d/%02d %d:%02d:%02d,
+1010:71ec,12,string,%d.%d.%d.%d,
+1010:71f8,16,string,RegisteredOwner,
+1010:7208,24,string,RegisteredOrganization,
+1010:7220,45,string,SOFTWARE\Microsoft\Windows NT\CurrentVersion,
+1010:724e,10,string,USER.EXE,
+1010:7258,12,string,W32SYS.DLL,
+1010:7264,14,string,GETWIN32SINFO,
+1010:72ae,12,string,INSTALL.LOG,
+1010:72d2,38,string,"Version: Following file not copied.
+",
+1010:72fc,12,string,/REGSERVER,
+1010:731a,14,string,OleInitialize,
+1010:7332,18,string,DllRegisterServer,
+1010:7344,16,string,OleUninitialize,
+1010:7354,30,string,"Could not Self-Register: %s
+",
+1010:7372,20,string,"Self-Register: %s
+",
+1010:7386,28,string,Shared DLL counter ignored:,
+1010:73d2,10,string,sLanguage,
+1010:73e2,28,string,Control Panel\International,
+1010:7404,10,string,SharedDir,
+1010:740e,48,string,SOFTWARE\Microsoft\Windows\CurrentVersion\Setup,
+1010:7446,7,string,\Fonts,
+1010:744e,6,string,FONTS,
+1010:7456,12,string,DISK_NUMBER,
+1010:7462,22,string,In Use: %s Not Copied,
+1010:7478,10,string,Overwrite,
+1010:7488,12,string,File %s: %s,
+1010:7494,16,string,Backup Copy: %s,
+1010:74a4,54,string,"INI File: %s
+INI Sect: %s
+INI Item: %s
+INI Val: %s",
+1010:74da,12,string,"
+INI Old: ",
+1010:74e6,28,string,"Icon Name: %s
+Icon Cmd: %s",
+1010:7502,15,string,Icon Group: %s,
+1010:7512,15,string,Remove Key: %s,
+1010:7522,27,string,"RegDB Key: %s
+RegDB Val: ",
+1010:753e,15,string,"
+RegDB Name: ",
+1010:754e,15,string,"
+RegDB Type: ",
+1010:755e,15,string,"
+RegDB Root: ",
+1010:7572,16,string,"RegDB Old: %s
+",
+1010:7582,59,string,"***  Installation Started %s  ***
+Title: %s
+Source: %s
+",
+1010:75be,90,string,"Uninstall MIF: %s
+Manufacturer: %s
+Product: %s
+Version Number: %s
+Serial Number: %s
+",
+1010:7618,16,string,"Made Dir: %s
+",
+1010:762e,12,string,%BACKUPDIR%,
+1010:763a,40,string,"Date/Time: Following file not copied.
+",
+1010:7662,18,string," File Copy: %s
+",
+1010:7696,8,string,RESTART,
+1010:769e,62,string,System\CurrentControlSet\Control\Session Manager\Environment,
+1010:76e6,14,string,AUTOEXEC.BAT,
+1010:7700,21,string,SET PATH=%s;%%PATH%%,
+1010:7716,11,string,CONFIG.SYS,
+1010:7722,11,string,SYSTEM.INI,
+1010:7746,8,string,device=,
+1010:774e,14,string,Add Device: ,
+1010:775c,8,string,GROUPS,
+1010:7770,12,string,%s\Fonts\%s,
+1010:777c,28,string,Software\Microsoft\Windows,
+1010:779c,22,string,\CurrentVersion\Fonts,
+1010:77b2,6,string,Fonts,
+1010:77bc,24,string,%TEMP%\%W32INST_PATH_%,
+1010:77d4,8,string,IsAdmin,
+1010:77dc,6,string,files,
+1010:77e2,8,string,buffers,
+1010:77ea,10,string,"Files=%d
+",
+1010:77f4,12,string,"Buffers=%d
+",
+1010:7802,14,string,DirectXSetup,
+1010:7810,14,string,DirectXSetupA,
+1010:781e,38,string,"DirectX: Could not install, error %d.",
+1010:7862,34,string,"File Edit: %s
+Backup Copy: %s
+",
+1010:789e,7,string,KERNEL,
+1010:78a6,18,string,LoadLibraryEx32W,
+1010:78b8,16,string,FreeLibrary32W,
+1010:78c8,18,string,GetProcAddress32W,
+1010:78da,12,string,CallProc32W,
+1010:78e6,18,string,GetVDMPointer32W,
+1010:78f8,13,string,KERNEL32.DLL,
+1010:7906,14,string,ADVAPI32.DLL,
+1010:7914,12,string,VERSION.DLL,
+1010:7920,9,string,PASSWORD,
+1010:7930,12,string,WININIT.INI,
+1010:793c,8,string,rename,
+1010:7944,24,string,"del %s
+rename %s %s
+",
+1010:795c,20,string,%WIN%\_MSSETUP.BAT,
+1010:7970,25,string,\VarFileInfo\Translation,
+1010:7998,21,string,"User Rights: Admin
+",
+1010:79b6,14,string,WNetGetUserA,
+1010:79c4,12,string,WNETGETUSER,
+1010:79d0,12,string,WNETGETCAPS,
+1010:79dc,16,string,MNETNETWORKENUM,
+1010:79ec,18,string,MNETSETNEXTTARGET,
+1010:7a0e,8,string,Success,
+1010:7a1a,7,string,Failed,
+1010:7a22,36,string,Installation terminated abnormally.,
+1018:005a,8,string,Windows,
+1018:0063,9,string,System,
+1018:006c,9,string,System32,
+1018:007e,10,string,Source,
+1018:0366,26,string,"R6000
+- stack overflow
+",1000:1004
+1018:0382,31,string,"R6003
+- integer divide by 0
+",
+1018:03a3,44,string,"R6009
+- not enough space for environment
+",
+1018:03d1,33,string,"R6018
+- unexpected heap error
+",
+1018:03f9,16,string,run-time error ,
+1018:040b,45,string,"R6002
+- floating-point support not loaded
+",
+1060:0012,14,string,MS Sans Serif,
+1068:0012,14,string,MS Sans Serif,
+1068:0086,10,string,Cancel,
+1070:0012,14,string,MS Sans Serif,
+1070:002f,7,string,Cancel,
+1078:0012,14,string,MS Sans Serif,
+1078:0097,9,string,Cancel,
+1080:0012,14,string,MS Sans Serif,
+1080:0066,10,string,Cancel,

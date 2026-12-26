@@ -1,0 +1,6 @@
+on bored
+  [  0] pushcons 0 .............................. <"bored">
+  [  2] pusharglistnoret 1 ...................... <"bored">
+  [  4] extcall 17 .............................. play frame "bored"
+  [  6] ret
+end

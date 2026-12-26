@@ -1,0 +1,22 @@
+on exitFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 46 .............................. unLoad()
+  [  4] pushcons 0 .............................. <EMPTY>
+  [  6] pushint8 3 .............................. <3>
+  [  8] set 0 ................................... set the keyDownScript to EMPTY
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] getobjprop 39 ........................... <the soundBusy of 1>
+  [ 14] jmpifz [ 34] ............................ repeat while the soundBusy of 1
+  [ 17] pusharglist 0 ........................... <>
+  [ 19] thebuiltin 40 ........................... <the mouseDown>
+  [ 21] jmpifz [ 32] ............................ if the mouseDown then
+  [ 24] pushsymb 56 ............................. <#stop>
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] pusharglistnoret 2 ...................... <1>
+  [ 30] extcall 24 .............................. sound stop 1
+  [ 32] endrepeat [ 10]
+  [ 34] pushcons 8 .............................. <"setup">
+  [ 36] pusharglistnoret 1 ...................... <"setup">
+  [ 38] extcall 5 ............................... go("setup")
+  [ 40] ret
+end

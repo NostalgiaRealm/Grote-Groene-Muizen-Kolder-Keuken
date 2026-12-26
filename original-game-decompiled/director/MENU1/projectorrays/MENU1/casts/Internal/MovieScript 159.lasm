@@ -1,0 +1,88 @@
+on startMovie
+  [  0] getmovieprop 33 ......................... <the searchPath>
+  [  2] pusharglist 1 ........................... <the searchPath>
+  [  4] extcall 32 .............................. <count(the searchPath)>
+  [  6] pushint8 2 .............................. <2>
+  [  8] nteq .................................... <count(the searchPath) <> 2>
+  [  9] jmpifz [ 21] ............................ if count(the searchPath) <> 2 then
+  [ 12] getmovieprop 34 ......................... <the moviePath>
+  [ 14] getmovieprop 34 ......................... <the moviePath>
+  [ 16] pusharglist 2 ........................... <[the moviePath, the moviePath]>
+  [ 18] pushlist ................................ <[the moviePath, the moviePath]>
+  [ 19] setmovieprop 33 ......................... set the searchPath to [the moviePath, the moviePath]
+  [ 21] getmovieprop 33 ......................... <the searchPath>
+  [ 23] pushint8 2 .............................. <2>
+  [ 25] pusharglist 2 ........................... <the searchPath, 2>
+  [ 27] extcall 9 ............................... <getAt(the searchPath, 2)>
+  [ 29] setlocal 0 .............................. set path to getAt(the searchPath, 2)
+  [ 31] pushcons 0 .............................. <"temp">
+  [ 33] pusharglist 1 ........................... <"temp">
+  [ 35] extcall 35 .............................. <castLib "temp">
+  [ 37] getlocal 0 .............................. <path>
+  [ 39] pushcons 8 .............................. <"saves.Cst">
+  [ 41] joinstr ................................. <path & "saves.Cst">
+  [ 42] setobjprop 36 ........................... set the fileName of castLib "temp" to path & "saves.Cst"
+  [ 44] pushint8 5 .............................. <5>
+  [ 46] pushint8 31 ............................. <31>
+  [ 48] pushint8 14 ............................. <14>
+  [ 50] pushint8 24 ............................. <24>
+  [ 52] pushint8 12 ............................. <12>
+  [ 54] pushint8 19 ............................. <19>
+  [ 56] pushint8 22 ............................. <22>
+  [ 58] pushint8 3 .............................. <3>
+  [ 60] pushint8 18 ............................. <18>
+  [ 62] pushint8 8 .............................. <8>
+  [ 64] pushint8 11 ............................. <11>
+  [ 66] pushint8 13 ............................. <13>
+  [ 68] pushint8 34 ............................. <34>
+  [ 70] pushint8 41 ............................. <41>
+  [ 72] pushint8 35 ............................. <35>
+  [ 74] pushint8 46 ............................. <46>
+  [ 76] pushint8 37 ............................. <37>
+  [ 78] pushint8 10 ............................. <10>
+  [ 80] pushint8 39 ............................. <39>
+  [ 82] pusharglist 19 .......................... <[5, 31, 14, 24, 12, 19, 22, 3, 18, 8, 11, 13, 34, 41, 35, 46, 37, 10, 39]>
+  [ 84] pushlist ................................ <[5, 31, 14, 24, 12, 19, 22, 3, 18, 8, 11, 13, 34, 41, 35, 46, 37, 10, 39]>
+  [ 85] setglobal 70 ............................ set gSpritelist to [5, 31, 14, 24, 12, 19, 22, 3, 18, 8, 11, 13, 34, 41, 35, 46, 37, 10, 39]
+  [ 87] pusharglistnoret 0 ...................... <>
+  [ 89] localcall 2 ............................. clear_most_globals()
+  [ 91] ret
+end
+
+on stopMovie
+  [  0] pushcons 16 ............................. <"temp">
+  [  2] pusharglist 1 ........................... <"temp">
+  [  4] extcall 35 .............................. <castLib "temp">
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 11 ........................... <the pathName>
+  [ 10] pushcons 24 ............................. <"temp.Cst">
+  [ 12] joinstr ................................. <the pathName & "temp.Cst">
+  [ 13] setobjprop 36 ........................... set the fileName of castLib "temp" to the pathName & "temp.Cst"
+  [ 15] pushcons 32 ............................. <" ">
+  [ 17] pushcons 40 ............................. <"list">
+  [ 19] pushzero ................................ <0>
+  [ 20] put 22 .................................. put " " into field "list"
+  [ 22] ret
+end
+
+on clear_most_globals
+  [  0] getglobal 70 ............................ <gSpritelist>
+  [  2] setlocal 0 .............................. set localspritelist to gSpritelist
+  [  4] getglobal 1 ............................. <gLevel>
+  [  6] setlocal 8 .............................. set locallevel to gLevel
+  [  8] getglobal 38 ............................ <gPlayedList>
+  [ 10] setlocal 16 ............................. set localplayedlist to gPlayedList
+  [ 12] getglobal 74 ............................ <gLang>
+  [ 14] setlocal 24 ............................. set language to gLang
+  [ 16] pusharglistnoret 0 ...................... <>
+  [ 18] extcall 39 .............................. clearGlobals()
+  [ 20] getlocal 0 .............................. <localspritelist>
+  [ 22] setglobal 70 ............................ set gSpritelist to localspritelist
+  [ 24] getlocal 16 ............................. <localplayedlist>
+  [ 26] setglobal 38 ............................ set gPlayedList to localplayedlist
+  [ 28] getlocal 8 .............................. <locallevel>
+  [ 30] setglobal 1 ............................. set gLevel to locallevel
+  [ 32] getlocal 24 ............................. <language>
+  [ 34] setglobal 74 ............................ set gLang to language
+  [ 36] ret
+end

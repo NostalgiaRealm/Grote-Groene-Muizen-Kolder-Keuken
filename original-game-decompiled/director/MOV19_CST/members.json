@@ -1,0 +1,169 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "Tilesbg",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   32,
+   -18,
+   677,
+   466
+  ],
+  "width": 645,
+  "height": 484,
+  "regY": 224,
+  "regX": 354,
+  "pitch": 646,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "8286ffee002001d202a5240000000000000000e001620008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1672,
+  "children": [
+   "BITD:11@0x950",
+   "THUM:7@0x9d60c"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "Palette 11",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 32,
+  "castOffset": 1764,
+  "children": [
+   "CLUT:33@0x35f7a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "rabbit",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1830,
+  "children": [
+   "snd :16@0x36582"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Cat1",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1892,
+  "children": [
+   "snd :18@0x38006"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Pig2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1952,
+  "children": [
+   "snd :20@0x3e6d0"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "duck",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 2012,
+  "children": [
+   "snd :22@0x4fba6"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Dog2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 2072,
+  "children": [
+   "snd :24@0x59460"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Hen2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 25,
+  "castOffset": 2132,
+  "children": [
+   "snd :26@0x8b60e"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Turn",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 9,
+  "section": 27,
+  "castOffset": 2192,
+  "children": [
+   "snd :28@0x94c60"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Plce",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 10,
+  "section": 29,
+  "castOffset": 2252,
+  "children": [
+   "snd :30@0x9a1b6"
+  ]
+ }
+]

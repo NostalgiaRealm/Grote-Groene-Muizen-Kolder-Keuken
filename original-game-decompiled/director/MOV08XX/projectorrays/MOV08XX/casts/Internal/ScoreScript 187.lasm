@@ -1,0 +1,29 @@
+on enterFrame
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 48 ............................. <48>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with a = 1 to 48
+  [ 12] getlocal 0 .............................. <a>
+  [ 14] pushzero ................................ <0>
+  [ 15] pusharglistnoret 2 ...................... <a, 0>
+  [ 17] extcall 23 .............................. puppetSprite(a, 0)
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] pusharglistnoret 0 ...................... <>
+  [ 30] extcall 18 .............................. updateStage()
+  [ 32] pusharglistnoret 0 ...................... <>
+  [ 34] extcall 30 .............................. hPuppetsOff()
+  [ 36] ret
+end
+
+on exitFrame
+  [  0] pushcons 0 .............................. <"quittofind">
+  [  2] pusharglistnoret 1 ...................... <"quittofind">
+  [  4] extcall 9 ............................... go("quittofind")
+  [  6] ret
+end

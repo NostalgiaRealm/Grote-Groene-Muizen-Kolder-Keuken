@@ -1,0 +1,835 @@
+[
+ {
+  "sha256": "70728a25533eccadb5da0fff0b171e95ce97331e3f8cc9736c9fad4d48c7d5b2",
+  "size": 104688,
+  "locations": [
+   "extracted/GO.EXE__wise/_unnamed/stream_001_00003d29.exe",
+   "extracted/SETUP.EXE__wise/_unnamed/stream_001_00003f75.exe"
+  ],
+  "primary_location": "extracted/GO.EXE__wise/_unnamed/stream_001_00003d29.exe",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "79a6d0024d14a70d7f739ab98b87670d0415a5eeeda772dec9f15efe3572a427",
+  "size": 5607,
+  "locations": [
+   "extracted/GO.EXE__wise/_unnamed/stream_002_000122f5.exe",
+   "extracted/SETUP.EXE__wise/_unnamed/stream_002_00012541.exe"
+  ],
+  "primary_location": "extracted/GO.EXE__wise/_unnamed/stream_002_000122f5.exe",
+  "format": "MZ ('Invalid NT Headers signature.')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "3b6ca4475c020f6e5a16a9a704d09feea85ff2a6fcdbb3e1fedddbb8bf309377",
+  "size": 3584,
+  "locations": [
+   "extracted/GO.EXE__wise/_unnamed/stream_003_000131ac.exe",
+   "extracted/SETUP.EXE__wise/_unnamed/stream_003_000133f8.exe"
+  ],
+  "primary_location": "extracted/GO.EXE__wise/_unnamed/stream_003_000131ac.exe",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x400000",
+  "entry": "0x401000",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 7,
+  "version": {},
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 146,
+    "rawsize": 512,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x2000",
+    "vsize": 53,
+    "rawsize": 512,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x3000",
+    "vsize": 20,
+    "rawsize": 512,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x4000",
+    "vsize": 340,
+    "rawsize": 512,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x5000",
+    "vsize": 70,
+    "rawsize": 512,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 512,
+  "timestamp": 854572318,
+  "has_reloc": true,
+  "export_dll_name": "REBOOTNT.EXE",
+  "imports": {
+   "KERNEL32.dll": 3,
+   "USER32.dll": 1,
+   "ADVAPI32.dll": 3
+  }
+ },
+ {
+  "sha256": "cd6f14a5348d963c27367906d477aa29cffac3be5f19e129ec81e0ad54cf3b7d",
+  "size": 7168,
+  "locations": [
+   "extracted/SETUP.EXE__wise/TEMP/W32INST_PATH_"
+  ],
+  "primary_location": "extracted/SETUP.EXE__wise/TEMP/W32INST_PATH_",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x10000000",
+  "entry": "0x10001000",
+  "is_dll": true,
+  "exports": [
+   "DoService",
+   "IsAdmin",
+   "ShellLink"
+  ],
+  "n_imports": 25,
+  "version": {},
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 2306,
+    "rawsize": 2560,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x2000",
+    "vsize": 1150,
+    "rawsize": 1536,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x3000",
+    "vsize": 132,
+    "rawsize": 512,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x4000",
+    "vsize": 784,
+    "rawsize": 1024,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x5000",
+    "vsize": 262,
+    "rawsize": 512,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 2560,
+  "timestamp": 864319958,
+  "has_reloc": true,
+  "export_dll_name": "W32INST.DLL",
+  "imports": {
+   "KERNEL32.dll": 13,
+   "USER32.dll": 2,
+   "ADVAPI32.dll": 7,
+   "ole32.dll": 3
+  }
+ },
+ {
+  "sha256": "ab01b852e7eb98c3875abfe51ea2e0aabce0a0d2210e6b572bb675cf3a6e38f2",
+  "size": 1215488,
+  "locations": [
+   "extracted/projector-overlay/MMATHS95_pe_image.exe"
+  ],
+  "primary_location": "extracted/projector-overlay/MMATHS95_pe_image.exe",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x400000",
+  "entry": "0x50004f",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 408,
+  "version": {
+   "CompanyName": "Macromedia, Inc.",
+   "FileDescription": "Projector Skeleton",
+   "FileVersion": "5.0r134",
+   "InternalName": "PROJECTR",
+   "LegalCopyright": "Copyright \u00c2\u00a9 1985-1996 Macromedia, Inc.",
+   "LegalTrademarks": "Director\u00c2\u00ae is a registered trademark of Macromedia",
+   "OriginalFilename": "Projectr.skl",
+   "ProductName": "Macromedia Director",
+   "ProductVersion": "5.0"
+  },
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 1074112,
+    "rawsize": 1074176,
+    "chars": "0x60000020"
+   },
+   {
+    "name": "MacroMix",
+    "va": "0x108000",
+    "vsize": 6649,
+    "rawsize": 6656,
+    "chars": "0x60000020"
+   },
+   {
+    "name": "MacroMix",
+    "va": "0x10a000",
+    "vsize": 15588,
+    "rawsize": 15872,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".bss",
+    "va": "0x10e000",
+    "vsize": 30988,
+    "rawsize": 0,
+    "chars": "0xc0000080"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x116000",
+    "vsize": 7392,
+    "rawsize": 7680,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x118000",
+    "vsize": 22776,
+    "rawsize": 23040,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x11e000",
+    "vsize": 10354,
+    "rawsize": 10752,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".rsrc",
+    "va": "0x121000",
+    "vsize": 14008,
+    "rawsize": 14336,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x125000",
+    "vsize": 61724,
+    "rawsize": 61952,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 1096704,
+  "timestamp": 826955125,
+  "has_reloc": true,
+  "imports": {
+   "MSVFW32.dll": 3,
+   "KERNEL32.dll": 107,
+   "USER32.dll": 165,
+   "GDI32.dll": 106,
+   "WINMM.dll": 19,
+   "comdlg32.dll": 4,
+   "SHELL32.dll": 1,
+   "ole32.dll": 3
+  }
+ },
+ {
+  "sha256": "894919a6b437c29f31938cf85e6b5442930f2182d99dc134dd303959599a52cd",
+  "size": 63488,
+  "locations": [
+   "extracted/projector-overlay/xobglu16.dll"
+  ],
+  "primary_location": "extracted/projector-overlay/xobglu16.dll",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "42d6b465ba221beaf0b950ed3558c72488a77687622242ae80d8ff40a86e7115",
+  "size": 23552,
+  "locations": [
+   "extracted/projector-overlay/xobglu32.dll"
+  ],
+  "primary_location": "extracted/projector-overlay/xobglu32.dll",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x10000000",
+  "entry": "0x10001f52",
+  "is_dll": true,
+  "exports": [
+   "MyLoadLibrary32",
+   "ThunkCallFixed32",
+   "ThunkCallGeneral32",
+   "ThunkFreeLibrary32",
+   "ThunkFreeXMethHandle32",
+   "ThunkGetXMethData32",
+   "ThunkGetXMethHandle32",
+   "ThunkGetXMethResource32",
+   "ThunkGetXMethSize32",
+   "ThunkGetXObjectProcAddress32",
+   "_xxobj_Dispose32@4",
+   "thkBack_ThunkData32",
+   "thk_ThunkData32",
+   "xConvertMACToDosPath32",
+   "xConvertStrToSymbol32",
+   "xConvertSymbolToStr32",
+   "xFindFactory32",
+   "xGetLingoGlobal32",
+   "xSendPerform32",
+   "xSetLingoGlobal32",
+   "xShowMsg32",
+   "xfileDlg_Open32",
+   "xfileDlg_SaveAs32",
+   "xgetStageWindow32",
+   "xmem_AppendPtr32",
+   "xmem_Clone32",
+   "xmem_Copy32",
+   "xmem_Dispose32",
+   "xmem_Equal32",
+   "xmem_GetSize32",
+   "xmem_Lock32",
+   "xmem_New32",
+   "xmem_ReverseBytes32",
+   "xmem_SetSize32",
+   "xmem_Unlock32",
+   "xmem_ZeroPtr32",
+   "xstring_New32"
+  ],
+  "n_imports": 38,
+  "version": {},
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 10014,
+    "rawsize": 10240,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".bss",
+    "va": "0x4000",
+    "vsize": 1140,
+    "rawsize": 0,
+    "chars": "0xc0000080"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x5000",
+    "vsize": 123,
+    "rawsize": 512,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x6000",
+    "vsize": 4672,
+    "rawsize": 5120,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x8000",
+    "vsize": 1086,
+    "rawsize": 1536,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".edata",
+    "va": "0x9000",
+    "vsize": 1069,
+    "rawsize": 1536,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".rsrc",
+    "va": "0xa000",
+    "vsize": 16,
+    "rawsize": 512,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0xb000",
+    "vsize": 896,
+    "rawsize": 1024,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 10240,
+  "timestamp": 804553518,
+  "has_reloc": true,
+  "export_dll_name": "XOBGLU32.dll",
+  "imports": {
+   "KERNEL32.dll": 38
+  }
+ },
+ {
+  "sha256": "ccacdd9fc52056daf02d135f3231e37be548afa426f1461adbf8f8dd45c74b1d",
+  "size": 61862,
+  "locations": [
+   "original/disc/FILES/SMACKX16.X16",
+   "original/disc/SMACKX16.X16"
+  ],
+  "primary_location": "original/disc/FILES/SMACKX16.X16",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "cd9e8b59f6acf229e2a4eeffe83752aac6ba832245d7ae8790db2d314f9b381e",
+  "size": 102192,
+  "locations": [
+   "original/disc/FILES/SMACKX24.X24",
+   "original/disc/SMACKX24.X24"
+  ],
+  "primary_location": "original/disc/FILES/SMACKX24.X24",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "ee60e2eae0a62c407a3034adc80944d806062a5455cdd79a87dfdc2b061977f2",
+  "size": 110080,
+  "locations": [
+   "original/disc/FILES/SMACKX32.X32",
+   "original/disc/SMACKX32.X32"
+  ],
+  "primary_location": "original/disc/FILES/SMACKX32.X32",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x10000000",
+  "entry": "0x1000d950",
+  "is_dll": true,
+  "exports": [
+   "DllCanUnloadNow",
+   "DllGetClassForm",
+   "DllGetClassInfo",
+   "DllGetClassObject",
+   "DllGetInterface",
+   "_CopyData@20",
+   "_SetDirectSoundHWND@4",
+   "_SmackBufferBlit@32",
+   "_SmackBufferClear@8",
+   "_SmackBufferClose@4",
+   "_SmackBufferCopyPalette@12",
+   "_SmackBufferFocused@4",
+   "_SmackBufferFromScreen@16",
+   "_SmackBufferNewPalette@12",
+   "_SmackBufferOpen@24",
+   "_SmackBufferSetPalette@4",
+   "_SmackBufferString@8",
+   "_SmackBufferToBuffer@32",
+   "_SmackBufferToBufferTrans@36",
+   "_SmackClose@4",
+   "_SmackColorRemap@16",
+   "_SmackColorTrans@8",
+   "_SmackDoFrame@4",
+   "_SmackFrameRate@4",
+   "_SmackGetTrackData@12",
+   "_SmackGoto@8",
+   "_SmackNextFrame@4",
+   "_SmackOpen@12",
+   "_SmackSetSystemRes@4",
+   "_SmackSimulate@4",
+   "_SmackSoundCheck@0",
+   "_SmackSoundInTrack@8",
+   "_SmackSoundOnOff@8",
+   "_SmackSoundUseDirectSound@4",
+   "_SmackSoundUseMSS@4",
+   "_SmackSoundUseWin@0",
+   "_SmackSummary@8",
+   "_SmackToBuffer@28",
+   "_SmackToBufferRect@8",
+   "_SmackToScreen@28",
+   "_SmackVolumePan@16",
+   "_SmackWait@4",
+   "_TimerFunc@20",
+   "_WindowProc@16",
+   "_donemarker@20",
+   "_radfree@4",
+   "_radmalloc@4"
+  ],
+  "n_imports": 124,
+  "version": {
+   "CompanyName": "RAD Game Tools, Inc.",
+   "FileDescription": "Smacker Video Technology",
+   "FileVersion": "3.0L",
+   "LegalCopyright": "Copyright (C) 1994-97 RAD Game Tools, Inc.",
+   "LegalTrademarks": "Smacker is a trademark of RAD Game Tools, Inc.",
+   "ProductName": "Smacker",
+   "ProductVersion": "3.0L",
+   "Comments": "Thank you for using Smacker!"
+  },
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 57106,
+    "rawsize": 57344,
+    "chars": "0x60000020"
+   },
+   {
+    "name": "_UNSTEXT",
+    "va": "0xf000",
+    "vsize": 24832,
+    "rawsize": 25088,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x16000",
+    "vsize": 2980,
+    "rawsize": 3072,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x17000",
+    "vsize": 10572,
+    "rawsize": 7680,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x1a000",
+    "vsize": 3238,
+    "rawsize": 3584,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".rsrc",
+    "va": "0x1b000",
+    "vsize": 1996,
+    "rawsize": 2048,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x1c000",
+    "vsize": 6732,
+    "rawsize": 7168,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 82432,
+  "timestamp": 867095044,
+  "has_reloc": true,
+  "export_dll_name": "smackx32.dll",
+  "imports": {
+   "USER32.dll": 45,
+   "WINMM.dll": 13,
+   "KERNEL32.dll": 47,
+   "GDI32.dll": 19
+  }
+ },
+ {
+  "sha256": "e075a2c02f648bd43f1f94a321cafd1c008248c7c1d8e0c61ce006c0bc7bae9c",
+  "size": 79192,
+  "locations": [
+   "original/disc/GO.EXE"
+  ],
+  "primary_location": "original/disc/GO.EXE",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "5a69c2f4d9e9113f6b7aa923ccd3ea5ea660dfedf5bd16074fd21fb23a7ef0cd",
+  "size": 917621,
+  "locations": [
+   "original/disc/MMATHS16.EXE"
+  ],
+  "primary_location": "original/disc/MMATHS16.EXE",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "18f6a6992f62e288f62904e6f8bdc70f9faa37264697861e2a2326e9731143fc",
+  "size": 1393991,
+  "locations": [
+   "original/disc/MMATHS95.EXE"
+  ],
+  "primary_location": "original/disc/MMATHS95.EXE",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x400000",
+  "entry": "0x50004f",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 408,
+  "version": {
+   "CompanyName": "Macromedia, Inc.",
+   "FileDescription": "Projector Skeleton",
+   "FileVersion": "5.0r134",
+   "InternalName": "PROJECTR",
+   "LegalCopyright": "Copyright \u00c2\u00a9 1985-1996 Macromedia, Inc.",
+   "LegalTrademarks": "Director\u00c2\u00ae is a registered trademark of Macromedia",
+   "OriginalFilename": "Projectr.skl",
+   "ProductName": "Macromedia Director",
+   "ProductVersion": "5.0"
+  },
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 1074112,
+    "rawsize": 1074176,
+    "chars": "0x60000020"
+   },
+   {
+    "name": "MacroMix",
+    "va": "0x108000",
+    "vsize": 6649,
+    "rawsize": 6656,
+    "chars": "0x60000020"
+   },
+   {
+    "name": "MacroMix",
+    "va": "0x10a000",
+    "vsize": 15588,
+    "rawsize": 15872,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".bss",
+    "va": "0x10e000",
+    "vsize": 30988,
+    "rawsize": 0,
+    "chars": "0xc0000080"
+   },
+   {
+    "name": ".rdata",
+    "va": "0x116000",
+    "vsize": 7392,
+    "rawsize": 7680,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0x118000",
+    "vsize": 22776,
+    "rawsize": 23040,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x11e000",
+    "vsize": 10354,
+    "rawsize": 10752,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".rsrc",
+    "va": "0x121000",
+    "vsize": 14008,
+    "rawsize": 14336,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x125000",
+    "vsize": 61724,
+    "rawsize": 61952,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 1096704,
+  "timestamp": 826955125,
+  "has_reloc": true,
+  "imports": {
+   "MSVFW32.dll": 3,
+   "KERNEL32.dll": 107,
+   "USER32.dll": 165,
+   "GDI32.dll": 106,
+   "WINMM.dll": 19,
+   "comdlg32.dll": 4,
+   "SHELL32.dll": 1,
+   "ole32.dll": 3
+  }
+ },
+ {
+  "sha256": "1359819c4553fd76c8b9d268f50ea03b84a794a8b9f5b5ef4761a7b3e96ecea8",
+  "size": 163698,
+  "locations": [
+   "original/disc/SETUP.EXE"
+  ],
+  "primary_location": "original/disc/SETUP.EXE",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ },
+ {
+  "sha256": "d9c6d64026af54800847bd2f84d2b6edbe1adc12cb7b498167e1404afc3e5e90",
+  "size": 109056,
+  "locations": [
+   "original/disc/UNINST32.EXE"
+  ],
+  "primary_location": "original/disc/UNINST32.EXE",
+  "format": "PE32",
+  "machine": "0x14c",
+  "image_base": "0x400000",
+  "entry": "0x40a900",
+  "is_dll": false,
+  "exports": [
+   "_ItemDlg@16",
+   "_MainWndProc@16",
+   "_SharedDlg@16"
+  ],
+  "n_imports": 185,
+  "version": {},
+  "sections": [
+   {
+    "name": ".text",
+    "va": "0x1000",
+    "vsize": 50517,
+    "rawsize": 50688,
+    "chars": "0x60000020"
+   },
+   {
+    "name": ".rdata",
+    "va": "0xe000",
+    "vsize": 957,
+    "rawsize": 1024,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".data",
+    "va": "0xf000",
+    "vsize": 8984,
+    "rawsize": 7680,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".idata",
+    "va": "0x12000",
+    "vsize": 4740,
+    "rawsize": 5120,
+    "chars": "0xc0000040"
+   },
+   {
+    "name": ".rsrc",
+    "va": "0x14000",
+    "vsize": 36904,
+    "rawsize": 37376,
+    "chars": "0x40000040"
+   },
+   {
+    "name": ".reloc",
+    "va": "0x1e000",
+    "vsize": 6024,
+    "rawsize": 6144,
+    "chars": "0x42000040"
+   }
+  ],
+  "exec_raw_bytes": 50688,
+  "timestamp": 867936903,
+  "has_reloc": true,
+  "export_dll_name": "UNWISE32.EXE",
+  "imports": {
+   "KERNEL32.dll": 93,
+   "USER32.dll": 57,
+   "GDI32.dll": 18,
+   "comdlg32.dll": 1,
+   "ADVAPI32.dll": 16
+  }
+ },
+ {
+  "sha256": "a501df1414ab1b1e79f4c5c4ea9c07a944bc89a82fe74d17b6d59ce97697d6b9",
+  "size": 82864,
+  "locations": [
+   "original/disc/UNINSTAL.EXE"
+  ],
+  "primary_location": "original/disc/UNINSTAL.EXE",
+  "format": "MZ ('Invalid NT Headers signature. Probably a NE file')",
+  "machine": "",
+  "image_base": "",
+  "entry": "",
+  "is_dll": false,
+  "exports": [],
+  "n_imports": 0,
+  "version": {},
+  "sections": [],
+  "exec_raw_bytes": 0
+ }
+]

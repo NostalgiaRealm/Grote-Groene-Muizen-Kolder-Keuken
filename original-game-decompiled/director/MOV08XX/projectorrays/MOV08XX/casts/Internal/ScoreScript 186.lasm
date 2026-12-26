@@ -1,0 +1,97 @@
+on exitFrame
+  [  0] getglobal 12 ............................ <gclickhandle>
+  [  2] pushint8 1 .............................. <1>
+  [  4] eq ...................................... <gclickhandle = 1>
+  [  5] jmpifz [155] ............................ if gclickhandle = 1 then / else
+  [  8] pushint8 8 .............................. <8>
+  [ 10] pushzero ................................ <0>
+  [ 11] pushzero ................................ <0>
+  [ 12] pushzero ................................ <0>
+  [ 13] pushzero ................................ <0>
+  [ 14] pushzero ................................ <0>
+  [ 15] pushzero ................................ <0>
+  [ 16] pushzero ................................ <0>
+  [ 17] getglobal 25 ............................ <gfalling>
+  [ 19] pushint8 37 ............................. <37>
+  [ 21] get 6 ................................... <the member of sprite gfalling>
+  [ 23] getobjprop 102 .......................... <the name of the member of sprite gfalling>
+  [ 25] getchunk ................................ <char 8 of (the name of the member of sprite gfalling)>
+  [ 26] pusharglist 1 ........................... <char 8 of (the name of the member of sprite gfalling)>
+  [ 28] extcall 72 .............................. <value(char 8 of (the name of the member of sprite gfalling))>
+  [ 30] setlocal 0 .............................. set c to value(char 8 of (the name of the member of sprite gfalling))
+  [ 32] pushsymb 40 ............................. <#OccupiedPegs>
+  [ 34] getlocal 0 .............................. <c>
+  [ 36] pusharglist 2 ........................... <OccupiedPegs, c>
+  [ 38] pushvarref 78 ........................... <getPos>
+  [ 40] objcallv4 1 ............................. <getPos(OccupiedPegs, c)>
+  [ 42] setlocal 8 .............................. set cc to getPos(OccupiedPegs, c)
+  [ 44] pushsymb 40 ............................. <#OccupiedPegs>
+  [ 46] getlocal 8 .............................. <cc>
+  [ 48] pushzero ................................ <0>
+  [ 49] pusharglistnoret 3 ...................... <OccupiedPegs, cc, 0>
+  [ 51] pushvarref 47 ........................... <setAt>
+  [ 53] objcallv4 1 ............................. setAt(OccupiedPegs, cc, 0)
+  [ 55] getglobal 25 ............................ <gfalling>
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] sub ..................................... <gfalling - 1>
+  [ 60] setlocal 16 ............................. set loc to gfalling - 1
+  [ 62] pushsymb 43 ............................. <#PanList>
+  [ 64] getlocal 16 ............................. <loc>
+  [ 66] pushzero ................................ <0>
+  [ 67] pusharglistnoret 3 ...................... <PanList, loc, 0>
+  [ 69] pushvarref 47 ........................... <setAt>
+  [ 71] objcallv4 1 ............................. setAt(PanList, loc, 0)
+  [ 73] pushsymb 8 .............................. <#PlacedPans>
+  [ 75] getlocal 16 ............................. <loc>
+  [ 77] pushzero ................................ <0>
+  [ 78] pusharglistnoret 3 ...................... <PlacedPans, loc, 0>
+  [ 80] pushvarref 47 ........................... <setAt>
+  [ 82] objcallv4 1 ............................. setAt(PlacedPans, loc, 0)
+  [ 84] pushint8 10 ............................. <10>
+  [ 86] pushint8 1 .............................. <1>
+  [ 88] pusharglistnoret 2 ...................... <10, 1>
+  [ 90] extcall 23 .............................. puppetSprite(10, 1)
+  [ 92] pushint8 10 ............................. <10>
+  [ 94] getglobal 25 ............................ <gfalling>
+  [ 96] pushint8 35 ............................. <35>
+  [ 98] get 6 ................................... <the memberNum of sprite gfalling>
+  [100] pushint8 35 ............................. <35>
+  [102] set 6 ................................... set the memberNum of sprite 10 to the memberNum of sprite gfalling
+  [104] pushint8 10 ............................. <10>
+  [106] getglobal 25 ............................ <gfalling>
+  [108] pushint8 33 ............................. <33>
+  [110] get 6 ................................... <the loc of sprite gfalling>
+  [112] pushint8 33 ............................. <33>
+  [114] set 6 ................................... set the loc of sprite 10 to the loc of sprite gfalling
+  [116] getglobal 25 ............................ <gfalling>
+  [118] pushzero ................................ <0>
+  [119] pushint8 25 ............................. <25>
+  [121] set 6 ................................... set the visible of sprite gfalling to 0
+  [123] pushcons 0 .............................. <"select">
+  [125] pusharglistnoret 1 ...................... <"select">
+  [127] extcall 16 .............................. puppetSound("select")
+  [129] getglobal 32 ............................ <gLevel>
+  [131] pushint8 3 .............................. <3>
+  [133] eq ...................................... <gLevel = 3>
+  [134] jmpifz [146] ............................ if gLevel = 3 then / else
+  [137] pushcons 8 .............................. <"L3offpeg">
+  [139] pusharglistnoret 1 ...................... <"L3offpeg">
+  [141] extcall 9 ............................... go("L3offpeg")
+  [143] jmp [152]
+  [146] pushcons 16 ............................. <"offpeg">
+  [148] pusharglistnoret 1 ...................... <"offpeg">
+  [150] extcall 9 ............................... go("offpeg")
+  [152] jmp [178]
+  [155] getglobal 32 ............................ <gLevel>
+  [157] pushint8 3 .............................. <3>
+  [159] eq ...................................... <gLevel = 3>
+  [160] jmpifz [172] ............................ if gLevel = 3 then / else
+  [163] pushcons 24 ............................. <"L3move">
+  [165] pusharglistnoret 1 ...................... <"L3move">
+  [167] extcall 9 ............................... go("L3move")
+  [169] jmp [178]
+  [172] pushcons 32 ............................. <"move">
+  [174] pusharglistnoret 1 ...................... <"move">
+  [176] extcall 9 ............................... go("move")
+  [178] ret
+end

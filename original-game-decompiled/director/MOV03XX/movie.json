@@ -1,0 +1,71 @@
+{
+ "movie": "MOV03XX",
+ "file": "MOV03XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 194,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 32042,
+  "checksum": 3641964310
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "mov03",
+   "filePath": "C:\\MMaths\\files\\mov03.cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 78,
+  "CAS*": 1,
+  "CASt": 123,
+  "CLUT": 5,
+  "Cinf": 1,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 2,
+  "Lscr": 75,
+  "MCsL": 1,
+  "RIFX": 1,
+  "RTE0": 1,
+  "RTE1": 1,
+  "RTE2": 1,
+  "SCRF": 2,
+  "Sord": 1,
+  "THUM": 30,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWFM": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 123,
+ "scripts": 32,
+ "handlers": 44
+}

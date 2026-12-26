@@ -1,0 +1,77 @@
+on enterFrame
+  [  0] getglobal 59 ............................ <gPlayedList>
+  [  2] pusharglist 1 ........................... <gPlayedList>
+  [  4] extcall 49 .............................. <voidp(gPlayedList)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] nteq .................................... <voidp(gPlayedList) <> 1>
+  [  9] jmpifz [ 73] ............................ if voidp(gPlayedList) <> 1 then
+  [ 12] getglobal 59 ............................ <gPlayedList>
+  [ 14] getmovieprop 61 ......................... <the movieName>
+  [ 16] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 18] extcall 99 .............................. <getaProp(gPlayedList, the movieName)>
+  [ 20] pushzero ................................ <0>
+  [ 21] eq ...................................... <getaProp(gPlayedList, the movieName) = 0>
+  [ 22] jmpifz [ 73] ............................ if getaProp(gPlayedList, the movieName) = 0 then
+  [ 25] pushsymb 36 ............................. <#playFile>
+  [ 27] pushint8 1 .............................. <1>
+  [ 29] pushcons 0 .............................. <"sounds\\G11.aif">
+  [ 31] pusharglistnoret 3 ...................... <1, "sounds\\G11.aif">
+  [ 33] extcall 37 .............................. sound playFile 1, "sounds\\G11.aif"
+  [ 35] pushint8 1 .............................. <1>
+  [ 37] getobjprop 34 ........................... <the soundBusy of 1>
+  [ 39] jmpifz [ 63] ............................ repeat while the soundBusy of 1
+  [ 42] pusharglist 0 ........................... <>
+  [ 44] thebuiltin 47 ........................... <the mouseDown>
+  [ 46] jmpifz [ 57] ............................ if the mouseDown then
+  [ 49] pushsymb 100 ............................ <#stop>
+  [ 51] pushint8 1 .............................. <1>
+  [ 53] pusharglistnoret 2 ...................... <1>
+  [ 55] extcall 37 .............................. sound stop 1
+  [ 57] pusharglistnoret 0 ...................... <>
+  [ 59] extcall 101 ............................. dontPassEvent()
+  [ 61] endrepeat [ 35]
+  [ 63] getglobal 59 ............................ <gPlayedList>
+  [ 65] getmovieprop 61 ......................... <the movieName>
+  [ 67] pushint8 1 .............................. <1>
+  [ 69] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 71] extcall 62 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 73] ret
+end
+
+on exitFrame
+  [  0] getglobal 21 ............................ <gLevel>
+  [  2] pusharglist 1 ........................... <gLevel>
+  [  4] extcall 49 .............................. <voidp(gLevel)>
+  [  6] jmpifz [ 13] ............................ if voidp(gLevel) then
+  [  9] pushint8 2 .............................. <2>
+  [ 11] setglobal 21 ............................ set gLevel to 2
+  [ 13] getglobal 21 ............................ <gLevel>
+  [ 15] peek 0 .................................. case gLevel of
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] eq
+  [ 20] jmpifz [ 33] ............................ (case) 1:
+  [ 23] pushcons 8 .............................. <"l1">
+  [ 25] pusharglistnoret 1 ...................... <"l1">
+  [ 27] extcall 23 .............................. go("l1")
+  [ 29] ret ..................................... exit
+  [ 30] jmp [ 66]
+  [ 33] peek 0
+  [ 35] pushint8 2 .............................. <2>
+  [ 37] eq
+  [ 38] jmpifz [ 51] ............................ (case) 2:
+  [ 41] pushcons 16 ............................. <"l2">
+  [ 43] pusharglistnoret 1 ...................... <"l2">
+  [ 45] extcall 23 .............................. go("l2")
+  [ 47] ret ..................................... exit
+  [ 48] jmp [ 66]
+  [ 51] peek 0
+  [ 53] pushint8 3 .............................. <3>
+  [ 55] eq
+  [ 56] jmpifz [ 66] ............................ (case) 3:
+  [ 59] pushcons 24 ............................. <"l3">
+  [ 61] pusharglistnoret 1 ...................... <"l3">
+  [ 63] extcall 23 .............................. go("l3")
+  [ 65] ret ..................................... exit
+  [ 66] pop 1 ................................... end case
+  [ 68] ret
+end

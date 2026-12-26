@@ -1,0 +1,141 @@
+on exitFrame
+  [  0] getglobal 82 ............................ <lshelf1>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 19
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 85] ............................ repeat with vSprite in lshelf1
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 20
+  [ 26] setlocal 0
+  [ 28] pushint8 3 .............................. <3>
+  [ 30] pusharglist 1 ........................... <3>
+  [ 32] extcall 50 .............................. <random(3)>
+  [ 34] setlocal 8 .............................. set vInc to random(3)
+  [ 36] getlocal 0 .............................. <vSprite>
+  [ 38] pushint8 14 ............................. <14>
+  [ 40] get 6 ................................... <the locV of sprite vSprite>
+  [ 42] setlocal 16 ............................. set vTmpv to the locV of sprite vSprite
+  [ 44] getlocal 0 .............................. <vSprite>
+  [ 46] pushint8 13 ............................. <13>
+  [ 48] get 6 ................................... <the locH of sprite vSprite>
+  [ 50] setlocal 24 ............................. set vTmph to the locH of sprite vSprite
+  [ 52] getlocal 0 .............................. <vSprite>
+  [ 54] getlocal 16 ............................. <vTmpv>
+  [ 56] getlocal 8 .............................. <vInc>
+  [ 58] pushint8 15 ............................. <15>
+  [ 60] mul ..................................... <vInc * 15>
+  [ 61] add ..................................... <vTmpv + (vInc * 15)>
+  [ 62] pushint8 14 ............................. <14>
+  [ 64] set 6 ................................... set the locV of sprite vSprite to vTmpv + (vInc * 15)
+  [ 66] getlocal 0 .............................. <vSprite>
+  [ 68] getlocal 24 ............................. <vTmph>
+  [ 70] getlocal 8 .............................. <vInc>
+  [ 72] pushint8 5 .............................. <5>
+  [ 74] mul ..................................... <vInc * 5>
+  [ 75] add ..................................... <vTmph + (vInc * 5)>
+  [ 76] pushint8 13 ............................. <13>
+  [ 78] set 6 ................................... set the locH of sprite vSprite to vTmph + (vInc * 5)
+  [ 80] pushint8 1
+  [ 82] add
+  [ 83] endrepeat [ 10]
+  [ 85] pop 3
+  [ 87] getglobal 83 ............................ <lshelf2>
+  [ 89] peek 0
+  [ 91] pusharglist 1
+  [ 93] extcall 19
+  [ 95] pushint8 1
+  [ 97] peek 0
+  [ 99] peek 2
+  [101] lteq
+  [102] jmpifz [172] ............................ repeat with vSprite in lshelf2
+  [105] peek 2
+  [107] peek 1
+  [109] pusharglist 2
+  [111] extcall 20
+  [113] setlocal 0
+  [115] pushint8 3 .............................. <3>
+  [117] pusharglist 1 ........................... <3>
+  [119] extcall 50 .............................. <random(3)>
+  [121] setlocal 8 .............................. set vInc to random(3)
+  [123] getlocal 0 .............................. <vSprite>
+  [125] pushint8 14 ............................. <14>
+  [127] get 6 ................................... <the locV of sprite vSprite>
+  [129] setlocal 16 ............................. set vTmpv to the locV of sprite vSprite
+  [131] getlocal 0 .............................. <vSprite>
+  [133] pushint8 13 ............................. <13>
+  [135] get 6 ................................... <the locH of sprite vSprite>
+  [137] setlocal 24 ............................. set vTmph to the locH of sprite vSprite
+  [139] getlocal 0 .............................. <vSprite>
+  [141] getlocal 16 ............................. <vTmpv>
+  [143] getlocal 8 .............................. <vInc>
+  [145] pushint8 15 ............................. <15>
+  [147] mul ..................................... <vInc * 15>
+  [148] add ..................................... <vTmpv + (vInc * 15)>
+  [149] pushint8 14 ............................. <14>
+  [151] set 6 ................................... set the locV of sprite vSprite to vTmpv + (vInc * 15)
+  [153] getlocal 0 .............................. <vSprite>
+  [155] getlocal 24 ............................. <vTmph>
+  [157] getlocal 8 .............................. <vInc>
+  [159] pushint8 5 .............................. <5>
+  [161] mul ..................................... <vInc * 5>
+  [162] add ..................................... <vTmph + (vInc * 5)>
+  [163] pushint8 13 ............................. <13>
+  [165] set 6 ................................... set the locH of sprite vSprite to vTmph + (vInc * 5)
+  [167] pushint8 1
+  [169] add
+  [170] endrepeat [ 97]
+  [172] pop 3
+  [174] getglobal 84 ............................ <lshelf3>
+  [176] peek 0
+  [178] pusharglist 1
+  [180] extcall 19
+  [182] pushint8 1
+  [184] peek 0
+  [186] peek 2
+  [188] lteq
+  [189] jmpifz [259] ............................ repeat with vSprite in lshelf3
+  [192] peek 2
+  [194] peek 1
+  [196] pusharglist 2
+  [198] extcall 20
+  [200] setlocal 0
+  [202] pushint8 3 .............................. <3>
+  [204] pusharglist 1 ........................... <3>
+  [206] extcall 50 .............................. <random(3)>
+  [208] setlocal 8 .............................. set vInc to random(3)
+  [210] getlocal 0 .............................. <vSprite>
+  [212] pushint8 14 ............................. <14>
+  [214] get 6 ................................... <the locV of sprite vSprite>
+  [216] setlocal 16 ............................. set vTmpv to the locV of sprite vSprite
+  [218] getlocal 0 .............................. <vSprite>
+  [220] pushint8 13 ............................. <13>
+  [222] get 6 ................................... <the locH of sprite vSprite>
+  [224] setlocal 24 ............................. set vTmph to the locH of sprite vSprite
+  [226] getlocal 0 .............................. <vSprite>
+  [228] getlocal 16 ............................. <vTmpv>
+  [230] getlocal 8 .............................. <vInc>
+  [232] pushint8 15 ............................. <15>
+  [234] mul ..................................... <vInc * 15>
+  [235] add ..................................... <vTmpv + (vInc * 15)>
+  [236] pushint8 14 ............................. <14>
+  [238] set 6 ................................... set the locV of sprite vSprite to vTmpv + (vInc * 15)
+  [240] getlocal 0 .............................. <vSprite>
+  [242] getlocal 24 ............................. <vTmph>
+  [244] getlocal 8 .............................. <vInc>
+  [246] pushint8 5 .............................. <5>
+  [248] mul ..................................... <vInc * 5>
+  [249] add ..................................... <vTmph + (vInc * 5)>
+  [250] pushint8 13 ............................. <13>
+  [252] set 6 ................................... set the locH of sprite vSprite to vTmph + (vInc * 5)
+  [254] pushint8 1
+  [256] add
+  [257] endrepeat [184]
+  [259] pop 3
+  [261] ret
+end

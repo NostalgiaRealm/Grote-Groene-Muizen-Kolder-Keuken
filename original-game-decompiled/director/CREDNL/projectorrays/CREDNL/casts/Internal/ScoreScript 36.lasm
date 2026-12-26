@@ -1,0 +1,9 @@
+on mouseUp
+  [  0] pushzero ................................ <0>
+  [  1] setglobal 69 ............................ set gLevel to 0
+  [  3] pushcons 0 .............................. <"jmpnl">
+  [  5] pushcons 8 .............................. <"menu1">
+  [  7] pusharglistnoret 2 ...................... <"jmpnl", "menu1">
+  [  9] extcall 14 .............................. go("jmpnl", "menu1")
+  [ 11] ret
+end

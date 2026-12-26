@@ -1,0 +1,56 @@
+global gLevel
+
+on hFindSpace Fruit, x
+  [  0] getparam 8 .............................. <x>
+  [  2] pushint8 1 .............................. <1>
+  [  4] eq ...................................... <x = 1>
+  [  5] jmpifz [ 57] ............................ if x = 1 then / else
+  [  8] pushsymb 48 ............................. <#lFruitBalance>
+  [ 10] pushsymb 49 ............................. <#null>
+  [ 12] pusharglist 2 ........................... <lFruitBalance, #null>
+  [ 14] pushvarref 47 ........................... <findPos>
+  [ 16] objcallv4 1 ............................. <findPos(lFruitBalance, #null)>
+  [ 18] setlocal 0 .............................. set vX to findPos(lFruitBalance, #null)
+  [ 20] pushsymb 48 ............................. <#lFruitBalance>
+  [ 22] getlocal 0 .............................. <vX>
+  [ 24] pusharglist 2 ........................... <lFruitBalance, vX>
+  [ 26] pushvarref 20 ........................... <getAt>
+  [ 28] objcallv4 1 ............................. <getAt(lFruitBalance, vX)>
+  [ 30] setglobal 55 ............................ set gFruitPlace to getAt(lFruitBalance, vX)
+  [ 32] pushsymb 48 ............................. <#lFruitBalance>
+  [ 34] pushsymb 49 ............................. <#null>
+  [ 36] pusharglistnoret 2 ...................... <lFruitBalance, #null>
+  [ 38] pushvarref 76 ........................... <deleteProp>
+  [ 40] objcallv4 1 ............................. deleteProp(lFruitBalance, #null)
+  [ 42] pushsymb 48 ............................. <#lFruitBalance>
+  [ 44] getparam 0 .............................. <Fruit>
+  [ 46] getglobal 55 ............................ <gFruitPlace>
+  [ 48] pusharglistnoret 3 ...................... <lFruitBalance, Fruit, gFruitPlace>
+  [ 50] pushvarref 77 ........................... <addProp>
+  [ 52] objcallv4 1 ............................. addProp(lFruitBalance, Fruit, gFruitPlace)
+  [ 54] jmp [103]
+  [ 57] pushsymb 50 ............................. <#RFruitBalance>
+  [ 59] pushsymb 49 ............................. <#null>
+  [ 61] pusharglist 2 ........................... <RFruitBalance, #null>
+  [ 63] pushvarref 47 ........................... <findPos>
+  [ 65] objcallv4 1 ............................. <findPos(RFruitBalance, #null)>
+  [ 67] setlocal 0 .............................. set vX to findPos(RFruitBalance, #null)
+  [ 69] pushsymb 50 ............................. <#RFruitBalance>
+  [ 71] getlocal 0 .............................. <vX>
+  [ 73] pusharglist 2 ........................... <RFruitBalance, vX>
+  [ 75] pushvarref 20 ........................... <getAt>
+  [ 77] objcallv4 1 ............................. <getAt(RFruitBalance, vX)>
+  [ 79] setglobal 55 ............................ set gFruitPlace to getAt(RFruitBalance, vX)
+  [ 81] pushsymb 50 ............................. <#RFruitBalance>
+  [ 83] pushsymb 49 ............................. <#null>
+  [ 85] pusharglistnoret 2 ...................... <RFruitBalance, #null>
+  [ 87] pushvarref 76 ........................... <deleteProp>
+  [ 89] objcallv4 1 ............................. deleteProp(RFruitBalance, #null)
+  [ 91] pushsymb 50 ............................. <#RFruitBalance>
+  [ 93] getparam 0 .............................. <Fruit>
+  [ 95] getglobal 55 ............................ <gFruitPlace>
+  [ 97] pusharglistnoret 3 ...................... <RFruitBalance, Fruit, gFruitPlace>
+  [ 99] pushvarref 77 ........................... <addProp>
+  [101] objcallv4 1 ............................. addProp(RFruitBalance, Fruit, gFruitPlace)
+  [103] ret
+end

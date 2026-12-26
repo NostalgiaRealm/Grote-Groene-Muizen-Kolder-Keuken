@@ -1,0 +1,55 @@
+on exitFrame
+  [  0] getglobal 4 ............................. <gLevel>
+  [  2] pusharglist 1 ........................... <gLevel>
+  [  4] extcall 38 .............................. <voidp(gLevel)>
+  [  6] jmpifz [ 13] ............................ if voidp(gLevel) then
+  [  9] pushint8 2 .............................. <2>
+  [ 11] setglobal 4 ............................. set gLevel to 2
+  [ 13] pushsymb 39 ............................. <#gPlayedList>
+  [ 15] pusharglist 1 ........................... <gPlayedList>
+  [ 17] pushvarref 38 ........................... <voidp>
+  [ 19] objcallv4 1 ............................. <voidp(gPlayedList)>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 24] jmpifz [ 64] ............................ if voidp(gPlayedList) <> 1 then
+  [ 27] pushsymb 39 ............................. <#gPlayedList>
+  [ 29] getmovieprop 41 ......................... <the movieName>
+  [ 31] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 33] pushvarref 40 ........................... <getProp>
+  [ 35] objcallv4 1 ............................. <getProp(gPlayedList, the movieName)>
+  [ 37] pushzero ................................ <0>
+  [ 38] eq ...................................... <getProp(gPlayedList, the movieName) = 0>
+  [ 39] jmpifz [ 64] ............................ if getProp(gPlayedList, the movieName) = 0 then
+  [ 42] pushsymb 42 ............................. <#playFile>
+  [ 44] pushint8 1 .............................. <1>
+  [ 46] pushcons 0 .............................. <"sounds\\G6.aif">
+  [ 48] pusharglistnoret 3 ...................... <1, "sounds\\G6.aif">
+  [ 50] extcall 43 .............................. sound playFile 1, "sounds\\G6.aif"
+  [ 52] pushsymb 39 ............................. <#gPlayedList>
+  [ 54] getmovieprop 41 ......................... <the movieName>
+  [ 56] pushint8 1 .............................. <1>
+  [ 58] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 60] pushvarref 44 ........................... <setaProp>
+  [ 62] objcallv4 1 ............................. setaProp(gPlayedList, the movieName, 1)
+  [ 64] pushint8 1 .............................. <1>
+  [ 66] pusharglist 1 ........................... <1>
+  [ 68] extcall 30 .............................. <soundBusy(1)>
+  [ 70] jmpifz [ 96] ............................ repeat while soundBusy(1)
+  [ 73] pusharglist 0 ........................... <>
+  [ 75] thebuiltin 45 ........................... <the mouseDown>
+  [ 77] jmpifz [ 94] ............................ if the mouseDown then
+  [ 80] pushint8 2 .............................. <2>
+  [ 82] pushzero ................................ <0>
+  [ 83] pusharglistnoret 2 ...................... <2, 0>
+  [ 85] extcall 26 .............................. puppetSound(2, 0)
+  [ 87] pusharglistnoret 0 ...................... <>
+  [ 89] extcall 46 .............................. dontPassEvent()
+  [ 91] jmp [ 96] ............................... exit repeat
+  [ 94] endrepeat [ 64]
+  [ 96] pushcons 8 .............................. <"level">
+  [ 98] getglobal 4 ............................. <gLevel>
+  [100] joinstr ................................. <"level" & gLevel>
+  [101] pusharglistnoret 1 ...................... <"level" & gLevel>
+  [103] extcall 31 .............................. go("level" & gLevel)
+  [105] ret
+end

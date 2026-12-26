@@ -1,0 +1,154 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RBGWOO~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   -46,
+   -66,
+   605,
+   422
+  ],
+  "width": 651,
+  "height": 488,
+  "regY": 178,
+  "regX": 279,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffbeffd201a6025d0c00000001f4029700b201170008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1672,
+  "children": [
+   "BITD:11@0x954",
+   "THUM:12@0x6e8da"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "BG10a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1768,
+  "children": [
+   "CLUT:14@0x4b88a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Bite",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1884,
+  "children": [
+   "snd :18@0x4be92"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Select",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1944,
+  "children": [
+   "snd :20@0x4ec40"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Splat",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 31,
+  "castOffset": 2006,
+  "children": [
+   "snd :32@0x4f0b8"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Sigh3",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 2068,
+  "children": [
+   "snd :24@0x53506"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Eat",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 25,
+  "castOffset": 2130,
+  "children": [
+   "snd :26@0x5c75c"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Belch3",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 9,
+  "section": 27,
+  "castOffset": 2190,
+  "children": [
+   "snd :28@0x62bb2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Failure2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 10,
+  "section": 29,
+  "castOffset": 2252,
+  "children": [
+   "snd :30@0x63c08"
+  ]
+ }
+]

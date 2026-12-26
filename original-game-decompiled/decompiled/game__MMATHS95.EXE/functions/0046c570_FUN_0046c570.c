@@ -1,0 +1,28 @@
+
+/* ==== FUN_0046c570 @ 0046c570 ==== 
+ * signature: undefined __stdcall FUN_0046c570(void)
+ * body: 0046c570-0046c61a
+ */
+
+void FUN_0046c570(void)
+
+{
+  FUN_0040f4f0();
+  while (DAT_005108d0 != -1) {
+    FUN_0040f560();
+  }
+  FUN_0040eb40(DAT_00510930,DAT_00510934);
+  FUN_004431b0(DAT_0051088c);
+  DAT_0051088c = (uint *)0x0;
+  FUN_0040eb00(DAT_00510940);
+  FUN_0040eb00(DAT_00510944);
+  FUN_0040eb00(DAT_00510880);
+  FUN_0040eb00(DAT_0051086c);
+  FUN_0046c2f0(DAT_0051089c);
+  FUN_0040eb00(DAT_00510898);
+  FUN_004262b0(DAT_00510894);
+  FUN_0046acf0(DAT_00510888);
+  return;
+}
+
+

@@ -1,0 +1,37 @@
+on moveback
+  [  0] getglobal 17 ............................ <sqrclicked>
+  [  2] pushint8 3 .............................. <3>
+  [  4] add ..................................... <sqrclicked + 3>
+  [  5] getglobal 17 ............................ <sqrclicked>
+  [  7] pushint8 3 .............................. <3>
+  [  9] add ..................................... <sqrclicked + 3>
+  [ 10] pushint8 35 ............................. <35>
+  [ 12] get 6 ................................... <the memberNum of sprite (sqrclicked + 3)>
+  [ 14] pushint8 4 .............................. <4>
+  [ 16] sub ..................................... <the memberNum of sprite (sqrclicked + 3) - 4>
+  [ 17] pushint8 35 ............................. <35>
+  [ 19] set 6 ................................... set the memberNum of sprite (sqrclicked + 3) to the memberNum of sprite (sqrclicked + 3) - 4
+  [ 21] pusharglistnoret 0 ...................... <>
+  [ 23] extcall 9 ............................... updateStage()
+  [ 25] getglobal 6 ............................. <routetaken>
+  [ 27] getglobal 12 ............................ <moves>
+  [ 29] pusharglistnoret 2 ...................... <routetaken, moves>
+  [ 31] extcall 38 .............................. deleteAt(routetaken, moves)
+  [ 33] getglobal 12 ............................ <moves>
+  [ 35] pushint8 1 .............................. <1>
+  [ 37] sub ..................................... <moves - 1>
+  [ 38] setglobal 12 ............................ set moves to moves - 1
+  [ 40] getglobal 12 ............................ <moves>
+  [ 42] pushzero ................................ <0>
+  [ 43] gt ...................................... <moves > 0>
+  [ 44] jmpifz [ 60] ............................ if moves > 0 then / else
+  [ 47] getglobal 6 ............................. <routetaken>
+  [ 49] getglobal 12 ............................ <moves>
+  [ 51] pusharglist 2 ........................... <routetaken, moves>
+  [ 53] extcall 7 ............................... <getAt(routetaken, moves)>
+  [ 55] setglobal 11 ............................ set lastsquare to getAt(routetaken, moves)
+  [ 57] jmp [ 64]
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] setglobal 11 ............................ set lastsquare to 1
+  [ 64] ret
+end

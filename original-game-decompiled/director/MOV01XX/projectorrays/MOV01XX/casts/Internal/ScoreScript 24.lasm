@@ -1,0 +1,10 @@
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 0 .............................. <"hang">
+  [  4] pusharglistnoret 2 ...................... <1, "hang">
+  [  6] extcall 29 .............................. puppetSound(1, "hang")
+  [  8] pushcons 8 .............................. <"start">
+  [ 10] pusharglistnoret 1 ...................... <"start">
+  [ 12] extcall 27 .............................. go("start")
+  [ 14] ret
+end

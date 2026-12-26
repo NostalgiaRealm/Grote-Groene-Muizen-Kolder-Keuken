@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"LADLING3">
+  [  2] pusharglistnoret 1 ...................... <"LADLING3">
+  [  4] extcall 35 .............................. go("LADLING3")
+  [  6] ret
+end

@@ -1,0 +1,22 @@
+on doit firstcast, lastcast
+  [  0] getparam 0 .............................. <firstcast>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] getparam 8 .............................. <lastcast>
+  [  8] lteq
+  [  9] jmpifz [ 38] ............................ repeat with n = firstcast to lastcast
+  [ 12] getlocal 0 .............................. <n>
+  [ 14] pusharglist 1 ........................... <n>
+  [ 16] extcall 31 .............................. <cast n>
+  [ 18] pushint8 100 ............................ <100>
+  [ 20] pushint8 200 ............................ <200>
+  [ 23] pusharglist 2 ........................... <100, 200>
+  [ 25] extcall 26 .............................. <point(100, 200)>
+  [ 27] setobjprop 32 ........................... set the regPoint of cast n to point(100, 200)
+  [ 29] pushint8 1
+  [ 31] getlocal 0
+  [ 33] add
+  [ 34] setlocal 0
+  [ 36] endrepeat [  4]
+  [ 38] ret
+end

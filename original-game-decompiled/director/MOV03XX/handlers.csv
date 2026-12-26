@@ -1,0 +1,45 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,2,,score,exitFrame,,,92,0x469e4,5
+1,2,3,,score,exitFrame,,,92,0x46a9a,25
+1,3,4,,score,exitFrame,,,92,0x46b94,9
+1,4,5,,score,exitFrame,,,92,0x46c60,9
+1,5,6,,score,exitFrame,,,92,0x46d1a,5
+1,6,10,,score,exitFrame,,,92,0x46dd0,5
+1,7,17,,score,mouseUp,,,92,0x46e86,8
+1,8,28,,score,exitFrame,,,92,0x46f2c,5
+1,9,34,,score,enterFrame,,,92,0x46fe2,54
+1,9,34,,score,exitFrame,,a,158,0x47024,49
+1,10,35,,score,mouseDown,,,92,0x47168,191
+1,11,36,Fruit Check,score,mouseDown,,,92,0x472e4,24
+1,11,36,Fruit Check,score,mouseUp,,,124,0x47304,85
+1,14,72,,score,enterFrame,,a dir,92,0x47502,122
+1,16,80,,score,enterFrame,,,92,0x4769c,61
+1,17,114,Global Apple Handlers,movie,hApple,,,92,0x477b2,47
+1,17,114,Global Apple Handlers,movie,hOnBal,Fruit x,vX,152,0x477ee,76
+1,17,114,Global Apple Handlers,movie,hBack,,,248,0x4784e,27
+1,17,114,Global Apple Handlers,movie,hAdd,Fruit x,Fweight,282,0x47870,270
+1,17,114,Global Apple Handlers,movie,endgame,,,626,0x479c8,44
+1,17,114,Global Apple Handlers,movie,checkifdone,,,686,0x47a04,158
+1,17,114,Global Apple Handlers,movie,offpuppets,,x,892,0x47ad2,29
+1,18,115,Global Orange Handlers,movie,hOrange,,,92,0x47dda,47
+1,19,116,Global Plum Handlers,movie,hPlum,,,92,0x47ecc,47
+1,20,117,Global Tomato Handlers,movie,htomato,,,92,0x47fba,43
+1,21,118,Global Straw Handlers,movie,hStraw,,,92,0x480a8,47
+1,22,164,,score,exitFrame,,,92,0x18904,5
+1,23,122,Global Vars Script,movie,hFindSpace,Fruit x,vX,92,0x48320,104
+1,24,125,CheckMasses,movie,startstuff,,,92,0x189ba,87
+1,24,125,CheckMasses,movie,endrun,,,210,0x18a30,41
+1,24,125,CheckMasses,movie,SetUp,,vX,260,0x18a62,313
+1,24,125,CheckMasses,movie,setL1,,,618,0x18bc8,9
+1,24,125,CheckMasses,movie,setL2,,L2game x,636,0x18bda,260
+1,24,125,CheckMasses,movie,setL3,,L3game x,932,0x18d02,399
+1,24,125,CheckMasses,movie,hSetInvisible,,vX,1384,0x18ec6,170
+1,24,125,CheckMasses,movie,hSetLevel,,tilt x bal tnum mytilt,1580,0x18f8a,604
+1,25,126,,movie,setuplevels,,LH LV RH RV x difflh difflv diffrh diffrv z,92,0x4842e,583
+1,26,127,,score,mouseUp,,,92,0x4874a,5
+1,27,129,,score,enterFrame,,,92,0x4bca8,1
+1,28,130,Frame Script:SetTask,score,exitFrame,,,92,0x4bd5c,41
+1,29,131,,score,enterFrame,,,92,0x4be42,5
+1,30,132,,score,mouseUp,,,92,0x4bef6,26
+1,31,139,,,mouseUp,,n,92,0x4bfaa,159
+1,32,152,,score,mouseUp,,vX Fruit Fweight,92,0x4c140,269

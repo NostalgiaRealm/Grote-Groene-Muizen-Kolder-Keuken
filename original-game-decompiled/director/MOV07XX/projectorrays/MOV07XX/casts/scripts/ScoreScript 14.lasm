@@ -1,0 +1,83 @@
+on enterFrame
+  [  0] pushint8 3 .............................. <3>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pusharglistnoret 2 ...................... <3, 1>
+  [  6] extcall 70 .............................. puppetSprite(3, 1)
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 0 ............................... hSetVars()
+  [ 12] pusharglistnoret 0 ...................... <>
+  [ 14] extcall 36 .............................. hSetTask()
+  [ 16] pushint8 21 ............................. <21>
+  [ 18] pushzero ................................ <0>
+  [ 19] pusharglistnoret 2 ...................... <21, 0>
+  [ 21] extcall 70 .............................. puppetSprite(21, 0)
+  [ 23] pushint8 21 ............................. <21>
+  [ 25] pushcons 0 .............................. <"blip">
+  [ 27] pushzero ................................ <0>
+  [ 28] pushint8 10 ............................. <10>
+  [ 30] get 9 ................................... <the number of member "blip">
+  [ 32] pushint8 35 ............................. <35>
+  [ 34] set 6 ................................... set the memberNum of sprite 21 to the number of member "blip"
+  [ 36] getglobal 71 ............................ <gPlayedList>
+  [ 38] pusharglist 1 ........................... <gPlayedList>
+  [ 40] extcall 2 ............................... <voidp(gPlayedList)>
+  [ 42] pushint8 1 .............................. <1>
+  [ 44] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 45] jmpifz [ 81] ............................ if voidp(gPlayedList) <> 1 then
+  [ 48] getglobal 71 ............................ <gPlayedList>
+  [ 50] getmovieprop 73 ......................... <the movieName>
+  [ 52] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 54] extcall 89 .............................. <getaProp(gPlayedList, the movieName)>
+  [ 56] pushzero ................................ <0>
+  [ 57] eq ...................................... <getaProp(gPlayedList, the movieName) = 0>
+  [ 58] jmpifz [ 81] ............................ if getaProp(gPlayedList, the movieName) = 0 then
+  [ 61] pushsymb 66 ............................. <#playFile>
+  [ 63] pushint8 1 .............................. <1>
+  [ 65] pushcons 8 .............................. <"sounds\\G7.aif">
+  [ 67] pusharglistnoret 3 ...................... <1, "sounds\\G7.aif">
+  [ 69] extcall 67 .............................. sound playFile 1, "sounds\\G7.aif"
+  [ 71] getglobal 71 ............................ <gPlayedList>
+  [ 73] getmovieprop 73 ......................... <the movieName>
+  [ 75] pushint8 1 .............................. <1>
+  [ 77] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 79] extcall 74 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 81] pushint8 1 .............................. <1>
+  [ 83] getobjprop 75 ........................... <the soundBusy of 1>
+  [ 85] jmpifz [105] ............................ repeat while the soundBusy of 1
+  [ 88] pusharglist 0 ........................... <>
+  [ 90] thebuiltin 90 ........................... <the mouseDown>
+  [ 92] jmpifz [103] ............................ if the mouseDown then
+  [ 95] pushsymb 91 ............................. <#stop>
+  [ 97] pushint8 1 .............................. <1>
+  [ 99] pusharglistnoret 2 ...................... <1>
+  [101] extcall 67 .............................. sound stop 1
+  [103] endrepeat [ 81]
+  [105] pushzero ................................ <0>
+  [106] setlocal 0 .............................. set gSnd to 0
+  [108] ret
+end
+
+on exitFrame
+  [  0] pushint8 15 ............................. <15>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 18 ............................. <18>
+  [  8] lteq
+  [  9] jmpifz [ 29] ............................ repeat with vX = 15 to 18
+  [ 12] getlocal 0 .............................. <vX>
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] pusharglistnoret 2 ...................... <vX, 1>
+  [ 18] extcall 70 .............................. puppetSprite(vX, 1)
+  [ 20] pushint8 1
+  [ 22] getlocal 0
+  [ 24] add
+  [ 25] setlocal 0
+  [ 27] endrepeat [  4]
+  [ 29] pusharglist 0 ........................... <>
+  [ 31] thebuiltin 77 ........................... <the frame>
+  [ 33] pushint8 1 .............................. <1>
+  [ 35] add ..................................... <the frame + 1>
+  [ 36] pusharglistnoret 1 ...................... <the frame + 1>
+  [ 38] extcall 35 .............................. go(the frame + 1)
+  [ 40] ret
+end

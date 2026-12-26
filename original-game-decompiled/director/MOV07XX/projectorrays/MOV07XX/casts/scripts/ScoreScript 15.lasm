@@ -1,0 +1,87 @@
+on enterFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 11 .............................. hCheckMix()
+  [  4] pusharglistnoret 0 ...................... <>
+  [  6] localcall 2 ............................. hShowLadles()
+  [  8] ret
+end
+
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 77 ........................... <the frame>
+  [  4] pusharglistnoret 1 ...................... <the frame>
+  [  6] extcall 35 .............................. go(the frame)
+  [  8] ret
+end
+
+on hShowLadles
+  [  0] getglobal 7 ............................. <gTriangle>
+  [  2] pushzero ................................ <0>
+  [  3] gt ...................................... <gTriangle > 0>
+  [  4] jmpifz [ 32] ............................ if gTriangle > 0 then
+  [  7] pushint8 15 ............................. <15>
+  [  9] getglobal 7 ............................. <gTriangle>
+  [ 11] pusharglist 1 ........................... <gTriangle>
+  [ 13] extcall 79 .............................. <string(gTriangle)>
+  [ 15] pushcons 0 .............................. <"dot">
+  [ 17] joinstr ................................. <string(gTriangle) & "dot">
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 2 ........................... <string(gTriangle) & "dot", 1>
+  [ 22] extcall 50 .............................. <member (string(gTriangle) & "dot") of castLib 1>
+  [ 24] pushint8 37 ............................. <37>
+  [ 26] set 6 ................................... set the member of sprite 15 to member (string(gTriangle) & "dot") of castLib 1
+  [ 28] pusharglistnoret 0 ...................... <>
+  [ 30] extcall 80 .............................. updateStage()
+  [ 32] getglobal 6 ............................. <gCircle>
+  [ 34] pushzero ................................ <0>
+  [ 35] gt ...................................... <gCircle > 0>
+  [ 36] jmpifz [ 64] ............................ if gCircle > 0 then
+  [ 39] pushint8 16 ............................. <16>
+  [ 41] getglobal 6 ............................. <gCircle>
+  [ 43] pusharglist 1 ........................... <gCircle>
+  [ 45] extcall 79 .............................. <string(gCircle)>
+  [ 47] pushcons 8 .............................. <"dot">
+  [ 49] joinstr ................................. <string(gCircle) & "dot">
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglist 2 ........................... <string(gCircle) & "dot", 1>
+  [ 54] extcall 50 .............................. <member (string(gCircle) & "dot") of castLib 1>
+  [ 56] pushint8 37 ............................. <37>
+  [ 58] set 6 ................................... set the member of sprite 16 to member (string(gCircle) & "dot") of castLib 1
+  [ 60] pusharglistnoret 0 ...................... <>
+  [ 62] extcall 80 .............................. updateStage()
+  [ 64] getglobal 5 ............................. <gRectangle>
+  [ 66] pushzero ................................ <0>
+  [ 67] gt ...................................... <gRectangle > 0>
+  [ 68] jmpifz [ 96] ............................ if gRectangle > 0 then
+  [ 71] pushint8 17 ............................. <17>
+  [ 73] getglobal 5 ............................. <gRectangle>
+  [ 75] pusharglist 1 ........................... <gRectangle>
+  [ 77] extcall 79 .............................. <string(gRectangle)>
+  [ 79] pushcons 16 ............................. <"dot">
+  [ 81] joinstr ................................. <string(gRectangle) & "dot">
+  [ 82] pushint8 1 .............................. <1>
+  [ 84] pusharglist 2 ........................... <string(gRectangle) & "dot", 1>
+  [ 86] extcall 50 .............................. <member (string(gRectangle) & "dot") of castLib 1>
+  [ 88] pushint8 37 ............................. <37>
+  [ 90] set 6 ................................... set the member of sprite 17 to member (string(gRectangle) & "dot") of castLib 1
+  [ 92] pusharglistnoret 0 ...................... <>
+  [ 94] extcall 80 .............................. updateStage()
+  [ 96] getglobal 4 ............................. <gSquare>
+  [ 98] pushzero ................................ <0>
+  [ 99] gt ...................................... <gSquare > 0>
+  [100] jmpifz [128] ............................ if gSquare > 0 then
+  [103] pushint8 18 ............................. <18>
+  [105] getglobal 4 ............................. <gSquare>
+  [107] pusharglist 1 ........................... <gSquare>
+  [109] extcall 79 .............................. <string(gSquare)>
+  [111] pushcons 24 ............................. <"dot">
+  [113] joinstr ................................. <string(gSquare) & "dot">
+  [114] pushint8 1 .............................. <1>
+  [116] pusharglist 2 ........................... <string(gSquare) & "dot", 1>
+  [118] extcall 50 .............................. <member (string(gSquare) & "dot") of castLib 1>
+  [120] pushint8 37 ............................. <37>
+  [122] set 6 ................................... set the member of sprite 18 to member (string(gSquare) & "dot") of castLib 1
+  [124] pusharglistnoret 0 ...................... <>
+  [126] extcall 80 .............................. updateStage()
+  [128] ret
+end

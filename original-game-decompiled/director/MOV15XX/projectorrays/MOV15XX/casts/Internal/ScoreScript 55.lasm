@@ -1,0 +1,61 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 9 ............................ <the clickOn>
+  [  4] setglobal 8 ............................. set gClickOn to the clickOn
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 9 ............................ <the clickOn>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <the clickOn, 1>
+  [ 14] extcall 10 .............................. puppetSprite(the clickOn, 1)
+  [ 16] getglobal 12 ............................ <lTrackroute>
+  [ 18] getglobal 8 ............................. <gClickOn>
+  [ 20] pusharglist 2 ........................... <lTrackroute, gClickOn>
+  [ 22] extcall 11 .............................. <getPos(lTrackroute, gClickOn)>
+  [ 24] setlocal 0 .............................. set vIndex to getPos(lTrackroute, gClickOn)
+  [ 26] getlocal 0 .............................. <vIndex>
+  [ 28] pushzero ................................ <0>
+  [ 29] eq ...................................... <vIndex = 0>
+  [ 30] jmpifz [ 56] ............................ if vIndex = 0 then / else
+  [ 33] getglobal 8 ............................. <gClickOn>
+  [ 35] pushint8 57 ............................. <57>
+  [ 37] pusharglist 1 ........................... <57>
+  [ 39] extcall 13 .............................. <member 57>
+  [ 41] pushint8 37 ............................. <37>
+  [ 43] set 6 ................................... set the member of sprite gClickOn to member 57
+  [ 45] getglobal 12 ............................ <lTrackroute>
+  [ 47] getglobal 8 ............................. <gClickOn>
+  [ 49] pusharglistnoret 2 ...................... <lTrackroute, gClickOn>
+  [ 51] extcall 14 .............................. add(lTrackroute, gClickOn)
+  [ 53] jmp [112]
+  [ 56] getglobal 12 ............................ <lTrackroute>
+  [ 58] pusharglist 1 ........................... <lTrackroute>
+  [ 60] extcall 15 .............................. <getLast(lTrackroute)>
+  [ 62] setlocal 8 .............................. set vLast to getLast(lTrackroute)
+  [ 64] getglobal 12 ............................ <lTrackroute>
+  [ 66] getlocal 0 .............................. <vIndex>
+  [ 68] pusharglist 2 ........................... <lTrackroute, vIndex>
+  [ 70] extcall 16 .............................. <getAt(lTrackroute, vIndex)>
+  [ 72] setlocal 16 ............................. set vTemp to getAt(lTrackroute, vIndex)
+  [ 74] getlocal 8 .............................. <vLast>
+  [ 76] getlocal 16 ............................. <vTemp>
+  [ 78] eq ...................................... <vLast = vTemp>
+  [ 79] jmpifz [108] ............................ if vLast = vTemp then / else
+  [ 82] getglobal 12 ............................ <lTrackroute>
+  [ 84] getlocal 0 .............................. <vIndex>
+  [ 86] pusharglistnoret 2 ...................... <lTrackroute, vIndex>
+  [ 88] extcall 17 .............................. deleteAt(lTrackroute, vIndex)
+  [ 90] getglobal 8 ............................. <gClickOn>
+  [ 92] getglobal 8 ............................. <gClickOn>
+  [ 94] pushint8 65 ............................. <65>
+  [ 96] add ..................................... <gClickOn + 65>
+  [ 97] pusharglist 1 ........................... <gClickOn + 65>
+  [ 99] extcall 13 .............................. <member (gClickOn + 65)>
+  [101] pushint8 37 ............................. <37>
+  [103] set 6 ................................... set the member of sprite gClickOn to member (gClickOn + 65)
+  [105] jmp [112]
+  [108] pusharglistnoret 0 ...................... <>
+  [110] extcall 18 .............................. nothing()
+  [112] pusharglistnoret 0 ...................... <>
+  [114] extcall 19 .............................. updateStage()
+  [116] ret
+end

@@ -1,0 +1,21 @@
+on exitFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 79 .............................. settlecontents()
+  [  4] pusharglistnoret 0 ...................... <>
+  [  6] extcall 61 .............................. moveoldg()
+  [  8] pushzero ................................ <0>
+  [  9] setglobal 63 ............................ set oldglass to 0
+  [ 11] pushcons 0 .............................. <"setup">
+  [ 13] pusharglistnoret 1 ...................... <"setup">
+  [ 15] extcall 11 .............................. go("setup")
+  [ 17] getglobal 22 ............................ <gLevel>
+  [ 19] pushint8 3 .............................. <3>
+  [ 21] eq ...................................... <gLevel = 3>
+  [ 22] jmpifz [ 32] ............................ if gLevel = 3 then / else
+  [ 25] pusharglistnoret 0 ...................... <>
+  [ 27] extcall 107 ............................. checklevel3()
+  [ 29] jmp [ 36]
+  [ 32] pusharglistnoret 0 ...................... <>
+  [ 34] extcall 75 .............................. checklevels()
+  [ 36] ret
+end

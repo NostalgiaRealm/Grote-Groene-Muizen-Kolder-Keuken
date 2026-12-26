@@ -1,0 +1,16 @@
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 28 ........................... <the frame>
+  [  4] pushint8 1 .............................. <1>
+  [  6] add ..................................... <the frame + 1>
+  [  7] pusharglistnoret 1 ...................... <the frame + 1>
+  [  9] extcall 27 .............................. go(the frame + 1)
+  [ 11] ret
+end
+
+on mouseUp
+  [  0] pushcons 0 .............................. <"game">
+  [  2] pusharglistnoret 1 ...................... <"game">
+  [  4] extcall 27 .............................. go("game")
+  [  6] ret
+end

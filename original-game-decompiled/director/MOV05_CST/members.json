@@ -1,0 +1,139 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "mov05xxa1077",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   44,
+   -42,
+   684,
+   437
+  ],
+  "width": 640,
+  "height": 479,
+  "regY": 198,
+  "regX": 364,
+  "pitch": 640,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "8280ffd6002c01b502ac150000000000000000c6016c0008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 607584,
+  "children": [
+   "BITD:11@0x947ce",
+   "THUM:6@0xc7cbe"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "score5.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 30,
+  "castOffset": 607680,
+  "children": [
+   "CLUT:31@0x3a0a6"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Flow",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 12,
+  "castOffset": 607764,
+  "children": [
+   "snd :13@0x3a6ae"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Hit",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 607824,
+  "children": [
+   "snd :20@0x4dd04"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Liquid",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 607884,
+  "children": [
+   "snd :22@0x5005a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Turn",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 607946,
+  "children": [
+   "snd :24@0x59030"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Failure",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 14,
+  "castOffset": 608006,
+  "children": [
+   "snd :32@0x5c986"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "correct",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 9,
+  "section": 27,
+  "castOffset": 608070,
+  "children": [
+   "snd :28@0x7bfdc"
+  ]
+ }
+]

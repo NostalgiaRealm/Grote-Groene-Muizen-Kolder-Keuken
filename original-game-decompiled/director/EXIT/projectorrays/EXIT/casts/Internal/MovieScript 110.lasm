@@ -1,0 +1,38 @@
+on startMovie
+  [  0] getmovieprop 37 ......................... <the searchPath>
+  [  2] pusharglist 1 ........................... <the searchPath>
+  [  4] extcall 22 .............................. <count(the searchPath)>
+  [  6] pushint8 2 .............................. <2>
+  [  8] nteq .................................... <count(the searchPath) <> 2>
+  [  9] jmpifz [ 21] ............................ if count(the searchPath) <> 2 then
+  [ 12] getmovieprop 38 ......................... <the moviePath>
+  [ 14] getmovieprop 38 ......................... <the moviePath>
+  [ 16] pusharglist 2 ........................... <[the moviePath, the moviePath]>
+  [ 18] pushlist ................................ <[the moviePath, the moviePath]>
+  [ 19] setmovieprop 37 ......................... set the searchPath to [the moviePath, the moviePath]
+  [ 21] getmovieprop 37 ......................... <the searchPath>
+  [ 23] pushint8 2 .............................. <2>
+  [ 25] pusharglist 2 ........................... <the searchPath, 2>
+  [ 27] extcall 39 .............................. <getAt(the searchPath, 2)>
+  [ 29] setlocal 0 .............................. set path to getAt(the searchPath, 2)
+  [ 31] pushcons 0 .............................. <"temp">
+  [ 33] pusharglist 1 ........................... <"temp">
+  [ 35] extcall 28 .............................. <castLib "temp">
+  [ 37] getlocal 0 .............................. <path>
+  [ 39] pushcons 8 .............................. <"saves.Cst">
+  [ 41] joinstr ................................. <path & "saves.Cst">
+  [ 42] setobjprop 40 ........................... set the fileName of castLib "temp" to path & "saves.Cst"
+  [ 44] ret
+end
+
+on stopMovie
+  [  0] pushcons 16 ............................. <"temp">
+  [  2] pusharglist 1 ........................... <"temp">
+  [  4] extcall 28 .............................. <castLib "temp">
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 42 ........................... <the pathName>
+  [ 10] pushcons 24 ............................. <"temp.Cst">
+  [ 12] joinstr ................................. <the pathName & "temp.Cst">
+  [ 13] setobjprop 40 ........................... set the fileName of castLib "temp" to the pathName & "temp.Cst"
+  [ 15] ret
+end

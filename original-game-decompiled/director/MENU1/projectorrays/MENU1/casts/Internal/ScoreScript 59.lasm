@@ -1,0 +1,15 @@
+on mouseUp
+  [  0] pushint8 7 .............................. <7>
+  [  2] setglobal 77 ............................ set mygame to 7
+  [  4] getglobal 38 ............................ <gPlayedList>
+  [  6] pushcons 0 .............................. <"Mov07xx.dir">
+  [  8] pusharglist 2 ........................... <gPlayedList, "Mov07xx.dir">
+  [ 10] extcall 59 .............................. <getProp(gPlayedList, "Mov07xx.dir")>
+  [ 12] pushint8 2 .............................. <2>
+  [ 14] nteq .................................... <getProp(gPlayedList, "Mov07xx.dir") <> 2>
+  [ 15] jmpifz [ 24] ............................ if getProp(gPlayedList, "Mov07xx.dir") <> 2 then
+  [ 18] pushcons 8 .............................. <"game7">
+  [ 20] pusharglistnoret 1 ...................... <"game7">
+  [ 22] extcall 3 ............................... go("game7")
+  [ 24] ret
+end

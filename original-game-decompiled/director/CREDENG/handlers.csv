@@ -1,0 +1,28 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,2,,score,exitFrame,,,92,0xe4c4,5
+1,2,5,,score,exitFrame,,,92,0xe590,5
+1,3,21,,score,exitFrame,,,92,0xe65c,5
+1,4,22,,score,exitFrame,,,92,0xe726,5
+1,5,24,,score,exitFrame,,,92,0xe7f0,5
+1,6,25,,score,exitFrame,,,92,0xe8a6,5
+1,7,26,,score,exitFrame,,,92,0xe972,5
+1,9,37,,movie,startexit,,x gomarker mymarker,92,0xea8c,87
+1,9,37,,movie,nosave,,,202,0xeafa,5
+1,9,37,,movie,saveit,,x,210,0xeb02,65
+1,9,37,,movie,selectnext,,gomarker mymarker,286,0xeb4e,74
+1,9,37,,movie,entered,,x,376,0xeba8,67
+1,9,37,,movie,saveinfo,,x userName myfile,454,0xebf6,151
+1,9,37,,movie,playcredits,,,632,0xeca8,9
+1,10,73,,score,exitFrame,,,92,0xef76,11
+1,11,75,,movie,clickedscreen,,,92,0xf036,7
+1,12,82,,score,exitFrame,,,92,0xf0e0,7
+1,13,83,,score,exitFrame,,,92,0xf1b2,20
+1,14,260,,score,exitFrame,,,92,0xf294,19
+1,15,262,,score,exitFrame,,,92,0x10fb98,23
+1,16,290,,movie,hilite,instclicked,myinst,92,0xf47a,88
+1,17,31,,score,exitFrame,,,92,0x10fca2,9
+1,18,27,,score,exitFrame,,numofmice i,92,0x10fd5c,121
+1,19,1,,score,enterFrame,,m smkmovie x r,92,0x10ff14,175
+1,20,3,,score,enterFrame,,m smkmovie x r,92,0x11019c,175
+1,21,32,,score,mouseUp,,,92,0x110416,7
+1,22,33,,score,mouseUp,,,92,0x1104c6,12

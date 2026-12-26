@@ -1,0 +1,29 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,98,,score,exitFrame,,,92,0xdf56,5
+1,2,99,,score,exitFrame,,,92,0xe022,5
+1,3,100,,score,exitFrame,,,92,0xe0ee,5
+1,4,101,,score,exitFrame,,,92,0xe1b8,5
+1,5,102,,score,exitFrame,,,92,0xe282,5
+1,6,103,,score,exitFrame,,,92,0xe34e,5
+1,7,104,,score,exitFrame,,,92,0xe418,5
+1,8,105,,score,mouseUp,,,92,0xe4e4,5
+1,9,106,,score,mouseUp,,,92,0xe57e,5
+1,10,107,,score,mouseUp,,,92,0xe618,5
+1,11,108,,score,exitFrame,,,92,0xe6b2,5
+1,13,110,,movie,startMovie,,path,92,0xe768,45
+1,13,110,,movie,stopMovie,,,148,0xe7a0,16
+1,15,112,,score,exitFrame,,,92,0xe8d4,26
+1,16,113,,score,exitFrame,,,92,0xe9b8,23
+1,17,114,,score,exitFrame,,,92,0xeac2,15
+1,18,115,,movie,bored,,,92,0xeb84,7
+1,19,116,,movie,hilite,instclicked,myinst,92,0xec2e,88
+1,20,119,,,exitFrame,,nn,92,0xed36,45
+1,21,120,,score,exitFrame,,,92,0xee4a,9
+1,22,118,,score,exitFrame,,,92,0xef04,76
+1,25,109,,movie,startexit,,x gomarker mymarker,92,0xf068,98
+1,25,109,,movie,nosave,,,212,0xf0e0,11
+1,25,109,,movie,saveit,,x,228,0xf0f0,79
+1,25,109,,movie,selectnext,,gomarker mymarker,320,0xf14c,64
+1,25,109,,movie,entered,,x,400,0xf19c,67
+1,25,109,,movie,saveinfo,,tmpcastlist ch n nm nm2 x blank savetext,480,0xf1ec,279
+1,25,109,,movie,playcredits,,,836,0xf350,19

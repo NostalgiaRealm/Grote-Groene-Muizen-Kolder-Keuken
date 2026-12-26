@@ -1,0 +1,139 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RHOLES~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   168,
+   12,
+   810,
+   462
+  ],
+  "width": 642,
+  "height": 450,
+  "regY": 211,
+  "regX": 488,
+  "pitch": 642,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "8282000c00a801ce032a0ef5fff4020202a100d301e80008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1264,
+  "children": [
+   "BITD:11@0x74a",
+   "THUM:27@0x7b712"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1360,
+  "children": [
+   "CLUT:14@0x41cf4"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Eat",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1418,
+  "children": [
+   "snd :16@0x422fc"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Laugh",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1478,
+  "children": [
+   "snd :18@0x4eb52"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Micerun",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1540,
+  "children": [
+   "snd :20@0x56a28"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Select2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 1604,
+  "children": [
+   "snd :22@0x5997e"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Yippee",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 1668,
+  "children": [
+   "snd :24@0x60f94"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Scream3",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 25,
+  "castOffset": 1730,
+  "children": [
+   "snd :26@0x736bc"
+  ]
+ }
+]

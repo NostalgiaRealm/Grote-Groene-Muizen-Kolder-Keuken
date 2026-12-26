@@ -1,0 +1,154 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RCOUNT~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   -21,
+   -40,
+   730,
+   489
+  ],
+  "width": 751,
+  "height": 529,
+  "regY": 224,
+  "regX": 354,
+  "pitch": 752,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 3,
+  "specHex": "82f0ffd8ffeb01e902da0b0000000000000000e001620008ffff0003",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1672,
+  "children": [
+   "BITD:11@0x934",
+   "THUM:12@0x6ef8e"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg13a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 16,
+  "castOffset": 1768,
+  "children": [
+   "CLUT:17@0x51fb2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "!chefhap",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 18,
+  "castOffset": 1852,
+  "children": [
+   "snd :19@0x525ba"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Chefsad",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 20,
+  "castOffset": 1916,
+  "children": [
+   "snd :21@0x59510"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Hit",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 22,
+  "castOffset": 1980,
+  "children": [
+   "snd :23@0x60466"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Pop",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 24,
+  "castOffset": 2040,
+  "children": [
+   "snd :25@0x627bc"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Splat",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 6,
+  "castOffset": 2100,
+  "children": [
+   "snd :9@0x62c34"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Stir",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 9,
+  "section": 28,
+  "castOffset": 2162,
+  "children": [
+   "snd :29@0x67082"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "break",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 10,
+  "section": 13,
+  "castOffset": 2222,
+  "children": [
+   "snd :14@0x6e2d8"
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+frame,label,comment
+1,setup,
+4,l3,
+12,"Mice A,B,C Idle loop",
+64,"Mice A, B, C in happy loop",
+103,Mice sad,
+128,quittomenu,
+136,quittofind,

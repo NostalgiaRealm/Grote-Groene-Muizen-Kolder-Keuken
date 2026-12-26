@@ -1,0 +1,6 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"mouse">
+  [  2] pusharglistnoret 1 ...................... <"mouse">
+  [  4] extcall 3 ............................... go("mouse")
+  [  6] ret
+end

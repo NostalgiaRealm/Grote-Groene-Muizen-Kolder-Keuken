@@ -1,0 +1,79 @@
+{
+ "movie": "MENU1",
+ "file": "MENU1.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 33,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 20337,
+  "checksum": 1481250762
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "scripts",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "temp",
+   "filePath": "C:\\MMaths\\files\\temp.Cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 188,
+  "CAS*": 2,
+  "CASt": 269,
+  "CLUT": 5,
+  "CTyp": 1,
+  "Cinf": 2,
+  "FXmp": 1,
+  "Fmap": 2,
+  "KEY*": 1,
+  "Lctx": 2,
+  "Lnam": 3,
+  "Lscr": 388,
+  "MCsL": 1,
+  "RIFX": 1,
+  "SCRF": 3,
+  "SCVW": 1,
+  "STXT": 1,
+  "Sord": 1,
+  "THUM": 36,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWFM": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWTL": 1,
+  "VWtc": 1,
+  "VWtk": 1,
+  "imap": 1,
+  "mmap": 1,
+  "snd ": 5
+ },
+ "members": 268,
+ "scripts": 59,
+ "handlers": 62
+}

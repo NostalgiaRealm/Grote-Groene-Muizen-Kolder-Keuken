@@ -1,0 +1,48 @@
+on enterFrame
+  [  0] pushzero ................................ <0>
+  [  1] setglobal 39 ............................ set gSnd to 0
+  [  3] pusharglist 0 ........................... <[]>
+  [  5] pushlist ................................ <[]>
+  [  6] setglobal 6 ............................. set routetaken to []
+  [  8] pushint8 2 .............................. <2>
+  [ 10] setlocal 0
+  [ 12] getlocal 0
+  [ 14] pushint8 24 ............................. <24>
+  [ 16] lteq
+  [ 17] jmpifz [ 53] ............................ repeat with a = 2 to 24
+  [ 20] getlocal 0 .............................. <a>
+  [ 22] pushint8 3 .............................. <3>
+  [ 24] add ..................................... <a + 3>
+  [ 25] pushcons 0 .............................. <"orange">
+  [ 27] getglobal 8 ............................. <orangelist>
+  [ 29] getlocal 0 .............................. <a>
+  [ 31] pusharglist 2 ........................... <orangelist, a>
+  [ 33] extcall 7 ............................... <getAt(orangelist, a)>
+  [ 35] joinstr ................................. <"orange" & getAt(orangelist, a)>
+  [ 36] pusharglist 1 ........................... <"orange" & getAt(orangelist, a)>
+  [ 38] extcall 54 .............................. <cast ("orange" & getAt(orangelist, a))>
+  [ 40] pushint8 35 ............................. <35>
+  [ 42] set 6 ................................... set the memberNum of sprite (a + 3) to cast ("orange" & getAt(orangelist, a))
+  [ 44] pushint8 1
+  [ 46] getlocal 0
+  [ 48] add
+  [ 49] setlocal 0
+  [ 51] endrepeat [ 12]
+  [ 53] pusharglistnoret 0 ...................... <>
+  [ 55] extcall 9 ............................... updateStage()
+  [ 57] pushzero ................................ <0>
+  [ 58] setmovieprop 10 ......................... set the updateLock to 0
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] setglobal 11 ............................ set lastsquare to 1
+  [ 64] pushzero ................................ <0>
+  [ 65] setglobal 12 ............................ set moves to 0
+  [ 67] pushzero ................................ <0>
+  [ 68] setglobal 13 ............................ set forward to 0
+  [ 70] ret
+end
+
+on exitFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 15 .............................. pause()
+  [  4] ret
+end

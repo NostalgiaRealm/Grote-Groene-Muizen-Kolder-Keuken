@@ -1,0 +1,25 @@
+on exitFrame
+  [  0] getglobal 41 ............................ <ColourOrder>
+  [  2] getglobal 46 ............................ <CorrectList>
+  [  4] eq ...................................... <ColourOrder = CorrectList>
+  [  5] jmpifz [ 18] ............................ if ColourOrder = CorrectList then / else
+  [  8] pushcons 0 .............................. <"Correct">
+  [ 10] pusharglistnoret 1 ...................... <"Correct">
+  [ 12] extcall 9 ............................... go("Correct")
+  [ 14] ret ..................................... exit
+  [ 15] jmp [ 43]
+  [ 18] getglobal 40 ............................ <OccupiedPegs>
+  [ 20] getglobal 46 ............................ <CorrectList>
+  [ 22] eq ...................................... <OccupiedPegs = CorrectList>
+  [ 23] jmpifz [ 36] ............................ if OccupiedPegs = CorrectList then / else
+  [ 26] pushcons 8 .............................. <"Correct">
+  [ 28] pusharglistnoret 1 ...................... <"Correct">
+  [ 30] extcall 9 ............................... go("Correct")
+  [ 32] ret ..................................... exit
+  [ 33] jmp [ 43]
+  [ 36] pushcons 16 ............................. <"Wrong">
+  [ 38] pusharglistnoret 1 ...................... <"Wrong">
+  [ 40] extcall 9 ............................... go("Wrong")
+  [ 42] ret ..................................... exit
+  [ 43] ret
+end

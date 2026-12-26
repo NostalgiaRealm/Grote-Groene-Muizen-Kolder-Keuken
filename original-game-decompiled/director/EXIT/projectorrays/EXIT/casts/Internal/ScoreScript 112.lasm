@@ -1,0 +1,15 @@
+on exitFrame
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 43 .............................. <soundBusy(1)>
+  [  6] jmpifz [ 21] ............................ if soundBusy(1) then / else
+  [  9] getglobal 1 ............................. <instrument>
+  [ 11] pushcons 0 .............................. <"loop">
+  [ 13] joinstr ................................. <instrument & "loop">
+  [ 14] pusharglistnoret 1 ...................... <instrument & "loop">
+  [ 16] extcall 13 .............................. go(instrument & "loop")
+  [ 18] jmp [ 25]
+  [ 21] pusharglistnoret 0 ...................... <>
+  [ 23] extcall 7 ............................... selectnext()
+  [ 25] ret
+end

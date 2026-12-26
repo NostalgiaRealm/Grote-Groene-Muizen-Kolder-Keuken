@@ -1,0 +1,33 @@
+on exitFrame
+  [  0] pushint8 15 ............................. <15>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 27 ............................. <27>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with vX = 15 to 27
+  [ 12] getlocal 0 .............................. <vX>
+  [ 14] pushzero ................................ <0>
+  [ 15] pusharglistnoret 2 ...................... <vX, 0>
+  [ 17] extcall 4 ............................... puppetSprite(vX, 0)
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] pushsymb 36 ............................. <#playFile>
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] pushcons 0 .............................. <"sounds\\G11W.aif">
+  [ 34] pusharglistnoret 3 ...................... <2, "sounds\\G11W.aif">
+  [ 36] extcall 37 .............................. sound playFile 2, "sounds\\G11W.aif"
+  [ 38] pushint8 2 .............................. <2>
+  [ 40] pusharglist 1 ........................... <2>
+  [ 42] extcall 34 .............................. <soundBusy(2)>
+  [ 44] jmpifz [ 49] ............................ repeat while soundBusy(2)
+  [ 47] endrepeat [ 38]
+  [ 49] pusharglistnoret 0 ...................... <>
+  [ 51] extcall 63 .............................. hPuppetsOff()
+  [ 53] pushcons 8 .............................. <"quittofind">
+  [ 55] pusharglistnoret 1 ...................... <"quittofind">
+  [ 57] extcall 23 .............................. go("quittofind")
+  [ 59] ret
+end

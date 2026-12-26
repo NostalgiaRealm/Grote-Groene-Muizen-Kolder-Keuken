@@ -1,0 +1,23 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+8,1,1,,score,exitFrame,,,92,0x1304c,5
+8,2,2,,score,exitFrame,,a b t,92,0x13102,453
+8,3,3,L1 cake script,score,mouseUp,,c s sc adj cc a t n,92,0xe74ec,1064
+8,4,4,,score,exitFrame,,,92,0xe7b02,106
+8,5,5,,movie,wrong,,,92,0x13b4e,7
+8,5,5,,movie,hPuppetsOff,,vX,102,0x13b58,29
+8,6,8,Restart,score,mouseUp,,lselectedcast x a,92,0xe7c5e,121
+8,7,9,L2 cake script,score,mouseUp,,c s sc adj cc a t n,92,0x13db2,1062
+8,8,10,L3 cake script,score,mouseUp,,c s sc adj a t,92,0x143c8,429
+8,9,80,,score,exitFrame,,,92,0xe7dc8,51
+8,10,81,,score,enterFrame,,,92,0x147a2,1
+8,12,83,,score,exitFrame,,,92,0xe7ed0,11
+8,13,84,,score,mouseUp,,c s sc adj cc a t n,92,0x149b0,1058
+8,14,87,,,mouseUp,,,92,0xe7fa8,118
+8,15,88,,score,mouseDown,,,92,0x1511c,5
+8,15,88,,score,mouseUp,,,100,0x15124,5
+8,16,89,,score,exitFrame,,,92,0x151e8,9
+8,17,90,,score,exitFrame,,,92,0x152b4,25
+8,18,91,level 1 setup ,score,exitFrame,,a,92,0x153ae,170
+8,19,95,,,mouseUp,,,92,0xe8104,118
+8,20,98,,,mouseUp,,,92,0xe8260,118
+8,21,99,,,mouseUp,,,92,0xe83bc,118

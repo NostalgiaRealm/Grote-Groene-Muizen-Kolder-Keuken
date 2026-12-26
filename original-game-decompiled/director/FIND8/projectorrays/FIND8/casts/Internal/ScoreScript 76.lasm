@@ -1,0 +1,7 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"setup">
+  [  2] pushcons 8 .............................. <"menu1">
+  [  4] pusharglistnoret 2 ...................... <"setup", "menu1">
+  [  6] extcall 6 ............................... go("setup", "menu1")
+  [  8] ret
+end

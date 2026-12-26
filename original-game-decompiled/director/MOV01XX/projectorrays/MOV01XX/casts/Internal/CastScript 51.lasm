@@ -1,0 +1,72 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 42 ........................... <the mouseH>
+  [  4] pushint8 40 ............................. <40>
+  [  6] lt ...................................... <the mouseH < 40>
+  [  7] jmpifz [ 56] ............................ if the mouseH < 40 then
+  [ 10] getglobal 44 ............................ <gPlayedList>
+  [ 12] pusharglist 1 ........................... <gPlayedList>
+  [ 14] extcall 43 .............................. <voidp(gPlayedList)>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 19] jmpifz [ 46] ............................ if voidp(gPlayedList) <> 1 then
+  [ 22] getglobal 44 ............................ <gPlayedList>
+  [ 24] getmovieprop 46 ......................... <the movieName>
+  [ 26] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 28] extcall 45 .............................. <getProp(gPlayedList, the movieName)>
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] nteq .................................... <getProp(gPlayedList, the movieName) <> 2>
+  [ 33] jmpifz [ 46] ............................ if getProp(gPlayedList, the movieName) <> 2 then
+  [ 36] getglobal 44 ............................ <gPlayedList>
+  [ 38] getmovieprop 46 ......................... <the movieName>
+  [ 40] pushint8 1 .............................. <1>
+  [ 42] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 44] extcall 47 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 46] pusharglistnoret 0 ...................... <>
+  [ 48] extcall 51 .............................. hPuppetsOff()
+  [ 50] pushcons 0 .............................. <"quittomenu">
+  [ 52] pusharglistnoret 1 ...................... <"quittomenu">
+  [ 54] extcall 27 .............................. go("quittomenu")
+  [ 56] pusharglist 0 ........................... <>
+  [ 58] thebuiltin 42 ........................... <the mouseH>
+  [ 60] pushint8 585 ............................ <585>
+  [ 63] gt ...................................... <the mouseH > 585>
+  [ 64] pushint8 1 .............................. <1>
+  [ 66] pusharglist 1 ........................... <1>
+  [ 68] extcall 31 .............................. <soundBusy(1)>
+  [ 70] pushint8 1 .............................. <1>
+  [ 72] nteq .................................... <soundBusy(1) <> 1>
+  [ 73] and ..................................... <(the mouseH > 585) and (soundBusy(1) <> 1)>
+  [ 74] jmpifz [138] ............................ if (the mouseH > 585) and (soundBusy(1) <> 1) then
+  [ 77] getglobal 2 ............................. <gLevel>
+  [ 79] pushint8 3 .............................. <3>
+  [ 81] nteq .................................... <gLevel <> 3>
+  [ 82] jmpifz [ 98] ............................ if gLevel <> 3 then / else
+  [ 85] pushsymb 34 ............................. <#playFile>
+  [ 87] pushint8 1 .............................. <1>
+  [ 89] pushcons 8 .............................. <"sounds\\G1H12.aif">
+  [ 91] pusharglistnoret 3 ...................... <1, "sounds\\G1H12.aif">
+  [ 93] extcall 35 .............................. sound playFile 1, "sounds\\G1H12.aif"
+  [ 95] jmp [108]
+  [ 98] pushsymb 34 ............................. <#playFile>
+  [100] pushint8 1 .............................. <1>
+  [102] pushcons 16 ............................. <"sounds\\G1H3.aif">
+  [104] pusharglistnoret 3 ...................... <1, "sounds\\G1H3.aif">
+  [106] extcall 35 .............................. sound playFile 1, "sounds\\G1H3.aif"
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 31 .............................. <soundBusy(1)>
+  [114] jmpifz [138] ............................ repeat while soundBusy(1)
+  [117] pusharglist 0 ........................... <>
+  [119] thebuiltin 48 ........................... <the mouseDown>
+  [121] jmpifz [136] ............................ if the mouseDown then
+  [124] pushint8 1 .............................. <1>
+  [126] pushzero ................................ <0>
+  [127] pusharglistnoret 2 ...................... <1, 0>
+  [129] extcall 29 .............................. puppetSound(1, 0)
+  [131] pusharglistnoret 0 ...................... <>
+  [133] extcall 49 .............................. dontPassEvent()
+  [135] ret ..................................... exit
+  [136] endrepeat [108]
+  [138] ret
+end

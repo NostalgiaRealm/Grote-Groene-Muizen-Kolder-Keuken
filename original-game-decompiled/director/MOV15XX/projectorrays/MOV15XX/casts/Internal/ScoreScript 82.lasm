@@ -1,0 +1,18 @@
+on exitFrame
+  [  0] pushsymb 72 ............................. <#playFile>
+  [  2] pushint8 2 .............................. <2>
+  [  4] pushcons 0 .............................. <"sounds\\G15W.aif">
+  [  6] pusharglistnoret 3 ...................... <2, "sounds\\G15W.aif">
+  [  8] extcall 73 .............................. sound playFile 2, "sounds\\G15W.aif"
+  [ 10] pushint8 2 .............................. <2>
+  [ 12] pusharglist 1 ........................... <2>
+  [ 14] extcall 74 .............................. <soundBusy(2)>
+  [ 16] jmpifz [ 21] ............................ repeat while soundBusy(2)
+  [ 19] endrepeat [ 10]
+  [ 21] pusharglistnoret 0 ...................... <>
+  [ 23] extcall 46 .............................. hPuppetsOff()
+  [ 25] pushcons 8 .............................. <"quittofind">
+  [ 27] pusharglistnoret 1 ...................... <"quittofind">
+  [ 29] extcall 51 .............................. go("quittofind")
+  [ 31] ret
+end

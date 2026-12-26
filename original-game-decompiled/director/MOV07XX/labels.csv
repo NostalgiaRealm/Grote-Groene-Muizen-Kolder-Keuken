@@ -1,0 +1,11 @@
+frame,label,comment
+5,SETUP,
+7,START,
+17,LADLING1,
+65,LADLING2,
+111,LADLING3,
+157,LADLING4,
+205,COOKUP,
+262,COOKCRIES,
+320,quittomenu,
+330,quittofind,

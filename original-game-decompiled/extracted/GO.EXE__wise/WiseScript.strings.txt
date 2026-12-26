@@ -1,0 +1,51 @@
+; strings (>=3 chars) of extracted/GO.EXE__wise/WiseScript.bin, 3027 bytes; offset<TAB>text. Opcode structure not decoded.
+0x00014	MS Sans Serif
+0x00030	Deutsch
+0x00039	Die Datei konnte nicht geöffnet werden. Vergewissern Sie sich, daß noch Raum auf dem Datenträger zur Verfügung steht und daß Sie auf das Zielverzeichnis zugreifen können.
+0x000e4	Die Installation wurde abgebrochen!
+0x0010a	Datei konnte nicht geschrieben werden. Die Festplatte ist eventuell voll!
+0x00154	Kopieren von 
+0x00162	Datei
+0x00168	Das externe Programm %s konnte nicht ausgeführt werden.
+0x001a0	Die DLL-Bibliothek konnte nicht geladen werden.
+0x001d0	Die Installationsdatei ist beschädigt!
+0x001f7	Wählen Sie den Pfadnamen für 
+0x00215	Verzeichnis:
+0x00222	Manuelle Installation
+0x00238	Um die Software zu installieren, brauchen Sie einen zusätzlichen freien Speicher von %ld KB im Laufwerk %c: . Löschen Sie alle überflüssigen Dateien, und versuchen Sie die Installation erneut. 
+0x002fa	Das Verzeichnis %s existiert bereits. Möchten Sie die Installation trotzdem in diesem Verzeichnis vornehmen?
+0x00367	Downloading
+0x00373	Datei wird nicht geladen
+0x0038c	Die Kommunikation mit dem Netzwerkserver ist fehlgeschlagen. Fehler %d.
+0x003d4	Klicken Sie auf OK, um mit der Installation fortzufahren.
+0x0040f	Klicken Sie auf Abbrechen, um die Installation abzubrechen.
+0x0044b	Fehler 
+0x00453	Installieren
+0x00460	Wählen Sie in der folgenden Liste die Dateien aus, die Sie extrahieren wollen. Klicken Sie auf OK, um die Dateien zu extrahieren. Klicken Sie auf Abbrechen, um die Installation zu beenden.
+0x0051d	Es existiert bereits eine Datei mit diesem Namen.
+0x0054f	Der angegebene Verzeichnisname ist ungültig.
+0x0057c	Die Datei  %s ist in Gebrauch und kann nicht installiert werden. Schließen Sie alle anderen Anwendungen, und versuchen Sie die Installation erneut. Klicken Sie auf Ignorieren, wenn Sie die Datei nicht installieren wollen. Klicken Sie auf Abbrechen, um die Installation abzubrechen.
+0x00696	Starten Sie Ihr System neu, um die Installation abzuschließen. Klicken Sie auf OK, um den Computer neu zu starten. Klicken Sie auf Abbrechen, um ohne Neustart zu Windows zurückzukehren.
+0x00750	Notwendiger Platz auf dem Datenträger:
+0x00777	Freier Speicherplatz:
+0x0078d	Die Datei  %s konnte nicht geöffnet werden.
+0x007bc	Abbrechen
+0x007c6	Datei wird installiert
+0x007dd	Lauf&werke
+0x007e8	Möchen Sie die Installation abbrechen?
+0x0080f	Paßwort
+0x00817	Diese Installation wird durch ein Paßwort geschützt. Geben Sie das Paßwort für die Installation in das unten aufgeführte Feld ein. 
+0x0089b	Es wurde ein falsches Paßwort eingegeben. Geben Sie das Paßwort erneut ein, oder klicken Sie auf Abbrechen, um die Installation abzubrechen. 
+0x0092c	Nein
+0x00931	Beim Installieren einer Datei ist ein E/A-Fehler aufgetreten. Dieser Fehler wird in der Regel durch fehlerhafte Installationsmedien oder durch eine beschädigte Installationsdatei verursacht.
+0x009f0	Abbrechen
+0x009fa	Wiederholen
+0x00a06	Ignorieren
+0x00a11	Bei der Datei %s handelt es sich nicht um eine gültige ältere Version, und die Datei kann nicht aktualisiert werden.
+0x00a86	Aktualisierung
+0x00a95	Auf dem Server befindet sich eine neuere Version dieser Installation. Installation erneut herunterladen.
+0x00afe	You do not have access to make the required system configuration modifications. Please rerun this installation from an administrators account.
+0x00b90	f19
+0x00b96	C:\ggmkk\ggmkk.exe
+0x00bad	C:\ggmkk\ggmkk.exe
+0x00bc5	setup.exe

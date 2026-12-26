@@ -1,0 +1,120 @@
+address,length,type,value,referenced_from_functions
+1008:02dd,36,string,",c&Rad1SmackerClassRad2SmackerClass",
+1018:009c,1347,string,"xtra Smacker
+
+--------------------------------------------------
+--          The Smacker Xtra - V 3.0L           --
+--  Copyright (C) 1994-97 RAD Game Tools, Inc.  --
+--------------------------------------------------
+
+new object
+
+*SmackQuickPlay string, integer, integer, string
+*SmackQuickPlayTrans string, integer, integer, integer, integer, integer
+
+SmackOpen object, string, integer, integer
+SmackOpenTrans object, string, integer, integer, integer, integer, integer
+SmackClose object
+
+SmackPlay object
+SmackPlayFrames object, integer, integer
+SmackPlayLooped object, integer
+SmackPlayNext object, integer
+SmackGoto object, integer
+
+SmackRemapToSystemPalette object
+SmackRemapToPalette object, string, string
+SmackRemapToBitmap object, string, string
+
+SmackSetDisplayMode object, integer
+SmackSetWindowTitle object, string
+SmackSetWindowStyle object, string
+SmackSetPosition object, integer, integer
+
+SmackSetBitmap object, string, string
+SmackSetTransBackground object, string, string, integer, integer, integer
+
+SmackGetWidth object
+SmackGetHeight object
+SmackGetFrames object
+SmackGetFrameNum object
+SmackGetFramesPerSecond object
+
+SmackSetInterfaceKeys object, string
+SmackGetLastKey object
+SmackGetMouseX object
+SmackGetMouseY object
+SmackGetMouseClickX object
+SmackGetMouseClickY object
+SmackGetSummary object
+SmackScreenMethod object
+",
+1018:05ed,7,string,thick,1000:ab90
+1018:0d98,10,string,Automatic,
+1018:0da2,20,string,Full screen 320x240,
+1018:0db6,20,string,Full screen 320x200,
+1018:0dca,27,string,Full screen 320x200 direct,
+1018:0de6,22,string,Standard Windows DIBs,
+1018:0e02,10,string,WING.DLL,
+1018:0e0c,13,string,WinGCreateDC,
+1018:0e1a,18,string,WinGCreateBitmap,
+1018:0e2c,12,string,WinGBitBlt,
+1018:0e38,16,string,WinGStretchBlt,
+1018:0e48,24,string,WinGRecommendDIBFormat,
+1018:0e60,21,string,WinGSetDIBColorTable,
+1018:0e76,12,string,DISPDIB.DLL,
+1018:0e82,18,string,DisplayDibWindow,
+1018:0e94,8,string,KERNEL,
+1018:0ea6,67,string,The Smacker DLL is incorrectly installed in the Windows directory.,
+1018:0eea,14,string,Smacker Error,
+1018:0ef8,74,string,The Smacker DLL is incorrectly installed in the Windows system directory.,
+1018:0f42,18,string,LoadLibraryEx32W,
+1018:0f54,16,string,FreeLibrary32W,
+1018:0f64,17,string,GetVDMPointer32W,
+1018:0f76,18,string,GetProcAddress32W,
+1018:0f88,16,string,_CallProcEx32W,
+1018:0f98,14,string,\SMACKX32.X32,
+1018:0fa6,15,string,Error loading ,
+1018:0fb6,14,string,_SmackOpen@12,
+1018:0fc4,18,string,_SmackToScreen@24,
+1018:0fd6,18,string,_SmackToBuffer@28,
+1018:0fe8,16,string,_SmackDoFrame@4,
+1018:0ff8,13,string,_SmackWait@4,
+1018:1006,18,string,_SmackNextFrame@4,
+1018:1018,14,string,_SmackClose@4,
+1018:1026,22,string,_SmackGetTrackData@12,
+1018:103c,13,string,_SmackGoto@8,
+1018:104a,22,string,_SmackToBufferRect@8,
+1018:1060,20,string,_SmackColorTrans@8,
+1018:1074,20,string,_SmackColorRemap@16,
+1018:1088,21,string,_SmackSoundInTrack@8,
+1018:109e,18,string,_SmackFrameRate@4,
+1018:10b0,20,string,_SmackVolumePan@16,
+1018:10c4,20,string,_SmackSoundCheck@0,
+1018:10d8,20,string,_SmackSoundOnOff@8,
+1018:10ec,16,string,_SmackSummary@8,
+1018:10fc,17,string,_SmackSimulate@4,
+1018:110e,20,string,_SmackSoundUseMSS@4,
+1018:1122,28,string,_SmackSoundUseDirectSound@4,
+1018:113e,22,string,_SmackSetSystemRes@4,
+1018:1154,20,string,_SmackSoundUseDW@12,
+1018:1176,15,string,Win386LibEntry,
+1018:1186,10,string,MOA_DEBUG,
+1018:1190,9,string,msgTable,Entry Point
+1018:119a,11,string,authorMode,
+1018:11a6,14,string,Smacker Xtra,
+1018:11b4,16,string,LicensedVersion,
+1018:11c6,10,string,SmackWin,
+1018:11d0,44,string,"This machine isn't setup for development.
+",
+1018:11fc,21,string,Smacker Xtra Warning,
+1018:1212,22,string,As fast as possible.,
+1018:1230,696,string,"  Frame rate: %s  Frame rate obtained: %li.%li  Total frames played: %li  Skipped frames: %li  Sound skips: %li  Total playback time: %li seconds  Total open time: %li.%li seconds  Average frame size: %li  Highest one second data rate: %li  Highest one second data rate start frame: %li  Speed of playback device: %li  Memory used for playback: %li  Total extra buffering memory: %li  Total extra buffering memory used: %li  Percentage spent decompressing: %li.%li  Percentage spent blitting: %li.%li  Percentage spent reading: %li.%li  Percentage spent background reading: %li.%li  Slowest frame: %li  Frame rate: %li.%li  Second slowest frame: %li  Frame rate: %li.%li",
+1018:14e8,6,string,Image,
+1018:14ee,7,string,winDIB,
+1018:14f6,7,string,bitmap,
+1018:1504,12,string,%s Palette,
+1018:1510,20,string,Bitmap %u Palette,
+1018:1524,22,string,Full-screen animation,
+1018:153a,8,string,Palette,
+1018:1542,14,string,winPALETTE,

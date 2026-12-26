@@ -1,0 +1,12 @@
+on exitFrame
+  [  0] getglobal 1 ............................. <gLevel>
+  [  2] pusharglist 1 ........................... <gLevel>
+  [  4] extcall 42 .............................. <voidp(gLevel)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] nteq .................................... <voidp(gLevel) <> 1>
+  [  9] jmpifz [ 18] ............................ if voidp(gLevel) <> 1 then
+  [ 12] pushcons 0 .............................. <"setup">
+  [ 14] pusharglistnoret 1 ...................... <"setup">
+  [ 16] extcall 3 ............................... go("setup")
+  [ 18] ret
+end

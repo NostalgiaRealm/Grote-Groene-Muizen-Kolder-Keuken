@@ -1,0 +1,50 @@
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 0 .............................. <"select2">
+  [  4] pusharglistnoret 2 ...................... <1, "select2">
+  [  6] extcall 31 .............................. puppetSound(1, "select2")
+  [  8] pusharglist 0 ........................... <>
+  [ 10] thebuiltin 32 ........................... <the clickOn>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pusharglistnoret 2 ...................... <the clickOn, 1>
+  [ 16] extcall 1 ............................... puppetSprite(the clickOn, 1)
+  [ 18] pusharglist 0 ........................... <>
+  [ 20] thebuiltin 32 ........................... <the clickOn>
+  [ 22] pushint8 35 ............................. <35>
+  [ 24] get 6 ................................... <the memberNum of sprite the clickOn>
+  [ 26] setlocal 0 .............................. set vTmp to the memberNum of sprite the clickOn
+  [ 28] getlocal 0 .............................. <vTmp>
+  [ 30] pushint8 324 ............................ <324>
+  [ 33] eq ...................................... <vTmp = 324>
+  [ 34] jmpifz [ 66] ............................ if vTmp = 324 then / else
+  [ 37] pusharglist 0 ........................... <>
+  [ 39] thebuiltin 32 ........................... <the clickOn>
+  [ 41] pushint8 329 ............................ <329>
+  [ 44] pushint8 35 ............................. <35>
+  [ 46] set 6 ................................... set the memberNum of sprite the clickOn to 329
+  [ 48] getglobal 48 ............................ <selected>
+  [ 50] pusharglist 0 ........................... <>
+  [ 52] thebuiltin 32 ........................... <the clickOn>
+  [ 54] pushint8 12 ............................. <12>
+  [ 56] sub ..................................... <the clickOn - 12>
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglistnoret 3 ...................... <selected, the clickOn - 12, 1>
+  [ 61] extcall 47 .............................. setAt(selected, the clickOn - 12, 1)
+  [ 63] jmp [ 91]
+  [ 66] pusharglist 0 ........................... <>
+  [ 68] thebuiltin 32 ........................... <the clickOn>
+  [ 70] pushint8 324 ............................ <324>
+  [ 73] pushint8 35 ............................. <35>
+  [ 75] set 6 ................................... set the memberNum of sprite the clickOn to 324
+  [ 77] getglobal 48 ............................ <selected>
+  [ 79] pusharglist 0 ........................... <>
+  [ 81] thebuiltin 32 ........................... <the clickOn>
+  [ 83] pushint8 12 ............................. <12>
+  [ 85] sub ..................................... <the clickOn - 12>
+  [ 86] pushzero ................................ <0>
+  [ 87] pusharglistnoret 3 ...................... <selected, the clickOn - 12, 0>
+  [ 89] extcall 47 .............................. setAt(selected, the clickOn - 12, 0)
+  [ 91] pusharglistnoret 0 ...................... <>
+  [ 93] extcall 2 ............................... updateStage()
+  [ 95] ret
+end

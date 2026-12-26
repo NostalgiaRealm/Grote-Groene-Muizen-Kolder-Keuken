@@ -1,0 +1,90 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,ballxtra256,,0,596,313,131,133,8,13,19,0xf3522,BITD:20@0x412dc THUM:174@0xec098
+1,2,bitmap,ballroombg256,,0,640,445,354,209,8,13,22,0xf3580,BITD:23@0x53d92 THUM:231@0xec6ce
+1,3,bitmap,,,0,83,207,82,226,8,13,25,0xf35e0,BITD:26@0x864f8 THUM:232@0xecf34
+1,4,bitmap,,,0,72,73,81,265,8,13,28,0xf362a,BITD:29@0x879ca
+1,5,bitmap,,,0,35,33,298,278,8,13,30,0xf365a,BITD:31@0x881b4
+1,6,bitmap,,,0,35,27,298,278,8,13,32,0xf368a,BITD:33@0x883b2
+1,7,bitmap,,,0,30,19,298,278,8,13,34,0xf36ba,BITD:35@0x884cc
+1,8,bitmap,,,0,45,24,298,278,8,13,36,0xf3704,BITD:37@0x88638
+1,9,bitmap,,,0,47,12,606,300,8,13,38,0xf3734,BITD:39@0x889fc
+1,10,bitmap,,,0,136,95,230,349,8,13,40,0xf3764,BITD:41@0xe9e66 THUM:227@0xed1da
+1,11,script,,score,17,,,,,,,173,0xf37ae,
+1,12,bitmap,BDA 2 H .01FOR COMPUT,,0,103,53,144,125,8,13,45,0xf38de,BITD:46@0x88ad4
+1,13,palette,palette1,,0,,,,,,,251,0xf3946,CLUT:252@0xa9be
+1,14,script,,score,1,,,,,,,49,0xf3986,
+1,15,bitmap,,,0,80,72,81,265,8,13,50,0xf3a3e,BITD:51@0x89f22
+1,16,bitmap,,,0,78,64,81,265,8,13,52,0xf3a6e,BITD:53@0x8a5b8
+1,17,bitmap,,,0,75,64,81,265,8,13,54,0xf3a9e,BITD:55@0x8ab9c
+1,18,bitmap,,,0,77,66,81,265,8,13,56,0xf3ace,BITD:57@0x8b702
+1,19,script,,score,2,,,,,,,58,0xf3afe,
+1,20,bitmap,,,0,34,34,298,278,8,13,59,0xf3bb6,BITD:60@0x8c862
+1,21,bitmap,,,0,34,34,298,278,8,13,61,0xf3be6,BITD:62@0x8ca72
+1,22,bitmap,,,0,33,34,298,278,8,13,63,0xf3c16,BITD:64@0x8cc5a
+1,23,bitmap,,,0,31,35,298,278,8,13,65,0xf3c46,BITD:66@0x8ce7a
+1,24,bitmap,,,0,4,26,302,263,8,13,67,0xf3c76,BITD:68@0x8dbb4
+1,25,bitmap,,,0,36,27,298,278,8,13,69,0xf3ca6,BITD:70@0x8d0c4
+1,26,bitmap,,,0,36,26,298,278,8,13,71,0xf3cd6,BITD:72@0x8d1be
+1,27,bitmap,,,0,35,28,298,278,8,13,73,0xf3d06,BITD:74@0x8d2da
+1,28,bitmap,,,0,32,28,298,278,8,13,75,0xf3d36,BITD:76@0x8d424
+1,29,bitmap,,,0,32,22,298,278,8,13,77,0xf3d66,BITD:78@0x8d558
+1,30,bitmap,,,0,34,22,298,278,8,13,79,0xf3db0,BITD:80@0x8d734
+1,31,bitmap,,,0,45,24,298,278,8,13,81,0xf3dfa,BITD:82@0x8d912
+1,32,bitmap,,,0,55,24,354,209,8,13,83,0xf3e44,BITD:84@0x8dc24
+1,33,bitmap,,,0,43,28,298,278,8,13,85,0xf3e8e,BITD:86@0x8dee2
+1,34,bitmap,,,0,43,34,297,278,8,13,87,0xf3ebe,BITD:88@0x8e294
+1,35,bitmap,,,0,39,34,296,279,8,13,89,0xf3eee,BITD:90@0x8e65c
+1,36,bitmap,,,0,38,37,297,279,8,13,91,0xf3f1e,BITD:92@0x8e9f0
+1,37,bitmap,,,0,54,31,606,300,8,13,93,0xf3f4e,BITD:94@0x8ed6c
+1,38,bitmap,,,0,58,32,606,300,8,13,95,0xf3f7e,BITD:96@0x8f27e
+1,39,bitmap,,,0,61,34,606,300,8,13,97,0xf3fae,BITD:98@0x8f80c
+1,40,bitmap,,,0,64,34,606,300,8,13,99,0xf3fde,BITD:100@0x8fe18
+1,41,bitmap,,,0,52,28,606,300,8,13,101,0xf400e,BITD:102@0x9040c
+1,42,bitmap,,,0,57,28,606,300,8,13,103,0xf403e,BITD:104@0x9088e
+1,43,bitmap,,,0,58,29,606,300,8,13,105,0xf406e,BITD:106@0x90da8
+1,44,bitmap,,,0,62,31,606,300,8,13,107,0xf409e,BITD:108@0x912d0
+1,45,bitmap,BDA 2 F2 .02,,0,53,31,87,88,8,13,109,0xf40ce,BITD:110@0x9186c
+1,46,bitmap,BDA 2 F2 .03,,0,57,32,87,88,8,13,111,0xf412e,BITD:112@0x91d92
+1,47,bitmap,BDA 2 F2 .04,,0,63,35,87,88,8,13,113,0xf418e,BITD:114@0x92338
+1,48,bitmap,BDA 2 F2 .05,,0,64,36,87,88,8,13,115,0xf41ee,BITD:116@0x9299a
+1,49,bitmap,,,0,47,13,606,300,8,13,117,0xf424e,BITD:118@0x92fd2
+1,50,bitmap,,,0,46,17,606,300,8,13,119,0xf427e,BITD:120@0x930bc
+1,51,bitmap,,,0,43,21,606,300,8,13,121,0xf42ae,BITD:122@0x931ae
+1,52,bitmap,,,0,43,24,606,300,8,13,123,0xf42de,BITD:124@0x93350
+1,53,bitmap,,,0,53,86,215,129,8,13,125,0xf430e,BITD:126@0xeab86
+1,54,bitmap,,,0,52,83,215,129,8,13,127,0xf433e,BITD:128@0xeb270
+1,55,bitmap,,,0,53,79,215,129,8,13,129,0xf436e,BITD:130@0xeb9c2
+1,56,script,,score,18,,,,,,,13,0xf439e,
+1,57,bitmap,R1 .01,,0,107,237,200,200,8,13,136,0xf448a,BITD:137@0x9350e THUM:233@0xeda40
+1,58,bitmap,T1 .01,,0,144,238,200,200,8,13,139,0xf44e4,BITD:140@0xd8446 THUM:234@0xedd38
+1,59,bitmap,T1 .02,,0,147,234,200,200,8,13,141,0xf453e,BITD:142@0xd9dee THUM:235@0xee126
+1,60,bitmap,T1 .03,,0,148,233,200,200,8,13,143,0xf4598,BITD:144@0xdb770 THUM:236@0xee566
+1,61,bitmap,T1 .04,,0,143,233,200,200,8,13,145,0xf45f2,BITD:146@0xdd0ec THUM:237@0xee9a6
+1,62,bitmap,T1 .05,,0,139,234,200,200,8,13,147,0xf464c,BITD:148@0xdeaf2 THUM:239@0xeede6
+1,63,bitmap,T1 .06,,0,141,234,200,200,8,13,149,0xf46a6,BITD:150@0xe0486 THUM:240@0xef1d4
+1,64,bitmap,T1 .07,,0,138,231,200,200,8,13,151,0xf4700,BITD:152@0xe1e22 THUM:241@0xef5c2
+1,65,bitmap,T1 .08,,0,140,232,200,200,8,13,153,0xf475a,BITD:154@0xe3720 THUM:242@0xef9b0
+1,66,bitmap,T1 .09,,0,143,231,200,200,8,13,155,0xf47b4,BITD:156@0xe50a2 THUM:243@0xefd9e
+1,67,bitmap,T1 .10,,0,149,232,200,200,8,13,157,0xf480e,BITD:158@0xe6a84 THUM:245@0xf01de
+1,68,bitmap,T1 .11,,0,145,236,200,200,8,13,159,0xf4868,BITD:160@0xe846c THUM:246@0xf061e
+1,69,bitmap,R1 .01,,0,107,237,354,209,8,13,161,0xf48c2,BITD:162@0x94b2a THUM:261@0xf0a5e
+1,71,bitmap,R1 .01,,0,109,239,200,200,8,13,165,0xf491c,BITD:166@0x96146 THUM:248@0xf0ca4
+1,72,script,,score,3,,,,,,,133,0xf4976,
+1,73,script,,score,4,,,,,,,138,0xf4ab0,
+1,74,script,,score,5,,,,,,,167,0xf4bea,
+1,75,script,,score,6,,,,,,,168,0xf4d20,
+1,76,script,,score,7,,,,,,,169,0xf4e56,
+1,77,script,,score,8,,,,,,,170,0xf4f90,
+1,78,script,,score,9,,,,,,,171,0xf50c8,
+1,79,script,,score,10,,,,,,,172,0xf5200,
+1,80,sound,Trump1,,0,,,,,,,190,0xf5340,snd :191@0x96e6c
+1,81,script,,score,11,,,,,,,192,0xf537e,
+1,82,sound,Ballroom.aif,,0,,,,,,,212,0xf544a,snd :213@0xafc6
+1,83,shape,,,0,,,,,,,214,0xf548e,
+1,84,script,,score,12,,,,,,,215,0xf54b4,
+1,85,script,,score,13,,,,,,,216,0xf55f0,
+1,86,script,,score,14,,,,,,,217,0xf572e,
+1,87,script,,score,15,,,,,,,226,0xf586c,
+1,88,bitmap,,,16,641,35,354,209,8,13,196,0xf5926,BITD:134@0x89af4 THUM:312@0xf0f9c
+1,93,bitmap,trumpet,,0,52,126,361,154,8,13,176,0xf5c84,BITD:177@0x8bce8
+1,94,bitmap,trumpet,,0,54,128,354,209,8,13,180,0xf5ce0,BITD:181@0x8b0b8

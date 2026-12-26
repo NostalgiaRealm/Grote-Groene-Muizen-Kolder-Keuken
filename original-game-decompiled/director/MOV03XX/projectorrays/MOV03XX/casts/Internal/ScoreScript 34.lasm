@@ -1,0 +1,57 @@
+on enterFrame
+  [  0] pushint8 30 ............................. <30>
+  [  2] pushint8 3 .............................. <3>
+  [  4] pushint8 27 ............................. <27>
+  [  6] set 6 ................................... set the width of sprite 30 to 3
+  [  8] pushint8 30 ............................. <30>
+  [ 10] pushint8 423 ............................ <423>
+  [ 13] pushint8 13 ............................. <13>
+  [ 15] set 6 ................................... set the locH of sprite 30 to 423
+  [ 17] pushint8 2 .............................. <2>
+  [ 19] pusharglist 1 ........................... <2>
+  [ 21] extcall 13 .............................. <soundBusy(2)>
+  [ 23] jmpifz [ 28] ............................ repeat while soundBusy(2)
+  [ 26] endrepeat [ 17]
+  [ 28] pushsymb 15 ............................. <#playFile>
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pushcons 0 .............................. <"sounds\\G3L.aif">
+  [ 34] pusharglistnoret 3 ...................... <1, "sounds\\G3L.aif">
+  [ 36] extcall 16 .............................. sound playFile 1, "sounds\\G3L.aif"
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pusharglist 1 ........................... <1>
+  [ 42] extcall 13 .............................. <soundBusy(1)>
+  [ 44] jmpifz [ 49] ............................ repeat while soundBusy(1)
+  [ 47] endrepeat [ 38]
+  [ 49] pusharglistnoret 0 ...................... <>
+  [ 51] extcall 17 .............................. updateStage()
+  [ 53] ret
+end
+
+on exitFrame
+  [  0] getglobal 18 ............................ <gshakelist>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 19
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 40] ............................ repeat with a in gshakelist
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 20
+  [ 26] setlocal 0
+  [ 28] getlocal 0 .............................. <a>
+  [ 30] pushzero ................................ <0>
+  [ 31] pushint8 25 ............................. <25>
+  [ 33] set 6 ................................... set the visible of sprite a to 0
+  [ 35] pushint8 1
+  [ 37] add
+  [ 38] endrepeat [ 10]
+  [ 40] pop 3
+  [ 42] pushcons 8 .............................. <"setup">
+  [ 44] pusharglistnoret 1 ...................... <"setup">
+  [ 46] extcall 3 ............................... go("setup")
+  [ 48] ret
+end

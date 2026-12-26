@@ -1,0 +1,13 @@
+on exitFrame
+  [  0] pushsymb 81 ............................. <#playFile>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pushcons 0 .............................. <"sounds\\G8L.aif">
+  [  6] pusharglistnoret 3 ...................... <1, "sounds\\G8L.aif">
+  [  8] extcall 82 .............................. sound playFile 1, "sounds\\G8L.aif"
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 63 .............................. <soundBusy(1)>
+  [ 16] jmpifz [ 21] ............................ repeat while soundBusy(1)
+  [ 19] endrepeat [ 10]
+  [ 21] ret
+end

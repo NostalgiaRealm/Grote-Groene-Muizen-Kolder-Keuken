@@ -1,0 +1,17 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"yellow">
+  [  2] pushcons 8 .............................. <"block">
+  [  4] pushcons 16 ............................. <"phone">
+  [  6] pushcons 24 ............................. <"car">
+  [  8] pushcons 32 ............................. <"door">
+  [ 10] pushcons 40 ............................. <"guitar">
+  [ 12] pushcons 48 ............................. <"ball">
+  [ 14] pushcons 56 ............................. <"fire">
+  [ 16] pushcons 64 ............................. <"dog">
+  [ 18] pusharglist 9 ........................... <["yellow", "block", "phone", "car", "door", "guitar", "ball", "fire", "dog"]>
+  [ 20] pushlist ................................ <["yellow", "block", "phone", "car", "door", "guitar", "ball", "fire", "dog"]>
+  [ 21] setglobal 23 ............................ set stuff to ["yellow", "block", "phone", "car", "door", "guitar", "ball", "fire", "dog"]
+  [ 23] pushcons 72 ............................. <"pr">
+  [ 25] setglobal 26 ............................ set room to "pr"
+  [ 27] ret
+end

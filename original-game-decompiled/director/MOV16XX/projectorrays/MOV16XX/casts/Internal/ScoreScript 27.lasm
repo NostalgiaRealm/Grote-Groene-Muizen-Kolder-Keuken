@@ -1,0 +1,8 @@
+on exitFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 74 .............................. startMovie()
+  [  4] pushcons 0 .............................. <"setup">
+  [  6] pusharglistnoret 1 ...................... <"setup">
+  [  8] extcall 18 .............................. go("setup")
+  [ 10] ret
+end

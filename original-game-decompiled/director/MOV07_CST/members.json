@@ -1,0 +1,109 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RKITCH72.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   29,
+   -20,
+   680,
+   429
+  ],
+  "width": 651,
+  "height": 449,
+  "regY": 224,
+  "regX": 354,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffec001d01ad02a81000000001f4029700e001620008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1256,
+  "children": [
+   "BITD:11@0x6d8",
+   "THUM:23@0x6b4d8"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg07a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1352,
+  "children": [
+   "CLUT:14@0x379fc"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Batter",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1436,
+  "children": [
+   "snd :16@0x38004"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Chef",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1498,
+  "children": [
+   "snd :18@0x3c194"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Stir",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1558,
+  "children": [
+   "snd :20@0x43eea"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Moan3",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 1618,
+  "children": [
+   "snd :22@0x4b140"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+on exitFrame
+  [  0] getglobal 73 ............................ <gPlayedList>
+  [  2] pusharglist 1 ........................... <gPlayedList>
+  [  4] extcall 72 .............................. <voidp(gPlayedList)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] nteq .................................... <voidp(gPlayedList) <> 1>
+  [  9] jmpifz [ 75] ............................ if voidp(gPlayedList) <> 1 then
+  [ 12] getglobal 73 ............................ <gPlayedList>
+  [ 14] getmovieprop 75 ......................... <the movieName>
+  [ 16] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 18] extcall 80 .............................. <getaProp(gPlayedList, the movieName)>
+  [ 20] pushzero ................................ <0>
+  [ 21] eq ...................................... <getaProp(gPlayedList, the movieName) = 0>
+  [ 22] jmpifz [ 66] ............................ if getaProp(gPlayedList, the movieName) = 0 then / else
+  [ 25] pushsymb 67 ............................. <#playFile>
+  [ 27] pushint8 1 .............................. <1>
+  [ 29] pushcons 0 .............................. <"sounds\\G10_">
+  [ 31] getglobal 81 ............................ <gLevel>
+  [ 33] joinstr ................................. <"sounds\\G10_" & gLevel>
+  [ 34] pushcons 8 .............................. <".aif">
+  [ 36] joinstr ................................. <"sounds\\G10_" & gLevel & ".aif">
+  [ 37] pusharglistnoret 3 ...................... <1, "sounds\\G10_" & gLevel & ".aif">
+  [ 39] extcall 68 .............................. sound playFile 1, "sounds\\G10_" & gLevel & ".aif"
+  [ 41] getglobal 73 ............................ <gPlayedList>
+  [ 43] getmovieprop 75 ......................... <the movieName>
+  [ 45] pushint8 1 .............................. <1>
+  [ 47] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 49] extcall 76 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 51] pushcons 16 ............................. <"sound stop 1">
+  [ 53] pushint8 1 .............................. <1>
+  [ 55] set 0 ................................... set the mouseDownScript to "sound stop 1"
+  [ 57] pushcons 24 ............................. <"run">
+  [ 59] pusharglistnoret 1 ...................... <"run">
+  [ 61] extcall 22 .............................. go("run")
+  [ 63] jmp [ 75]
+  [ 66] pushcons 32 ............................. <"l">
+  [ 68] getglobal 81 ............................ <gLevel>
+  [ 70] and ..................................... <"l" and gLevel>
+  [ 71] pusharglistnoret 1 ...................... <"l" and gLevel>
+  [ 73] extcall 22 .............................. go("l" and gLevel)
+  [ 75] ret
+end

@@ -1,0 +1,10 @@
+on exitFrame
+  [  0] getglobal 5 ............................. <gRectangle>
+  [  2] pushint8 1 .............................. <1>
+  [  4] add ..................................... <gRectangle + 1>
+  [  5] setglobal 5 ............................. set gRectangle to gRectangle + 1
+  [  7] pushcons 0 .............................. <"START">
+  [  9] pusharglistnoret 1 ...................... <"START">
+  [ 11] extcall 35 .............................. go("START")
+  [ 13] ret
+end

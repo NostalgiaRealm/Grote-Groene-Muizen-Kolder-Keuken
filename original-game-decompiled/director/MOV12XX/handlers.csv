@@ -1,0 +1,23 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,18,,score,exitFrame,,a,92,0xd760,30
+1,2,2,,score,mouseUp,,,92,0xd832,1
+1,3,3,,score,mouseUp,,,92,0xd8c8,1
+1,4,96,,score,exitFrame,,,92,0xd95e,25
+1,5,188,StartMovie,movie,startMovie,,z a,92,0xa0f4,1354
+1,5,188,StartMovie,movie,change,,a,1536,0xa698,638
+1,5,188,StartMovie,movie,jump,,x move y a z,2230,0xa94e,683
+1,5,188,StartMovie,movie,jumpleft,,x move y a z,3026,0xac6a,683
+1,5,188,StartMovie,movie,checkit,,lWinCheck x,3818,0xaf82,180
+1,5,188,StartMovie,movie,timestart,,,4026,0xb052,26
+1,5,188,StartMovie,movie,timecheck,,mytime,4060,0xb074,121
+1,5,188,StartMovie,movie,hPuppetsOff,,vX,4218,0xb112,29
+1,5,188,StartMovie,movie,hGo,,,4256,0xb138,59
+1,6,4,,score,exitFrame,,,92,0xee3c,70
+1,7,97,,score,exitFrame,,,92,0xef3c,16
+1,8,28,,score,mouseDown,,,92,0xf006,17
+1,8,28,,score,mouseUp,,x select,118,0xf020,155
+1,9,110,,,mouseUp,,,92,0xb4b6,122
+1,10,105,,score,exitFrame,,,92,0xf306,9
+1,11,104,,score,enterFrame,,,92,0xb726,78
+1,11,104,,score,exitFrame,,,188,0xb786,15
+1,12,5,,score,exitFrame,,,92,0xf570,21

@@ -1,0 +1,81 @@
+{
+ "movie": "MOV11XX",
+ "file": "MOV11XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 32,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 2958,
+  "checksum": 1995826890
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "cream",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "scripts",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "mov11",
+   "filePath": "C:\\MMaths\\files\\mov11.cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 108,
+  "CAS*": 3,
+  "CASt": 147,
+  "CLUT": 3,
+  "Cinf": 3,
+  "FXmp": 1,
+  "Fmap": 2,
+  "KEY*": 1,
+  "Lctx": 3,
+  "Lnam": 3,
+  "Lscr": 34,
+  "MCsL": 1,
+  "RIFX": 1,
+  "SCRF": 1,
+  "STXT": 1,
+  "Sord": 1,
+  "THUM": 40,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWFM": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "XMED": 1,
+  "ccl ": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 147,
+ "scripts": 34,
+ "handlers": 41
+}

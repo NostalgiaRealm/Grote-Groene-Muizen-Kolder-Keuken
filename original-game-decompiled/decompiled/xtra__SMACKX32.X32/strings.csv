@@ -1,0 +1,394 @@
+address,length,type,value,referenced_from_functions
+100162cd,43,string,",c&Rad1SmackerClassRad2SmackerClassIsTNT",
+100162f8,13,string,kernel32.dll,1000d830
+10016308,16,string,runtime error ,
+1001631c,16,string,"TLOSS error
+",
+1001632c,16,string,"SING error
+",
+1001633c,16,string,"DOMAIN error
+",
+1001634c,56,string,"R6027
+- not enough space for lowio initialization
+",
+10016384,56,string,"R6026
+- not enough space for stdio initialization
+",
+100163bc,40,string,"R6025
+- pure virtual function call
+",
+100163e4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1001641c,44,string,"R6019
+- unable to open console device
+",
+10016448,36,string,"R6018
+- unexpected heap error
+",
+1001646c,48,string,"R6017
+- unexpected multithread lock error
+",
+1001649c,44,string,"R6016
+- not enough space for thread data
+",
+100164c8,36,string,"
+abnormal program termination
+",
+100164ec,44,string,"R6009
+- not enough space for environment
+",1000e7a0;10018cf4
+10016518,44,string,"R6008
+- not enough space for arguments
+",
+10016544,40,string,"R6002
+- floating point not loaded
+",
+1001656c,37,string,Microsoft Visual C++ Runtime Library,1000e7a0
+10016598,28,string,"Runtime Error!
+
+Program: ",1000e7a0
+100165b8,24,string,<program name unknown>,1000e7a0
+100165d8,19,string,GetLastActivePopup,1000ed20
+100165ec,16,string,GetActiveWindow,1000ed20
+100165fc,12,string,MessageBoxA,1000ed20
+10016608,11,string,user32.dll,1000ed20
+1001681e,13,TerminatedCString,smackx32.dll,1001662c
+1001682b,13,TerminatedCString,_CopyData@20,10016718
+10016838,16,TerminatedCString,DllCanUnloadNow,10016704
+10016848,16,TerminatedCString,DllGetClassForm,10016708
+10016858,16,TerminatedCString,DllGetClassInfo,1001670c
+10016868,18,TerminatedCString,DllGetClassObject,10016710
+1001687a,16,TerminatedCString,DllGetInterface,10016714
+1001688a,22,TerminatedCString,_SetDirectSoundHWND@4,1001671c
+100168a0,20,TerminatedCString,_SmackBufferBlit@32,10016720
+100168b4,20,TerminatedCString,_SmackBufferClear@8,10016724
+100168c8,20,TerminatedCString,_SmackBufferClose@4,10016728
+100168dc,27,TerminatedCString,_SmackBufferCopyPalette@12,1001672c
+100168f7,22,TerminatedCString,_SmackBufferFocused@4,10016730
+1001690d,26,TerminatedCString,_SmackBufferFromScreen@16,10016734
+10016927,26,TerminatedCString,_SmackBufferNewPalette@12,10016738
+10016941,20,TerminatedCString,_SmackBufferOpen@24,1001673c
+10016955,25,TerminatedCString,_SmackBufferSetPalette@4,10016740
+1001696e,21,TerminatedCString,_SmackBufferString@8,10016744
+10016983,24,TerminatedCString,_SmackBufferToBuffer@32,10016748
+1001699b,29,TerminatedCString,_SmackBufferToBufferTrans@36,1001674c
+100169b8,14,TerminatedCString,_SmackClose@4,10016750
+100169c6,20,TerminatedCString,_SmackColorRemap@16,10016754
+100169da,19,TerminatedCString,_SmackColorTrans@8,10016758
+100169ed,16,TerminatedCString,_SmackDoFrame@4,1001675c
+100169fd,18,TerminatedCString,_SmackFrameRate@4,10016760
+10016a0f,22,TerminatedCString,_SmackGetTrackData@12,10016764
+10016a25,13,TerminatedCString,_SmackGoto@8,10016768
+10016a32,18,TerminatedCString,_SmackNextFrame@4,1001676c
+10016a44,14,TerminatedCString,_SmackOpen@12,10016770
+10016a52,21,TerminatedCString,_SmackSetSystemRes@4,10016774
+10016a67,17,TerminatedCString,_SmackSimulate@4,10016778
+10016a78,19,TerminatedCString,_SmackSoundCheck@0,1001677c
+10016a8b,21,TerminatedCString,_SmackSoundInTrack@8,10016780
+10016aa0,19,TerminatedCString,_SmackSoundOnOff@8,10016784
+10016ab3,28,TerminatedCString,_SmackSoundUseDirectSound@4,10016788
+10016acf,20,TerminatedCString,_SmackSoundUseMSS@4,1001678c
+10016ae3,20,TerminatedCString,_SmackSoundUseWin@0,10016790
+10016af7,16,TerminatedCString,_SmackSummary@8,10016794
+10016b07,18,TerminatedCString,_SmackToBuffer@28,10016798
+10016b19,21,TerminatedCString,_SmackToBufferRect@8,1001679c
+10016b2e,18,TerminatedCString,_SmackToScreen@28,100167a0
+10016b40,19,TerminatedCString,_SmackVolumePan@16,100167a4
+10016b53,13,TerminatedCString,_SmackWait@4,100167a8
+10016b60,14,TerminatedCString,_TimerFunc@20,100167ac
+10016b6e,15,TerminatedCString,_WindowProc@16,100167b0
+10016b7d,15,TerminatedCString,_donemarker@20,100167b4
+10016b8c,11,TerminatedCString,_radfree@4,100167b8
+10016b97,13,TerminatedCString,_radmalloc@4,100167bc
+1001706c,10,string,Automatic,10017048
+10017078,20,string,Full screen 320x240,1001704c
+1001708c,20,string,Full screen 320x200,10017050
+100170a0,27,string,Full screen 320x200 direct,10017054
+100170bc,22,string,Standard Windows DIBs,10017058
+100170e0,20,string,CreateDIBSection,100010a0
+100170fc,17,string,DisplayDibWindow,100012a0
+10017110,17,string,SetDIBColorTable,10001a30
+10017124,6,string,GDI32,10001a30
+1001712c,17,string,CreateDIBSection,10001a30
+10017140,6,string,GDI32,10001a30
+10017148,11,string,WING32.DLL,10001a30
+10017154,13,string,WinGCreateDC,10001a30
+10017164,17,string,WinGCreateBitmap,10001a30
+10017178,11,string,WinGBitBlt,10001a30
+10017184,15,string,WinGStretchBlt,10001a30
+10017194,23,string,WinGRecommendDIBFormat,10001a30
+100171ac,21,string,WinGSetDIBColorTable,10001a30
+100171c8,12,string,DISPDIB.DLL,10001b40
+100171d4,17,string,DisplayDibWindow,10001b40
+100171e8,23,string,ChangeDisplaySettingsA,10002880
+10017200,11,string,user32.dll,10002880
+10017240,1348,string,"xtra Smacker
+
+--------------------------------------------------
+--          The Smacker Xtra - V 3.0L           --
+--  Copyright (C) 1994-97 RAD Game Tools, Inc.  --
+--------------------------------------------------
+
+new object
+
+*SmackQuickPlay string, integer, integer, string
+*SmackQuickPlayTrans string, integer, integer, integer, integer, integer
+
+SmackOpen object, string, integer, integer
+SmackOpenTrans object, string, integer, integer, integer, integer, integer
+SmackClose object
+
+SmackPlay object
+SmackPlayFrames object, integer, integer
+SmackPlayLooped object, integer
+SmackPlayNext object, integer
+SmackGoto object, integer
+
+SmackRemapToSystemPalette object
+SmackRemapToPalette object, string, string
+SmackRemapToBitmap object, string, string
+
+SmackSetDisplayMode object, integer
+SmackSetWindowTitle object, string
+SmackSetWindowStyle object, string
+SmackSetPosition object, integer, integer
+
+SmackSetBitmap object, string, string
+SmackSetTransBackground object, string, string, integer, integer, integer
+
+SmackGetWidth object
+SmackGetHeight object
+SmackGetFrames object
+SmackGetFrameNum object
+SmackGetFramesPerSecond object
+
+SmackSetInterfaceKeys object, string
+SmackGetLastKey object
+SmackGetMouseX object
+SmackGetMouseY object
+SmackGetMouseClickX object
+SmackGetMouseClickY object
+SmackGetSummary object
+SmackScreenMethod object
+",100035e0
+10017790,9,string,msgTable,100035e0
+100177b0,8,string,thick,10003c30
+100177b8,9,string,SmackWin,10004270
+100177d8,21,string,Smacker Xtra Warning,10004510
+100177f0,43,string,"This machine isn't setup for development.
+",10004510
+1001781c,9,string,SmackWin,10004510
+10017828,9,string,SmackWin,10004510
+10017838,11,string,authorMode,10004c70
+10017850,16,string,LicensedVersion,10004c70
+10017860,13,string,Smacker Xtra,10004c70
+10017870,14,string,\SmkDSHlp.EXE,10004e20
+10017888,9,string,SmackWin,10004ef0
+10017894,9,string,SmackWin,10004ef0
+100178a0,21,string,As fast as possible.,10006960
+100178b8,8,string,%li.%li,10006960
+100178c0,695,string,"  Frame rate: %s  Frame rate obtained: %li.%li  Total frames played: %li  Skipped frames: %li  Sound skips: %li  Total playback time: %li seconds  Total open time: %li.%li seconds  Average frame size: %li  Highest one second data rate: %li  Highest one second data rate start frame: %li  Speed of playback device: %li  Memory used for playback: %li  Total extra buffering memory: %li  Total extra buffering memory used: %li  Percentage spent decompressing: %li.%li  Percentage spent blitting: %li.%li  Percentage spent reading: %li.%li  Percentage spent background reading: %li.%li  Slowest frame: %li  Frame rate: %li.%li  Second slowest frame: %li  Frame rate: %li.%li",10006960
+10017b80,6,string,Image,10006c80
+10017b88,7,string,winDIB,10006c80
+10017b9c,6,string,Image,10007050
+10017ba4,7,string,winDIB,10007050
+10017bac,7,string,bitmap,10007050
+10017bbc,11,string,%s Palette,10007050
+10017bc8,18,string,Bitmap %u Palette,10007050
+10017bdc,11,string,%s Palette,10007050
+10017bf8,6,string,Image,100076c0
+10017c00,7,string,winDIB,100076c0
+10017c10,22,string,Full-screen animation,10007c00
+10017c28,22,string,Full-screen animation,10007c00
+10017c48,8,string,Palette,10008000
+10017c50,11,string,winPALETTE,10008000
+10017c6c,11,string,MSSX32.X32,10008600
+10017c78,6,string,3.50F,10008600
+10017c80,22,string,Smacker Version Error,10008600
+10017c98,69,string,Smacker needs at least version 3.50F of MSS - playing without sound.,10008600
+10017ce0,35,string,_AIL_minimum_sample_buffer_size@12,10008600
+10017d04,30,string,_AIL_allocate_sample_handle@4,10008600
+10017d24,19,string,_AIL_init_sample@4,10008600
+10017d38,24,string,_AIL_set_sample_type@12,10008600
+10017d50,32,string,_AIL_set_sample_playback_rate@8,10008600
+10017d70,29,string,_AIL_set_sample_user_data@12,10008600
+10017d90,25,string,_AIL_set_sample_volume@8,10008600
+10017dac,22,string,_AIL_set_sample_pan@8,10008600
+10017dc4,13,string,_AIL_serve@0,10008600
+10017dd4,27,string,_AIL_sample_buffer_ready@4,10008600
+10017df0,27,string,_AIL_load_sample_buffer@16,10008600
+10017e0c,18,string,_AIL_end_sample@4,10008600
+10017e20,29,string,_AIL_release_sample_handle@4,10008600
+10017e40,21,string,_AIL_sample_status@4,10008600
+10017e58,27,string,_AIL_sample_buffer_info@20,10008600
+10017e74,12,string,_AIL_lock@0,10008600
+10017e80,14,string,_AIL_unlock@0,10008600
+10017e90,22,string,_AIL_mem_alloc_lock@4,10008600
+10017ea8,21,string,_AIL_mem_free_lock@4,10008600
+10017ec0,22,string,_AIL_get_preference@4,10008600
+10017f08,11,string,DSOUND.DLL,10009a70
+10017f14,18,string,DirectSoundCreate,10009a70
+100187b0,32,string,*** Smacker Version: 3.0L***,
+1001a466,13,TerminatedCString,SendMessageA,
+1001a476,16,TerminatedCString,CallWindowProcA,
+1001a488,9,TerminatedCString,SetFocus,
+1001a494,13,TerminatedCString,SetWindowPos,
+1001a4a4,17,TerminatedCString,GetSystemMetrics,
+1001a4b8,11,TerminatedCString,ShowWindow,
+1001a4c6,15,TerminatedCString,SetWindowLongA,
+1001a4d8,10,TerminatedCString,ReleaseDC,
+1001a4e4,6,TerminatedCString,GetDC,
+1001a4ec,16,TerminatedCString,CreateWindowExA,
+1001a4fe,15,TerminatedCString,GetWindowLongA,
+1001a510,14,TerminatedCString,GetClassInfoA,
+1001a520,9,TerminatedCString,GetFocus,
+1001a52c,15,TerminatedCString,InvalidateRect,
+1001a53e,15,TerminatedCString,ClientToScreen,
+1001a550,9,TerminatedCString,IsWindow,
+1001a55c,12,TerminatedCString,MessageBoxA,
+1001a56a,16,TerminatedCString,GetActiveWindow,
+1001a57c,17,TerminatedCString,DispatchMessageA,
+1001a590,17,TerminatedCString,TranslateMessage,
+1001a5a4,13,TerminatedCString,PeekMessageA,
+1001a5b4,14,TerminatedCString,DestroyWindow,
+1001a5c4,15,TerminatedCString,DefWindowProcA,
+1001a5d6,11,TerminatedCString,MoveWindow,
+1001a5e4,9,TerminatedCString,IsIconic,
+1001a5f0,14,TerminatedCString,GetClientRect,
+1001a600,16,TerminatedCString,PostQuitMessage,
+1001a612,9,TerminatedCString,EndPaint,
+1001a61e,11,TerminatedCString,BeginPaint,
+1001a62c,14,TerminatedCString,GetUpdateRect,
+1001a63c,15,TerminatedCString,RegisterClassA,
+1001a64e,11,TerminatedCString,SetCapture,
+1001a65c,10,TerminatedCString,GetParent,
+1001a668,8,TerminatedCString,IsChild,
+1001a672,10,TerminatedCString,GetWindow,
+1001a67e,16,TerminatedCString,WindowFromPoint,
+1001a690,13,TerminatedCString,PostMessageA,
+1001a6a0,20,TerminatedCString,GetForegroundWindow,
+1001a6b6,14,TerminatedCString,GetWindowRect,
+1001a6c6,13,TerminatedCString,GetCursorPos,
+1001a6d6,10,TerminatedCString,wsprintfA,
+1001a6e2,15,TerminatedCString,SetWindowTextA,
+1001a6f4,12,TerminatedCString,LoadStringA,
+1001a702,25,TerminatedCString,GetWindowThreadProcessId,
+1001a71e,13,TerminatedCString,GetTopWindow,
+1001a72c,11,TerminatedCString,USER32.dll,
+1001a73a,12,TerminatedCString,timeGetTime,
+1001a748,13,TerminatedCString,waveOutWrite,
+1001a758,21,TerminatedCString,waveOutPrepareHeader,
+1001a770,12,TerminatedCString,waveOutOpen,
+1001a77e,13,TerminatedCString,waveOutClose,
+1001a78e,23,TerminatedCString,waveOutUnprepareHeader,
+1001a7a8,13,TerminatedCString,waveOutReset,
+1001a7b8,17,TerminatedCString,waveOutSetVolume,
+1001a7cc,13,TerminatedCString,waveOutGetID,
+1001a7dc,14,TerminatedCString,timeKillEvent,
+1001a7ec,13,TerminatedCString,timeSetEvent,
+1001a7fc,16,TerminatedCString,timeBeginPeriod,
+1001a80e,14,TerminatedCString,timeEndPeriod,
+1001a81c,10,TerminatedCString,WINMM.dll,
+1001a828,11,TerminatedCString,GetVersion,
+1001a836,13,TerminatedCString,LoadLibraryA,
+1001a846,15,TerminatedCString,GetProcAddress,
+1001a858,17,TerminatedCString,GetModuleHandleA,
+1001a86c,13,TerminatedCString,SetErrorMode,
+1001a87c,11,TerminatedCString,LoadModule,
+1001a88a,12,TerminatedCString,FreeLibrary,
+1001a898,18,TerminatedCString,GetProfileStringA,
+1001a8ac,20,TerminatedCString,WaitForSingleObject,
+1001a8c2,15,TerminatedCString,CreateProcessA,
+1001a8d4,9,TerminatedCString,lstrcatA,
+1001a8e0,19,TerminatedCString,GetModuleFileNameA,
+1001a8f6,13,TerminatedCString,GlobalUnlock,
+1001a906,11,TerminatedCString,GlobalLock,
+1001a914,11,TerminatedCString,GlobalFree,
+1001a922,12,TerminatedCString,GlobalAlloc,
+1001a930,20,TerminatedCString,GetCurrentProcessId,
+1001a946,9,TerminatedCString,ReadFile,
+1001a952,12,TerminatedCString,CloseHandle,
+1001a960,12,TerminatedCString,CreateFileA,
+1001a96e,15,TerminatedCString,SetFilePointer,
+1001a97e,13,TerminatedCString,KERNEL32.dll,
+1001a98e,9,TerminatedCString,DeleteDC,
+1001a99a,13,TerminatedCString,SelectObject,
+1001a9aa,19,TerminatedCString,CreateCompatibleDC,
+1001a9c0,24,TerminatedCString,GetSystemPaletteEntries,
+1001a9da,20,TerminatedCString,GetSystemPaletteUse,
+1001a9f0,13,TerminatedCString,DeleteObject,
+1001aa00,15,TerminatedCString,RealizePalette,
+1001aa12,14,TerminatedCString,SelectPalette,
+1001aa22,14,TerminatedCString,CreatePalette,
+1001aa32,14,TerminatedCString,GetDeviceCaps,
+1001aa42,11,TerminatedCString,StretchBlt,
+1001aa50,7,TerminatedCString,BitBlt,
+1001aa5a,14,TerminatedCString,StretchDIBits,
+1001aa6a,18,TerminatedCString,SetStretchBltMode,
+1001aa7e,10,TerminatedCString,GetDIBits,
+1001aa8a,23,TerminatedCString,CreateCompatibleBitmap,
+1001aaa4,23,TerminatedCString,GetNearestPaletteIndex,
+1001aabe,7,TerminatedCString,PatBlt,
+1001aac8,18,TerminatedCString,GetPaletteEntries,
+1001aada,10,TerminatedCString,GDI32.dll,
+1001aae6,10,TerminatedCString,HeapAlloc,
+1001aaf2,9,TerminatedCString,HeapFree,
+1001aafe,16,TerminatedCString,GetCommandLineA,
+1001ab10,11,TerminatedCString,HeapCreate,
+1001ab1e,12,TerminatedCString,HeapDestroy,
+1001ab2c,12,TerminatedCString,ExitProcess,
+1001ab3a,17,TerminatedCString,TerminateProcess,
+1001ab4e,18,TerminatedCString,GetCurrentProcess,
+1001ab62,15,TerminatedCString,SetHandleCount,
+1001ab74,12,TerminatedCString,GetFileType,
+1001ab82,13,TerminatedCString,GetStdHandle,
+1001ab92,16,TerminatedCString,GetStartupInfoA,
+1001aba4,10,TerminatedCString,GetCPInfo,
+1001abb0,7,TerminatedCString,GetACP,
+1001abba,9,TerminatedCString,GetOEMCP,
+1001abc6,24,TerminatedCString,FreeEnvironmentStringsA,
+1001abe0,20,TerminatedCString,MultiByteToWideChar,
+1001abf6,22,TerminatedCString,GetEnvironmentStrings,
+1001ac0e,24,TerminatedCString,FreeEnvironmentStringsW,
+1001ac28,23,TerminatedCString,GetEnvironmentStringsW,
+1001ac42,20,TerminatedCString,WideCharToMultiByte,
+1001ac58,10,TerminatedCString,WriteFile,
+1001ac64,13,TerminatedCString,LCMapStringA,
+1001ac74,13,TerminatedCString,LCMapStringW,
+1001ac84,15,TerminatedCString,GetStringTypeA,
+1001ac96,15,TerminatedCString,GetStringTypeW,
+1001b48e,30,TerminatedUnicode,StringFileInfo,
+1001b4b2,18,TerminatedUnicode,040904E4,
+1001b4ca,24,TerminatedUnicode,CompanyName,
+1001b4e4,42,TerminatedUnicode,"RAD Game Tools, Inc.",
+1001b516,32,TerminatedUnicode,FileDescription,
+1001b538,50,TerminatedUnicode,Smacker Video Technology,
+1001b572,24,TerminatedUnicode,FileVersion,
+1001b58c,10,TerminatedUnicode,3.0L,
+1001b59e,30,TerminatedUnicode,LegalCopyright,
+1001b5bc,86,TerminatedUnicode,"Copyright (C) 1994-97 RAD Game Tools, Inc.",
+1001b61a,32,TerminatedUnicode,LegalTrademarks,
+1001b63c,94,TerminatedUnicode,"Smacker is a trademark of RAD Game Tools, Inc.",
+1001b6a2,24,TerminatedUnicode,ProductName,
+1001b6bc,16,TerminatedUnicode,Smacker,
+1001b6d2,30,TerminatedUnicode,ProductVersion,
+1001b6f0,10,TerminatedUnicode,3.0L,
+1001b702,18,TerminatedUnicode,Comments,
+1001b714,58,TerminatedUnicode,Thank you for using Smacker!,
+1001b750,2,PascalUnicode,,
+1001b752,2,PascalUnicode,,
+1001b754,2,PascalUnicode,,
+1001b756,2,PascalUnicode,,
+1001b758,2,PascalUnicode,,
+1001b75a,2,PascalUnicode,,
+1001b75c,2,PascalUnicode,,
+1001b75e,2,PascalUnicode,,
+1001b760,2,PascalUnicode,,
+1001b762,2,PascalUnicode,,
+1001b764,10,PascalUnicode,3.0L,
+1001b76e,86,PascalUnicode,"Copyright (C) 1994-97 RAD Game Tools, Inc.",
+1001b7c4,2,PascalUnicode,,
+1001b7c6,2,PascalUnicode,,
+1001b7c8,2,PascalUnicode,,
+1001b7ca,2,PascalUnicode,,

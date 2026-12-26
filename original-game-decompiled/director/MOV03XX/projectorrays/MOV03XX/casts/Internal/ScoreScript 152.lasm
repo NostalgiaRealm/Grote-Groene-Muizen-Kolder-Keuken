@@ -1,0 +1,135 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 25 ........................... <the clickOn>
+  [  4] pushzero ................................ <0>
+  [  5] pushint8 25 ............................. <25>
+  [  7] set 6 ................................... set the visible of sprite the clickOn to 0
+  [  9] pusharglist 0 ........................... <>
+  [ 11] thebuiltin 25 ........................... <the clickOn>
+  [ 13] pushint8 58 ............................. <58>
+  [ 15] pushint8 37 ............................. <37>
+  [ 17] set 6 ................................... set the member of sprite the clickOn to 58
+  [ 19] pusharglist 0 ........................... <>
+  [ 21] thebuiltin 25 ........................... <the clickOn>
+  [ 23] pushint8 26 ............................. <26>
+  [ 25] lt ...................................... <the clickOn < 26>
+  [ 26] jmpifz [ 58] ............................ if the clickOn < 26 then / else
+  [ 29] pushsymb 48 ............................. <#lFruitBalance>
+  [ 31] pusharglist 0 ........................... <>
+  [ 33] thebuiltin 25 ........................... <the clickOn>
+  [ 35] pusharglist 2 ........................... <lFruitBalance, the clickOn>
+  [ 37] pushvarref 109 .......................... <getPos>
+  [ 39] objcallv4 1 ............................. <getPos(lFruitBalance, the clickOn)>
+  [ 41] setlocal 0 .............................. set vX to getPos(lFruitBalance, the clickOn)
+  [ 43] pushsymb 48 ............................. <#lFruitBalance>
+  [ 45] getlocal 0 .............................. <vX>
+  [ 47] pusharglist 2 ........................... <lFruitBalance, vX>
+  [ 49] pushvarref 110 .......................... <getPropAt>
+  [ 51] objcallv4 1 ............................. <getPropAt(lFruitBalance, vX)>
+  [ 53] setlocal 8 .............................. set Fruit to getPropAt(lFruitBalance, vX)
+  [ 55] jmp [ 84]
+  [ 58] pushsymb 50 ............................. <#RFruitBalance>
+  [ 60] pusharglist 0 ........................... <>
+  [ 62] thebuiltin 25 ........................... <the clickOn>
+  [ 64] pusharglist 2 ........................... <RFruitBalance, the clickOn>
+  [ 66] pushvarref 109 .......................... <getPos>
+  [ 68] objcallv4 1 ............................. <getPos(RFruitBalance, the clickOn)>
+  [ 70] setlocal 0 .............................. set vX to getPos(RFruitBalance, the clickOn)
+  [ 72] pushsymb 50 ............................. <#RFruitBalance>
+  [ 74] getlocal 0 .............................. <vX>
+  [ 76] pusharglist 2 ........................... <RFruitBalance, vX>
+  [ 78] pushvarref 110 .......................... <getPropAt>
+  [ 80] objcallv4 1 ............................. <getPropAt(RFruitBalance, vX)>
+  [ 82] setlocal 8 .............................. set Fruit to getPropAt(RFruitBalance, vX)
+  [ 84] getlocal 8 .............................. <Fruit>
+  [ 86] peek 0 .................................. case Fruit of
+  [ 88] pushcons 0 .............................. <"apple">
+  [ 90] eq
+  [ 91] jmpifz [102] ............................ (case) "apple":
+  [ 94] pushint8 200 ............................ <200>
+  [ 97] setlocal 16 ............................. set Fweight to 200
+  [ 99] jmp [161]
+  [102] peek 0
+  [104] pushcons 8 .............................. <"straw">
+  [106] eq
+  [107] jmpifz [117] ............................ (case) "straw":
+  [110] pushint8 50 ............................. <50>
+  [112] setlocal 16 ............................. set Fweight to 50
+  [114] jmp [161]
+  [117] peek 0
+  [119] pushcons 16 ............................. <"orange">
+  [121] eq
+  [122] jmpifz [133] ............................ (case) "orange":
+  [125] pushint8 250 ............................ <250>
+  [128] setlocal 16 ............................. set Fweight to 250
+  [130] jmp [161]
+  [133] peek 0
+  [135] pushcons 24 ............................. <"plum">
+  [137] eq
+  [138] jmpifz [148] ............................ (case) "plum":
+  [141] pushint8 100 ............................ <100>
+  [143] setlocal 16 ............................. set Fweight to 100
+  [145] jmp [161]
+  [148] peek 0
+  [150] pushcons 32 ............................. <"tomato">
+  [152] eq
+  [153] jmpifz [161] ............................ (case) "tomato":
+  [156] pushint8 150 ............................ <150>
+  [159] setlocal 16 ............................. set Fweight to 150
+  [161] pop 1 ................................... end case
+  [163] pusharglist 0 ........................... <>
+  [165] thebuiltin 25 ........................... <the clickOn>
+  [167] pushint8 26 ............................. <26>
+  [169] lt ...................................... <the clickOn < 26>
+  [170] jmpifz [214] ............................ if the clickOn < 26 then / else
+  [173] getglobal 61 ............................ <gLeftMass>
+  [175] getlocal 16 ............................. <Fweight>
+  [177] sub ..................................... <gLeftMass - Fweight>
+  [178] setglobal 61 ............................ set gLeftMass to gLeftMass - Fweight
+  [180] pushsymb 48 ............................. <#lFruitBalance>
+  [182] getlocal 0 .............................. <vX>
+  [184] pusharglistnoret 2 ...................... <lFruitBalance, vX>
+  [186] pushvarref 111 .......................... <deleteAt>
+  [188] objcallv4 1 ............................. deleteAt(lFruitBalance, vX)
+  [190] pushsymb 48 ............................. <#lFruitBalance>
+  [192] pushsymb 49 ............................. <#null>
+  [194] pusharglist 0 ........................... <>
+  [196] thebuiltin 25 ........................... <the clickOn>
+  [198] pusharglistnoret 3 ...................... <lFruitBalance, #null, the clickOn>
+  [200] pushvarref 77 ........................... <addProp>
+  [202] objcallv4 1 ............................. addProp(lFruitBalance, #null, the clickOn)
+  [204] getglobal 56 ............................ <gleftnum>
+  [206] pushint8 1 .............................. <1>
+  [208] sub ..................................... <gleftnum - 1>
+  [209] setglobal 56 ............................ set gleftnum to gleftnum - 1
+  [211] jmp [252]
+  [214] getglobal 39 ............................ <gRightMass>
+  [216] getlocal 16 ............................. <Fweight>
+  [218] sub ..................................... <gRightMass - Fweight>
+  [219] setglobal 39 ............................ set gRightMass to gRightMass - Fweight
+  [221] pushsymb 50 ............................. <#RFruitBalance>
+  [223] getlocal 0 .............................. <vX>
+  [225] pusharglistnoret 2 ...................... <RFruitBalance, vX>
+  [227] pushvarref 111 .......................... <deleteAt>
+  [229] objcallv4 1 ............................. deleteAt(RFruitBalance, vX)
+  [231] pushsymb 50 ............................. <#RFruitBalance>
+  [233] pushsymb 49 ............................. <#null>
+  [235] pusharglist 0 ........................... <>
+  [237] thebuiltin 25 ........................... <the clickOn>
+  [239] pusharglistnoret 3 ...................... <RFruitBalance, #null, the clickOn>
+  [241] pushvarref 77 ........................... <addProp>
+  [243] objcallv4 1 ............................. addProp(RFruitBalance, #null, the clickOn)
+  [245] getglobal 57 ............................ <grightnum>
+  [247] pushint8 1 .............................. <1>
+  [249] sub ..................................... <grightnum - 1>
+  [250] setglobal 57 ............................ set grightnum to grightnum - 1
+  [252] pushint8 1 .............................. <1>
+  [254] pushcons 40 ............................. <"metfru">
+  [256] pusharglistnoret 2 ...................... <1, "metfru">
+  [258] extcall 31 .............................. puppetSound(1, "metfru")
+  [260] pusharglistnoret 0 ...................... <>
+  [262] extcall 62 .............................. hSetLevel()
+  [264] pusharglistnoret 0 ...................... <>
+  [266] extcall 17 .............................. updateStage()
+  [268] ret
+end

@@ -1,0 +1,109 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "mov12xx0006",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   163,
+   79,
+   803,
+   526
+  ],
+  "width": 640,
+  "height": 447,
+  "regY": 336,
+  "regX": 465,
+  "pitch": 640,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": 0,
+  "palette": 98,
+  "specHex": "8280004f00a3020e03230900000000000000015001d1000800000062",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 27,
+  "castOffset": 1656,
+  "children": [
+   "BITD:30@0x8a6",
+   "THUM:32@0x9b786"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg12a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1752,
+  "children": [
+   "CLUT:14@0x2eeb2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "alarm",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1836,
+  "children": [
+   "snd :17@0x2f4ba"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "tick",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 29,
+  "castOffset": 1898,
+  "children": [
+   "snd :25@0x575b0"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "applause",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 12,
+  "castOffset": 1958,
+  "children": [
+   "snd :16@0x57ea2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "upanddown",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 2022,
+  "children": [
+   "snd :22@0x930f0"
+  ]
+ }
+]

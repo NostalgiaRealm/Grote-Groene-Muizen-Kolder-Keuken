@@ -1,0 +1,27 @@
+on mouseUp
+  [  0] getglobal 2 ............................. <linList>
+  [  2] getglobal 3 ............................. <gClick>
+  [  4] pusharglist 2 ........................... <linList, gClick>
+  [  6] extcall 1 ............................... <getPos(linList, gClick)>
+  [  8] setlocal 0 .............................. set vTmp to getPos(linList, gClick)
+  [ 10] getlocal 0 .............................. <vTmp>
+  [ 12] pushzero ................................ <0>
+  [ 13] gt ...................................... <vTmp > 0>
+  [ 14] jmpifz [ 48] ............................ if vTmp > 0 then
+  [ 17] getglobal 3 ............................. <gClick>
+  [ 19] pushint8 8 .............................. <8>
+  [ 21] pusharglist 1 ........................... <8>
+  [ 23] extcall 4 ............................... <sprite(8)>
+  [ 25] ontospr ................................. <sprite gClick intersects sprite(8)>
+  [ 26] jmpifz [ 40] ............................ if sprite gClick intersects sprite(8) then / else
+  [ 29] getglobal 2 ............................. <linList>
+  [ 31] getglobal 3 ............................. <gClick>
+  [ 33] pusharglistnoret 2 ...................... <linList, gClick>
+  [ 35] extcall 5 ............................... add(linList, gClick)
+  [ 37] jmp [ 48]
+  [ 40] getglobal 2 ............................. <linList>
+  [ 42] getlocal 0 .............................. <vTmp>
+  [ 44] pusharglistnoret 2 ...................... <linList, vTmp>
+  [ 46] extcall 6 ............................... delete(linList, vTmp)
+  [ 48] ret
+end

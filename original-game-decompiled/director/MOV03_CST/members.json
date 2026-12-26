@@ -1,0 +1,184 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RCOUNT~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   -168,
+   -46,
+   483,
+   442
+  ],
+  "width": 651,
+  "height": 488,
+  "regY": 198,
+  "regX": 157,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffd2ff5801ba01e31300000001f4029700c6009d0008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 576,
+  "children": [
+   "BITD:11@0xb00",
+   "THUM:12@0x572"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg03aa.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 672,
+  "children": [
+   "CLUT:14@0x3e8c4"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Alarm",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 758,
+  "children": [
+   "snd :16@0x3eecc"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Boing",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 820,
+  "children": [
+   "snd :18@0x45e6e"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Failure",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 882,
+  "children": [
+   "snd :22@0x4fa12"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Metfru",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 23,
+  "castOffset": 946,
+  "children": [
+   "snd :24@0x6f068"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Shake",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 8,
+  "section": 25,
+  "castOffset": 1008,
+  "children": [
+   "snd :26@0x74b3e"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Success",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 9,
+  "section": 6,
+  "castOffset": 1070,
+  "children": [
+   "snd :9@0x7f294"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Swing",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 10,
+  "section": 29,
+  "castOffset": 1134,
+  "children": [
+   "snd :30@0x944e2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Swing2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 11,
+  "section": 31,
+  "castOffset": 1196,
+  "children": [
+   "snd :32@0x9d328"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Selectf",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 14,
+  "section": 37,
+  "castOffset": 1258,
+  "children": [
+   "snd :38@0xb0e3e"
+  ]
+ }
+]

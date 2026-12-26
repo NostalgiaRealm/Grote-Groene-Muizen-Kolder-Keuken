@@ -1,0 +1,16 @@
+{
+ "bitmaps": 306,
+ "sounds": 0,
+ "palettes": 3,
+ "skipped": [
+  [
+   49,
+   "empty"
+  ],
+  [
+   50,
+   "empty"
+  ]
+ ],
+ "texts": 3
+}

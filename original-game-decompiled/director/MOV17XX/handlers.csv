@@ -1,0 +1,72 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+2,1,3,,score,exitFrame,,a,92,0x25488,264
+2,2,4,,score,enterFrame,,step spr hdiff vdiff vstep hstep n,92,0x25680,115
+2,2,4,,score,exitFrame,,,244,0x25718,5
+2,2,4,,score,idle,,,252,0x25720,165
+2,3,5,,score,mouseDown,,,92,0x258e8,13
+2,3,5,,score,mouseUp,,ver hor point,114,0x258fe,404
+2,3,5,,score,markrose,,,626,0x25afe,301
+2,4,6,,movie,vertline,,h v box t arrind c b newc,92,0x25d52,740
+2,5,7,,movie,horizline,,h v box t arrind c b newc,92,0x261f2,726
+2,6,9,,movie,dobing,,,92,0x26684,144
+2,7,11,,score,exitFrame,,a x,92,0x267ea,223
+2,8,12,,score,enterFrame,,,92,0x269c6,26
+2,9,13,,score,enterFrame,,,92,0x26a94,12
+2,10,14,,score,exitFrame,,,92,0x26b5c,26
+2,11,15,,score,exitFrame,,,92,0x26c2e,12
+2,12,16,,score,exitFrame,,h v l,92,0x26cf8,131
+2,13,17,,score,exitFrame,,,92,0x26e5e,166
+2,15,18,,movie,score,arrind,incnum,92,0x26ff4,148
+2,15,18,,movie,checkthescore,,,278,0x270ae,117
+2,18,25,findmove,movie,findmove,,square a x x2 linechecked h v y y2 source list,92,0x27264,865
+2,18,25,findmove,movie,rerun,,x,1134,0x27676,224
+2,19,26,case1,movie,case1,,,92,0x27896,59
+2,20,27,case2,movie,case2,,,92,0x27974,59
+2,21,28,case3,movie,case3,,,92,0x27a52,59
+2,22,29,case4,movie,case4,,,92,0x27b30,59
+2,23,30,,movie,compbox,a,incnum c b newc,92,0x27c0e,1178
+2,24,31,,movie,movebag,p q,h v l,92,0x281ec,188
+2,25,32,,score,exitFrame,,step spr hdiff vdiff vstep hstep n,92,0x2837c,129
+2,26,35,new cases,movie,left,r,c y y2 linechecked h v b newc,92,0x284e4,329
+2,27,36,,movie,right,r,c y y2 linechecked h v b newc,92,0x28734,342
+2,28,37,,movie,lower,r,c x x2 linechecked h v b newc,92,0x28994,409
+2,29,38,,movie,upper,r,c x x2 linechecked h v b newc,92,0x28c34,396
+2,29,38,,movie,addnum,,x scr tens units,568,0x28e10,129
+2,30,39,,movie,case0,,list a zeros,92,0x28f88,173
+2,31,40,,movie,anywhere,,a arrind l b xind yind m x2 linechecked c newc y2,92,0x290ec,1209
+2,32,41,,movie,shuffle,source,list a b c,92,0x296f6,85
+2,33,42,,score,enterFrame,,a,92,0x297ee,49
+2,35,44,,movie,squelch,,,92,0x298ec,25
+2,36,45,,score,enterFrame,,i j grid,92,0x299ae,122
+2,39,48,,score,enterFrame,,,92,0x29b16,33
+2,40,49,,score,enterFrame,,,92,0x29bfe,33
+2,48,98,,score,enterFrame,,i n,92,0x29ce4,97
+2,49,101,,score,exitFrame,,,92,0x29e0a,9
+2,54,118,,score,exitFrame,,,92,0x29ed6,7
+2,55,119,,score,exitFrame,,,92,0x29fa4,37
+2,56,120,,score,exitFrame,,,92,0x2a09a,30
+2,57,121,,score,exitFrame,,,92,0x2a18a,25
+2,59,128,,,mouseUp,,,92,0x2a286,118
+2,60,129,,score,enterFrame,,,92,0x2a3e2,84
+2,60,129,,score,exitFrame,,oldplaylist oldlevel x,190,0x2a444,103
+2,61,130,,score,mouseUp,,,92,0x2a5e6,14
+2,64,165,,movie,startMovie,,,92,0x2a6a0,35
+2,64,165,,movie,hPuppetsOff,,vX,148,0x2a6d8,29
+2,65,166,,score,exitFrame,,,92,0x2a7cc,26
+2,66,167,,movie,makevisable,,i,92,0x2a8ac,30
+2,73,187,,score,enterFrame,,,92,0x2a960,147
+2,74,188,,score,exitFrame,,,92,0x2ab04,7
+2,75,189,,score,mouseUp,,i,92,0x2abd2,85
+2,76,191,,score,enterFrame,,n,92,0x2acee,37
+2,78,193,,score,enterFrame,,n,92,0x2adc6,44
+2,79,194,,score,enterFrame,,i n,92,0x2aeaa,108
+2,80,195,,score,mouseUp,,,92,0x2afda,29
+2,81,196,,movie,alreadythereh,x x1 y y1,w pos1 line1 index,92,0x2b0a4,102
+2,81,196,,movie,alreadytherev,x x1 y y1,w pos1 line1 index,232,0x2b130,102
+2,82,197,,score,mouseUp,,,92,0x2b276,1
+2,83,198,,score,enterFrame,,x,92,0x2b30c,193
+2,83,198,,score,exitFrame,,,326,0x2b3f6,9
+2,84,202,,score,exitFrame,,,92,0x2b528,7
+2,85,205,,score,enterFrame,,n,92,0x2b5e4,59
+2,86,206,,score,enterFrame,,n,92,0x2b6d8,48
+2,86,206,,score,exitFrame,,,152,0x2b714,16

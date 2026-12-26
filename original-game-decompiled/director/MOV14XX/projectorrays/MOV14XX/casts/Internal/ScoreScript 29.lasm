@@ -1,0 +1,102 @@
+on enterFrame
+  [  0] getglobal 81 ............................ <gclicked>
+  [  2] pushint8 1 .............................. <1>
+  [  4] eq ...................................... <gclicked = 1>
+  [  5] jmpifz [ 26] ............................ if gclicked = 1 then
+  [  8] pushint8 48 ............................. <48>
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] thebuiltin 14 ........................... <the mouseH>
+  [ 14] pusharglist 0 ........................... <>
+  [ 16] thebuiltin 15 ........................... <the mouseV>
+  [ 18] pusharglist 2 ........................... <the mouseH, the mouseV>
+  [ 20] extcall 83 .............................. <point(the mouseH, the mouseV)>
+  [ 22] pushint8 33 ............................. <33>
+  [ 24] set 6 ................................... set the loc of sprite 48 to point(the mouseH, the mouseV)
+  [ 26] ret
+end
+
+on exitFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] localcall 2 ............................. hCheck()
+  [  4] pusharglist 0 ........................... <>
+  [  6] thebuiltin 12 ........................... <the frame>
+  [  8] pusharglistnoret 1 ...................... <the frame>
+  [ 10] extcall 13 .............................. go(the frame)
+  [ 12] ret
+end
+
+on hCheck
+  [  0] pushzero ................................ <0>
+  [  1] setlocal 0 .............................. set vZ to 0
+  [  3] getglobal 23 ............................ <lPlateList>
+  [  5] peek 0
+  [  7] pusharglist 1
+  [  9] extcall 34
+  [ 11] pushint8 1
+  [ 13] peek 0
+  [ 15] peek 2
+  [ 17] lteq
+  [ 18] jmpifz [ 62] ............................ repeat with vX in lPlateList
+  [ 21] peek 2
+  [ 23] peek 1
+  [ 25] pusharglist 2
+  [ 27] extcall 35
+  [ 29] setlocal 8
+  [ 31] getlocal 8 .............................. <vX>
+  [ 33] peek 0 .................................. case vX of
+  [ 35] pushint8 20 ............................. <20>
+  [ 37] eq
+  [ 38] jmpifz [ 51] ............................ (case) 20:
+  [ 41] getlocal 0 .............................. <vZ>
+  [ 43] pushint8 1 .............................. <1>
+  [ 45] add ..................................... <vZ + 1>
+  [ 46] setlocal 0 .............................. set vZ to vZ + 1
+  [ 48] jmp [ 55] ............................... (case) otherwise:
+  [ 51] pusharglistnoret 0 ...................... <>
+  [ 53] extcall 87 .............................. badone()
+  [ 55] pop 1 ................................... end case
+  [ 57] pushint8 1
+  [ 59] add
+  [ 60] endrepeat [ 13]
+  [ 62] pop 3
+  [ 64] getglobal 23 ............................ <lPlateList>
+  [ 66] pusharglist 1 ........................... <lPlateList>
+  [ 68] extcall 34 .............................. <count(lPlateList)>
+  [ 70] setlocal 16 ............................. set vCount to count(lPlateList)
+  [ 72] getlocal 0 .............................. <vZ>
+  [ 74] pushint8 3 .............................. <3>
+  [ 76] eq ...................................... <vZ = 3>
+  [ 77] getlocal 16 ............................. <vCount>
+  [ 79] pushint8 3 .............................. <3>
+  [ 81] eq ...................................... <vCount = 3>
+  [ 82] and ..................................... <(vZ = 3) and (vCount = 3)>
+  [ 83] jmpifz [139] ............................ if (vZ = 3) and (vCount = 3) then / else
+  [ 86] pushint8 1 .............................. <1>
+  [ 88] pushcons 0 .............................. <"applause">
+  [ 90] pusharglistnoret 2 ...................... <1, "applause">
+  [ 92] extcall 62 .............................. puppetSound(1, "applause")
+  [ 94] pushint8 1 .............................. <1>
+  [ 96] pusharglist 1 ........................... <1>
+  [ 98] extcall 61 .............................. <soundBusy(1)>
+  [100] jmpifz [105] ............................ repeat while soundBusy(1)
+  [103] endrepeat [ 94]
+  [105] pushsymb 59 ............................. <#playFile>
+  [107] pushint8 2 .............................. <2>
+  [109] pushcons 8 .............................. <"sounds\\G14W.aif">
+  [111] pusharglistnoret 3 ...................... <2, "sounds\\G14W.aif">
+  [113] extcall 60 .............................. sound playFile 2, "sounds\\G14W.aif"
+  [115] pushint8 2 .............................. <2>
+  [117] pusharglist 1 ........................... <2>
+  [119] extcall 61 .............................. <soundBusy(2)>
+  [121] jmpifz [126] ............................ repeat while soundBusy(2)
+  [124] endrepeat [115]
+  [126] pusharglistnoret 0 ...................... <>
+  [128] extcall 78 .............................. hPuppetsOff()
+  [130] pushcons 16 ............................. <"quittofind">
+  [132] pusharglistnoret 1 ...................... <"quittofind">
+  [134] extcall 13 .............................. go("quittofind")
+  [136] jmp [143]
+  [139] pusharglistnoret 0 ...................... <>
+  [141] extcall 16 .............................. nothing()
+  [143] ret
+end

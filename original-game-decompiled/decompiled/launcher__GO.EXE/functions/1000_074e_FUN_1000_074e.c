@@ -1,0 +1,56 @@
+
+/* ==== FUN_1000_074e @ 1000:074e ==== 
+ * signature: undefined __cdecl16near FUN_1000_074e(void)
+ * body: 1000:074e-1000:07ab
+ */
+
+undefined2 * __cdecl16near FUN_1000_074e(undefined2 *param_1,undefined2 *param_2,int param_3)
+
+{
+  undefined2 *puVar1;
+  undefined2 *puVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined2 *puVar6;
+  undefined2 *puVar7;
+  int iVar8;
+  
+  if (param_3 != 0) {
+    iVar8 = (int)((ulong)param_2 >> 0x10);
+    puVar6 = (undefined2 *)param_2;
+    puVar7 = (undefined2 *)param_1;
+    iVar3 = param_1._2_2_;
+    while( true ) {
+      uVar4 = ~(uint)puVar7;
+      uVar4 = ((param_3 - 1U) - uVar4 & -(uint)(param_3 - 1U < uVar4)) + uVar4;
+      uVar5 = ~(uint)puVar6;
+      uVar4 = (uVar4 - uVar5 & -(uint)(uVar4 < uVar5)) + uVar5 + 1;
+      param_3 = param_3 - uVar4;
+      for (uVar5 = uVar4 >> 1; uVar5 != 0; uVar5 = uVar5 - 1) {
+        puVar2 = puVar7;
+        puVar7 = puVar7 + 1;
+        puVar1 = puVar6;
+        puVar6 = puVar6 + 1;
+        *puVar2 = *puVar1;
+      }
+      for (uVar4 = (uint)((uVar4 & 1) != 0); uVar4 != 0; uVar4 = uVar4 - 1) {
+        puVar2 = puVar7;
+        puVar7 = (undefined2 *)((int)puVar7 + 1);
+        puVar1 = puVar6;
+        puVar6 = (undefined2 *)((int)puVar6 + 1);
+        *(undefined1 *)puVar2 = *(undefined1 *)puVar1;
+      }
+      if (param_3 == 0) break;
+      if (puVar6 == (undefined2 *)0x0) {
+        iVar8 = iVar8 + 0x6c;
+      }
+      if (puVar7 == (undefined2 *)0x0) {
+        iVar3 = iVar3 + 0x6c;
+      }
+    }
+  }
+  return param_1;
+}
+
+

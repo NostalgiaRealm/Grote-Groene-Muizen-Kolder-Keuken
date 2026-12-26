@@ -1,0 +1,23 @@
+on mouseDown
+  [  0] pushcons 0 .............................. <"piano">
+  [  2] pusharglistnoret 1 ...................... <"piano">
+  [  4] extcall 4 ............................... hilite("piano")
+  [  6] getglobal 5 ............................. <reject>
+  [  8] jmpifz [ 41] ............................ if reject then
+  [ 11] getglobal 6 ............................. <instrument>
+  [ 13] pushcons 8 .............................. <"Piano">
+  [ 15] eq ...................................... <instrument = "Piano">
+  [ 16] jmpifz [ 31] ............................ if instrument = "Piano" then / else
+  [ 19] pushzero ................................ <0>
+  [ 20] setglobal 5 ............................. set reject to 0
+  [ 22] pushcons 16 ............................. <"Piano">
+  [ 24] pusharglistnoret 1 ...................... <"Piano">
+  [ 26] extcall 7 ............................... play frame "Piano"
+  [ 28] jmp [ 41]
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] setglobal 5 ............................. set reject to 1
+  [ 35] pushcons 24 ............................. <"Reject Piano">
+  [ 37] pusharglistnoret 1 ...................... <"Reject Piano">
+  [ 39] extcall 7 ............................... play frame "Reject Piano"
+  [ 41] ret
+end

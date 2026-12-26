@@ -1,0 +1,30 @@
+on mouseUp
+  [  0] getglobal 10 ............................ <gclue>
+  [  2] pushsymb 11 ............................. <#false>
+  [  4] eq ...................................... <gclue = #false>
+  [  5] jmpifz [ 50] ............................ if gclue = #false then
+  [  8] pushint8 21 ............................. <21>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <21, 1>
+  [ 14] extcall 12 .............................. puppetSprite(21, 1)
+  [ 16] pushsymb 13 ............................. <#true>
+  [ 18] setglobal 10 ............................ set gclue to #true
+  [ 20] pushint8 21 ............................. <21>
+  [ 22] pushcons 0 .............................. <"clue">
+  [ 24] getglobal 14 ............................ <gLevel>
+  [ 26] joinstr ................................. <"clue" & gLevel>
+  [ 27] pushcons 8 .............................. <"task">
+  [ 29] joinstr ................................. <"clue" & gLevel & "task">
+  [ 30] getglobal 15 ............................ <gtask>
+  [ 32] joinstr ................................. <"clue" & gLevel & "task" & gtask>
+  [ 33] pusharglist 1 ........................... <"clue" & gLevel & "task" & gtask>
+  [ 35] extcall 30 .............................. <string("clue" & gLevel & "task" & gtask)>
+  [ 37] pushzero ................................ <0>
+  [ 38] pushint8 10 ............................. <10>
+  [ 40] get 9 ................................... <the number of member string("clue" & gLevel & "task" & gtask)>
+  [ 42] pushint8 35 ............................. <35>
+  [ 44] set 6 ................................... set the memberNum of sprite 21 to the number of member string("clue" & gLevel & "task" & gtask)
+  [ 46] pusharglistnoret 0 ...................... <>
+  [ 48] extcall 16 .............................. updateStage()
+  [ 50] ret
+end

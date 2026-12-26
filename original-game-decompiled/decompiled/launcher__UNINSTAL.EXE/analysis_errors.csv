@@ -1,0 +1,4 @@
+address,category,comment
+1000:0596,Bad Instruction,Failed to disassemble at 1000:0596 due to conflicting instruction (flow from 1000:0596)
+1000:b098,Bad Instruction,Failed to disassemble at 1000:b098 due to conflicting data at 1000:b098 (flow from 1000:b096)
+1000:b1f4,Bad Instruction,Failed to disassemble at 1000:b1f4 due to conflicting data at 1000:b1f4 (flow from 1000:b1f2)

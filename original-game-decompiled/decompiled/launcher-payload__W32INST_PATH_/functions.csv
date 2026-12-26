@@ -1,0 +1,10 @@
+address,end_address,body_bytes,instruction_count,name,namespace,signature,calling_convention,is_thunk,thunk_target,source,caller_count,callee_count,status,attempts,c_file,c_line_start,c_line_end,per_function_file,body_ranges,error
+10001000,10001007,8,2,entry,Global,undefined4 __stdcall entry(void),__stdcall,false,,IMPORTED,0,0,decompiled,1,decompiled.c,4,16,functions/10001000_entry.c,10001000-10001007,
+10001008,100013e2,987,295,ShellLink,Global,undefined4 __stdcall ShellLink(int param_1),__stdcall,false,,IMPORTED,0,15,decompiled,1,decompiled.c,17,142,functions/10001008_ShellLink.c,10001008-100013e2,
+100013e3,100014c4,226,80,FUN_100013e3,Global,"undefined4 __cdecl FUN_100013e3(LPCSTR param_1, LPCSTR param_2)",__cdecl,false,,DEFAULT,1,3,decompiled,1,decompiled.c,143,196,functions/100013e3_FUN_100013e3.c,100013e3-100014c4,
+100014c5,1000176f,683,211,DoService,Global,bool __stdcall DoService(int param_1),__stdcall,false,,IMPORTED,0,15,decompiled,1,decompiled.c,197,314,functions/100014c5_DoService.c,100014c5-1000176f,
+10001770,10001793,36,12,IsAdmin,Global,bool __stdcall IsAdmin(void),__stdcall,false,,IMPORTED,0,2,decompiled,1,decompiled.c,315,334,functions/10001770_IsAdmin.c,10001770-10001793,
+10001794,100017ba,39,17,FUN_10001794,Global,"char * __cdecl FUN_10001794(char * param_1, char * param_2)",__cdecl,false,,DEFAULT,2,0,decompiled,1,decompiled.c,335,360,functions/10001794_FUN_10001794.c,10001794-100017ba,
+100017bb,100017ea,48,21,FUN_100017bb,Global,undefined FUN_100017bb(void),unknown,false,,DEFAULT,2,0,decompiled,1,decompiled.c,361,385,functions/100017bb_FUN_100017bb.c,100017bb-100017ea,
+100017eb,1000186c,130,51,FUN_100017eb,Global,"undefined __cdecl FUN_100017eb(int param_1, LPCSTR param_2, LPSTR param_3)",__cdecl,false,,DEFAULT,1,3,decompiled,1,decompiled.c,386,423,functions/100017eb_FUN_100017eb.c,100017eb-1000186c,
+1000186d,10001901,149,58,FUN_1000186d,Global,"undefined __cdecl FUN_1000186d(int param_1, LPCSTR param_2, LPCSTR param_3)",__cdecl,false,,DEFAULT,1,3,decompiled,1,decompiled.c,424,463,functions/1000186d_FUN_1000186d.c,1000186d-10001901,

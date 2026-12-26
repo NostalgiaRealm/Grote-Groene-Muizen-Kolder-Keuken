@@ -1,0 +1,59 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,palette,score4,,0,,,,,,,47,0xffabe,CLUT:48@0x8218
+1,2,bitmap,RLOB272.TIF,,0,58,238,354,209,8,1,21,0xffafc,BITD:22@0x85190 THUM:49@0xf7640
+1,3,bitmap,RLOB372.TIF,,0,185,186,354,209,8,1,8,0xffb5a,BITD:12@0xebe64 THUM:28@0xf77f0
+1,4,bitmap,RLOB472.TIF,,0,111,192,354,209,8,1,18,0xffbb8,BITD:29@0x87628 THUM:24@0xf7e6e
+1,5,bitmap,RLOBBY72.TIF,,0,651,488,354,209,8,1,31,0xffc16,BITD:32@0x40fb6 THUM:25@0xf825c
+1,6,bitmap,,,0,56,49,354,209,8,1,23,0xffc76,BITD:7@0x89900
+1,7,bitmap,,,0,69,127,360,209,8,1,40,0xffca6,BITD:27@0xf20c4
+1,8,bitmap,,,0,43,91,354,209,8,1,50,0xffcf0,BITD:51@0xf3284
+1,9,bitmap,,,0,61,37,354,209,8,1,52,0xffd20,BITD:53@0xf3cd4
+1,10,bitmap,,,0,53,83,354,209,8,1,54,0xffd50,BITD:55@0xf430e
+1,11,script,,score,1,,,,,,,39,0xffd9a,
+1,12,bitmap,,,0,60,30,354,209,8,1,56,0xffe54,BITD:57@0xf4cb0
+1,13,bitmap,,,0,27,26,354,209,8,1,58,0xffe84,BITD:59@0xf51c6
+1,14,bitmap,RLOB372.TIF,,0,92,93,307,162,8,1,20,0xffeb4,BITD:26@0x8b638
+1,15,bitmap,,,0,32,68,348,197,8,1,42,0xfff12,BITD:14@0x8aff2
+1,16,bitmap,,,0,51,173,354,209,8,1,37,0xfff42,BITD:33@0x8a25a
+1,17,script,,score,2,,,,,,,69,0xfff8c,
+1,18,script,,score,3,,,,,,,34,0x100046,
+1,19,script,,score,4,,,,,,,83,0x100100,
+1,20,script,,score,5,,,,,,,62,0x1001ba,
+1,21,script,,score,6,,,,,,,81,0x100274,
+1,22,script,,score,7,,,,,,,60,0x10032e,
+1,23,script,,score,8,,,,,,,89,0x1003e8,
+1,24,script,,score,9,,,,,,,90,0x100522,
+1,25,script,,score,10,,,,,,,91,0x10065a,
+1,26,script,,score,11,,,,,,,92,0x100794,
+1,27,script,,score,12,,,,,,,93,0x1008d4,
+1,28,script,,score,13,,,,,,,94,0x100a0a,
+1,29,palette,palette1,,0,,,,,,,77,0x100b4a,CLUT:19@0xf5466
+1,30,bitmap,C1 .01,,0,147,238,354,209,8,1,100,0x100b8a,BITD:101@0xd5350 THUM:87@0xf8b18
+1,31,bitmap,C1 .02,,0,148,237,354,209,8,1,84,0x100be4,BITD:79@0xd6b76 THUM:102@0xf8f58
+1,32,bitmap,C1 .03,,0,149,235,354,209,8,1,104,0x100c3e,BITD:105@0xd8394 THUM:106@0xf9398
+1,33,bitmap,C1 .04,,0,150,234,354,209,8,1,107,0x100c98,BITD:108@0xd9b9a THUM:109@0xf97d8
+1,34,bitmap,C1 .05,,0,147,232,354,209,8,1,110,0x100cf2,BITD:111@0xdb412 THUM:112@0xf9c18
+1,35,bitmap,C1 .06,,0,137,233,354,209,8,1,113,0x100d4c,BITD:114@0xdcbf6 THUM:115@0xfa058
+1,36,bitmap,C1 .07,,0,133,232,354,209,8,1,116,0x100da6,BITD:117@0xde432 THUM:118@0xfa446
+1,37,bitmap,C1 .08,,0,139,234,354,209,8,1,119,0x100e00,BITD:120@0xdfcae THUM:121@0xfa834
+1,38,bitmap,C1 .09,,0,140,235,354,209,8,1,122,0x100e5a,BITD:123@0xe153c THUM:124@0xfac22
+1,39,bitmap,C1 .10,,0,136,232,354,209,8,1,125,0x100eb4,BITD:126@0xe2e0e THUM:127@0xfb010
+1,40,bitmap,C1 .111,,0,134,232,354,209,8,1,36,0x100f0e,BITD:70@0xe4682 THUM:128@0xfb3fe
+1,41,bitmap,C1 .12,,0,142,232,354,209,8,1,129,0x100f68,BITD:61@0xe5dda THUM:130@0xfb7ec
+1,42,bitmap,C1 .13,,0,147,230,354,209,8,1,131,0x100fc2,BITD:132@0xe75e4 THUM:133@0xfbc2c
+1,43,bitmap,C1 .14,,0,146,231,354,209,8,1,134,0x10101c,BITD:135@0xe8e68 THUM:136@0xfc06c
+1,44,bitmap,C1 .15,,0,145,232,354,209,8,1,137,0x101076,BITD:138@0xea6d2 THUM:139@0xfc4ac
+1,45,bitmap,R1 .01,,0,107,237,354,209,8,1,140,0x1010d0,BITD:141@0x8de42 THUM:142@0xfc7c4
+1,46,bitmap,R1 .01,,0,107,237,354,209,8,1,143,0x10112a,BITD:144@0x8f456 THUM:145@0xfcabc
+1,47,bitmap,R1 .01,,0,107,237,354,209,8,1,146,0x101184,BITD:147@0x90a72 THUM:148@0xfcdb4
+1,48,bitmap,R1 .01,,0,109,239,200,200,8,1,149,0x1011de,BITD:150@0x911c6 THUM:151@0xfd0ac
+1,49,script,,score,14,,,,,,,204,0x101238,
+1,50,bitmap,clarin,,0,222,52,354,209,8,1,157,0x101306,BITD:158@0xf5a6e THUM:166@0xfd3a4
+1,51,bitmap,clarin,,0,52,221,354,209,8,1,215,0x101360,BITD:167@0xf66a4 THUM:179@0xfd65a
+1,52,bitmap,clarin,,0,26,110,354,209,8,1,168,0x1013ba,BITD:169@0x8d922
+1,53,bitmap,clarin,,0,26,112,359,143,8,1,170,0x101414,BITD:171@0x8d4f0
+1,54,sound,Clarin1,,0,,,,,,,177,0x10146e,snd :178@0x91eec
+1,55,sound,Library.aif,,0,,,,,,,188,0x1014ae,snd :189@0x8820
+1,56,script,,score,16,,,,,,,65,0x1014f2,
+1,57,bitmap,,,15,641,35,623,205,8,1,227,0x101602,BITD:164@0x8d0c2 THUM:154@0xfd80a
+1,58,script,,score,17,,,,,,,68,0x101960,

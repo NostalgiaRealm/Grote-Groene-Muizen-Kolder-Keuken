@@ -1,0 +1,14 @@
+on exitFrame
+  [  0] getglobal 68 ............................ <gLang>
+  [  2] pushcons 0 .............................. <"eng">
+  [  4] eq ...................................... <gLang = "eng">
+  [  5] jmpifz [ 17] ............................ if gLang = "eng" then / else
+  [  8] pushcons 8 .............................. <"againeng">
+  [ 10] pusharglistnoret 1 ...................... <"againeng">
+  [ 12] extcall 14 .............................. go("againeng")
+  [ 14] jmp [ 23]
+  [ 17] pushcons 16 ............................. <"againnl">
+  [ 19] pusharglistnoret 1 ...................... <"againnl">
+  [ 21] extcall 14 .............................. go("againnl")
+  [ 23] ret
+end

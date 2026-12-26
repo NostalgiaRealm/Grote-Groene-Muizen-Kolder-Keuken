@@ -1,0 +1,39 @@
+on enterFrame
+  [  0] getglobal 7 ............................. <gLevel>
+  [  2] pusharglist 1 ........................... <gLevel>
+  [  4] extcall 30 .............................. <voidp(gLevel)>
+  [  6] jmpifz [ 13] ............................ if voidp(gLevel) then
+  [  9] pushint8 2 .............................. <2>
+  [ 11] setglobal 7 ............................. set gLevel to 2
+  [ 13] getglobal 35 ............................ <gPlayedList>
+  [ 15] pusharglist 1 ........................... <gPlayedList>
+  [ 17] extcall 30 .............................. <voidp(gPlayedList)>
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 22] jmpifz [ 70] ............................ if voidp(gPlayedList) <> 1 then
+  [ 25] getglobal 35 ............................ <gPlayedList>
+  [ 27] getmovieprop 37 ......................... <the movieName>
+  [ 29] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 31] extcall 36 .............................. <getProp(gPlayedList, the movieName)>
+  [ 33] pushzero ................................ <0>
+  [ 34] eq ...................................... <getProp(gPlayedList, the movieName) = 0>
+  [ 35] jmpifz [ 70] ............................ if getProp(gPlayedList, the movieName) = 0 then
+  [ 38] pushcons 0 .............................. <"sound stop 1">
+  [ 40] pushint8 1 .............................. <1>
+  [ 42] set 0 ................................... set the mouseDownScript to "sound stop 1"
+  [ 44] pushsymb 23 ............................. <#playFile>
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] pushcons 8 .............................. <"sounds\\G2_">
+  [ 50] getglobal 7 ............................. <gLevel>
+  [ 52] joinstr ................................. <"sounds\\G2_" & gLevel>
+  [ 53] pushcons 16 ............................. <".aif">
+  [ 55] joinstr ................................. <"sounds\\G2_" & gLevel & ".aif">
+  [ 56] pusharglistnoret 3 ...................... <1, "sounds\\G2_" & gLevel & ".aif">
+  [ 58] extcall 24 .............................. sound playFile 1, "sounds\\G2_" & gLevel & ".aif"
+  [ 60] getglobal 35 ............................ <gPlayedList>
+  [ 62] getmovieprop 37 ......................... <the movieName>
+  [ 64] pushint8 1 .............................. <1>
+  [ 66] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 68] extcall 38 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 70] ret
+end

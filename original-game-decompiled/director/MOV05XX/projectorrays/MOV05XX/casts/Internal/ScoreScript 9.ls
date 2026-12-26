@@ -1,0 +1,3 @@
+on exitFrame
+  bottomg()
+end

@@ -1,0 +1,37 @@
+on startMovie
+  [  0] pushint8 14 ............................. <14>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 20 ............................. <20>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with x = 14 to 20
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] pushzero ................................ <0>
+  [ 15] pushint8 25 ............................. <25>
+  [ 17] set 6 ................................... set the visible of sprite x to 0
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] ret
+end
+
+on hPuppetsOff
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 48 ............................. <48>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with vX = 1 to 48
+  [ 12] getlocal 0 .............................. <vX>
+  [ 14] pushzero ................................ <0>
+  [ 15] pusharglistnoret 2 ...................... <vX, 0>
+  [ 17] extcall 8 ............................... puppetSprite(vX, 0)
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] ret
+end

@@ -1,0 +1,17 @@
+on exitFrame
+  [  0] pushint8 10 ............................. <10>
+  [  2] pusharglist 0 ........................... <>
+  [  4] thebuiltin 27 ........................... <the mouseH>
+  [  6] pushint8 13 ............................. <13>
+  [  8] set 6 ................................... set the locH of sprite 10 to the mouseH
+  [ 10] pushint8 10 ............................. <10>
+  [ 12] pusharglist 0 ........................... <>
+  [ 14] thebuiltin 24 ........................... <the mouseV>
+  [ 16] pushint8 14 ............................. <14>
+  [ 18] set 6 ................................... set the locV of sprite 10 to the mouseV
+  [ 20] pusharglist 0 ........................... <>
+  [ 22] thebuiltin 10 ........................... <the frame>
+  [ 24] pusharglistnoret 1 ...................... <the frame>
+  [ 26] extcall 9 ............................... go(the frame)
+  [ 28] ret
+end

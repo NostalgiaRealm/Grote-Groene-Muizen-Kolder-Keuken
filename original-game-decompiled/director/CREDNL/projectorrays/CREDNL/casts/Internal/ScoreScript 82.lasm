@@ -1,0 +1,6 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"clickedscreen">
+  [  2] pushint8 2 .............................. <2>
+  [  4] set 0 ................................... set the mouseUpScript to "clickedscreen"
+  [  6] ret
+end

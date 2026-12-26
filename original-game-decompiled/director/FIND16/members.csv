@@ -1,0 +1,89 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,script,,score,5,,,,,,,150,0xfbc22,
+1,2,bitmap,dinbgwithlines,,0,640,445,354,209,8,89,21,0xfbd40,BITD:22@0x42010 THUM:171@0xf6204
+1,3,bitmap,DRA-5 .01,,0,46,95,354,209,8,89,24,0xfbda2,BITD:25@0x83e98
+1,4,bitmap,DRA-5 .02,,0,45,95,200,200,8,89,26,0xfbdfe,BITD:27@0x85f8a
+1,5,bitmap,DRA-5 .03,,0,46,95,200,200,8,89,28,0xfbe5a,BITD:29@0x865e6
+1,6,bitmap,DRA-5 .04,,0,53,96,200,200,8,89,30,0xfbeb6,BITD:31@0x86c70
+1,7,bitmap,DRA-5 .05,,0,57,95,200,200,8,89,32,0xfbf12,BITD:33@0x8738e
+1,8,bitmap,"DRA-5 C,G,H .01",,0,54,48,303,175,8,89,34,0xfbf6e,BITD:35@0x809d6
+1,9,bitmap,"DRA-5 C,G,H .03",,0,59,39,303,104,8,89,36,0xfbfd0,BITD:37@0x89f1a
+1,10,bitmap,"DRA-5 C,G,H .05",,0,61,36,200,200,8,89,38,0xfc032,BITD:39@0x8a572
+1,11,bitmap,"DRA-5 C,G,H .07",,0,60,36,354,209,8,89,40,0xfc094,BITD:41@0x8b3a2
+1,12,bitmap,"DRA-5 C,G,H .09",,0,48,48,354,209,8,89,42,0xfc0f6,BITD:43@0x8b888
+1,13,bitmap,dra05cgh.01,,0,25,81,89,98,8,89,44,0xfc158,BITD:45@0x8374c
+1,14,bitmap,dra05cgh.03,,0,16,83,654,264,8,89,46,0xfc1b6,BITD:47@0x8c2ec
+1,15,bitmap,dra05cgh.05,,0,7,83,654,264,8,89,48,0xfc214,BITD:49@0x8c7c6
+1,16,bitmap,dra05cgh.07,,0,17,81,654,264,8,89,50,0xfc272,BITD:51@0x8ca66
+1,17,bitmap,dra05cgh.09,,0,25,76,654,264,8,89,52,0xfc2d0,BITD:53@0x8cf14
+1,18,bitmap,"DRA-5 C,G,H .01",,0,46,76,147,130,8,89,54,0xfc32e,BITD:55@0x830be
+1,19,bitmap,"DRA-5 C,G,H .03",,0,60,63,354,209,8,89,56,0xfc390,BITD:57@0xf12ae
+1,20,bitmap,"DRA-5 C,G,H .05",,0,62,52,393,140,8,89,58,0xfc3f2,BITD:59@0xf18d4
+1,21,bitmap,"DRA-5 C,G,H .07",,0,63,45,200,200,8,89,60,0xfc454,BITD:61@0xf1e42
+1,22,bitmap,"DRA-5 C,G,H .09",,0,61,56,200,200,8,89,62,0xfc4b6,BITD:63@0xf2368
+1,23,bitmap,DRA-5b .01,,0,38,26,200,200,8,89,64,0xfc518,BITD:65@0x85152
+1,24,bitmap,DRA-5b .02,,0,39,25,200,200,8,89,66,0xfc576,BITD:67@0x893cc
+1,25,bitmap,DRA-5b .03,,0,40,29,200,200,8,89,68,0xfc5d4,BITD:69@0x8959a
+1,26,bitmap,DRA-5b .04,,0,40,35,200,200,8,89,70,0xfc632,BITD:71@0x89746
+1,27,bitmap,DRA-5b .05,,0,33,42,200,200,8,89,72,0xfc690,BITD:73@0x89978
+1,28,bitmap,DRA-5c .01,,0,37,43,200,200,8,89,74,0xfc6ee,BITD:75@0x8122c
+1,29,bitmap,DRA-5c .01,,0,36,28,200,200,8,89,76,0xfc74c,BITD:77@0x81130
+1,30,bitmap,DRA-5c .02,,0,36,31,200,200,8,89,78,0xfc7aa,BITD:79@0x88fa0
+1,31,bitmap,DRA-5c .03,,0,37,33,200,200,8,89,80,0xfc808,BITD:81@0x890c0
+1,32,bitmap,DRA-5c .04,,0,33,31,200,200,8,89,82,0xfc866,BITD:83@0x8923a
+1,33,bitmap,DRA-5d .01,,0,46,35,200,200,8,89,84,0xfc8c4,BITD:85@0x848c8
+1,34,bitmap,DRA-5d .02,,0,47,28,200,200,8,89,86,0xfc922,BITD:87@0x858f2
+1,35,bitmap,DRA-5d .03,,0,46,16,200,200,8,89,88,0xfc980,BITD:89@0x85a74
+1,36,bitmap,DRA-5d .04,,0,44,24,200,200,8,89,90,0xfc9de,BITD:91@0x85b44
+1,37,bitmap,DRA-5d .05,,0,35,32,200,200,8,89,92,0xfca3c,BITD:93@0x85c62
+1,38,bitmap,DRA-5d .06,,0,39,34,200,200,8,89,94,0xfca9a,BITD:95@0x85dd0
+1,39,bitmap,DRA-5d underlay for bag,,0,60,59,200,200,8,89,96,0xfcaf8,BITD:97@0x8449c
+1,40,bitmap,DRA-5e .01,,0,33,43,200,200,8,89,98,0xfcb62,BITD:99@0x84a5e
+1,41,bitmap,DRA-5f .01,,0,53,49,200,200,8,89,100,0xfcbc0,BITD:101@0x84c5a
+1,42,bitmap,DRA-5f .02,,0,55,58,200,200,8,89,102,0xfcc1e,BITD:103@0x87b2a
+1,43,bitmap,DRA-5f .03,,0,55,57,200,200,8,89,104,0xfcc7c,BITD:105@0x8802c
+1,44,bitmap,DRA-5f .04,,0,56,56,200,200,8,89,106,0xfccda,BITD:107@0x88548
+1,45,bitmap,DRA-5f .05,,0,56,55,200,200,8,89,108,0xfcd38,BITD:109@0x88a52
+1,46,bitmap,DRA-5f .01,,0,33,21,201,187,8,89,110,0xfcd96,BITD:111@0x85314
+1,47,bitmap,DRA-5f .02,,0,31,20,201,187,8,89,112,0xfcdf4,BITD:113@0x8bcba
+1,48,bitmap,DRA-5f .03,,0,30,20,201,187,8,89,114,0xfce52,BITD:115@0x8be3a
+1,49,bitmap,DRA-5f .04,,0,28,21,201,187,8,89,116,0xfceb0,BITD:117@0x8bf96
+1,50,bitmap,DRA-5f .05,,0,27,24,201,187,8,89,118,0xfcf0e,BITD:119@0x8c11c
+1,51,bitmap,dra02.01c,,0,73,54,200,200,8,89,120,0xfcf6c,BITD:121@0xf296c
+1,52,bitmap,dra01.01f,,0,93,238,200,200,8,89,122,0xfcfc8,BITD:123@0xf2cf8 THUM:174@0xf6a6a
+1,53,bitmap,dra04.01d,,0,73,191,200,200,8,89,125,0xfd024,BITD:126@0xf4270 THUM:176@0xf6d10
+1,54,bitmap,dra04.1b,,0,84,165,200,200,8,89,128,0xfd080,BITD:129@0xf5140 THUM:177@0xf6fb6
+1,55,script,,score,1,,,,,,,131,0xfd0dc,
+1,56,bitmap,,,0,134,62,436,266,8,89,251,0xfd194,BITD:252@0x814c4
+1,57,bitmap,R1 .01,,0,107,237,200,200,8,89,136,0xfd1c4,BITD:137@0xdc0c4 THUM:178@0xf7300
+1,58,bitmap,TT1 .01,,0,108,245,200,200,8,89,139,0xfd21e,BITD:140@0xdfa22 THUM:180@0xf75f8
+1,59,bitmap,TT1 .02,,0,108,245,200,200,8,89,142,0xfd278,BITD:143@0xe1a6a THUM:182@0xf78f0
+1,60,bitmap,TT1 .03,,0,107,244,200,200,8,89,145,0xfd2d2,BITD:146@0xe3a2a THUM:184@0xf7be8
+1,61,bitmap,TT1 .04,,0,107,243,200,200,8,89,148,0xfd32c,BITD:149@0xe5978 THUM:204@0xf7ee0
+1,62,bitmap,TT1 .05,,0,107,244,200,200,8,89,151,0xfd386,BITD:152@0xed332 THUM:205@0xf81d8
+1,63,bitmap,TT1 .05A,,0,107,244,200,200,8,89,154,0xfd3e0,BITD:155@0xe7806 THUM:206@0xf84d0
+1,64,bitmap,TT1 .06,,0,108,246,200,200,8,89,157,0xfd43c,BITD:158@0xef238 THUM:211@0xf87c8
+1,65,bitmap,TT1 .06A,,0,107,244,200,200,8,89,160,0xfd496,BITD:161@0xe9698 THUM:212@0xf8ac0
+1,66,bitmap,TT1 .07A,,0,107,244,200,200,8,89,163,0xfd4f2,BITD:164@0xeb4b0 THUM:213@0xf8db8
+1,67,bitmap,R1 .01,,0,107,237,200,200,8,89,166,0xfd54e,BITD:167@0xdd6e0 THUM:214@0xf90b0
+1,68,script,,score,16,,,,,,,23,0xfd5a8,
+1,69,bitmap,R1 .01,,0,109,239,200,200,8,89,172,0xfd694,BITD:173@0xdecfc THUM:215@0xf93a8
+1,70,sound,Dining.aif,,0,,,,,,,202,0xfd6ee,snd :203@0xabfa
+1,71,sound,Congas,,0,,,,,,,8,0xfd730,snd :13@0x8d46e
+1,72,script,,score,2,,,,,,,14,0xfd76e,
+1,73,script,,score,3,,,,,,,144,0xfd828,
+1,74,script,,score,4,,,,,,,147,0xfd962,
+1,76,script,,score,6,,,,,,,153,0xfda98,
+1,77,script,,score,7,,,,,,,156,0xfdb54,
+1,78,script,,score,8,,,,,,,159,0xfdc8c,
+1,79,script,,score,9,,,,,,,162,0xfddc2,
+1,81,script,,score,11,,,,,,,168,0xfdefa,
+1,82,script,,score,13,,,,,,,209,0xfe034,
+1,83,script,,score,12,,,,,,,210,0xfe16c,
+1,84,script,,score,14,,,,,,,217,0xfe2a4,
+1,85,script,,score,15,,,,,,,275,0xfe370,
+1,86,palette,system,,0,,,,,,,218,0xfe42a,CLUT:219@0xf5bfc
+1,87,bitmap,,,10,641,35,354,209,8,89,197,0xfe468,BITD:198@0x854c4 THUM:199@0xf96a0
+1,89,palette,palette1,,0,,,,,,,225,0xfe7c6,CLUT:226@0xa5f2
+1,93,bitmap,TT1 .01,,0,49,79,322,180,8,89,244,0xfe806,BITD:245@0x8aace
+1,94,bitmap,TT1 .01,,0,51,81,329,212,8,89,246,0xfe860,BITD:247@0x89c32

@@ -1,0 +1,43 @@
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 0 .............................. <"pop">
+  [  4] pusharglistnoret 2 ...................... <1, "pop">
+  [  6] extcall 47 .............................. puppetSound(1, "pop")
+  [  8] pusharglist 0 ........................... <>
+  [ 10] thebuiltin 1 ............................ <the clickOn>
+  [ 12] pushint8 35 ............................. <35>
+  [ 14] get 6 ................................... <the memberNum of sprite the clickOn>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] eq ...................................... <the memberNum of sprite the clickOn = 1>
+  [ 19] jmpifz [ 22] ............................ if the memberNum of sprite the clickOn = 1 then
+  [ 22] getglobal 3 ............................. <array>
+  [ 24] pusharglist 0 ........................... <>
+  [ 26] thebuiltin 1 ............................ <the clickOn>
+  [ 28] pushint8 4 .............................. <4>
+  [ 30] sub ..................................... <the clickOn - 4>
+  [ 31] pushzero ................................ <0>
+  [ 32] pusharglistnoret 3 ...................... <array, the clickOn - 4, 0>
+  [ 34] extcall 2 ............................... setAt(array, the clickOn - 4, 0)
+  [ 36] getglobal 4 ............................. <remaining>
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] sub ..................................... <remaining - 1>
+  [ 41] setglobal 4 ............................. set remaining to remaining - 1
+  [ 43] pushint8 13 ............................. <13>
+  [ 45] pusharglist 1 ........................... <13>
+  [ 47] extcall 5 ............................... <cast 13>
+  [ 49] getglobal 4 ............................. <remaining>
+  [ 51] pusharglist 1 ........................... <remaining>
+  [ 53] extcall 6 ............................... <string(remaining)>
+  [ 55] setobjprop 7 ............................ set the text of cast 13 to string(remaining)
+  [ 57] pushcons 8 .............................. <"eggs">
+  [ 59] pusharglistnoret 1 ...................... <"eggs">
+  [ 61] extcall 8 ............................... go("eggs")
+  [ 63] pusharglist 0 ........................... <>
+  [ 65] thebuiltin 1 ............................ <the clickOn>
+  [ 67] pushzero ................................ <0>
+  [ 68] pushint8 25 ............................. <25>
+  [ 70] set 6 ................................... set the visible of sprite the clickOn to 0
+  [ 72] pusharglistnoret 0 ...................... <>
+  [ 74] extcall 9 ............................... updateStage()
+  [ 76] ret
+end

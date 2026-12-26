@@ -1,0 +1,23 @@
+on mouseDown
+  [  0] pushcons 0 .............................. <"vibes">
+  [  2] pusharglistnoret 1 ...................... <"vibes">
+  [  4] extcall 3 ............................... hilite("vibes")
+  [  6] getglobal 4 ............................. <reject>
+  [  8] jmpifz [ 41] ............................ if reject then
+  [ 11] getglobal 5 ............................. <instrument>
+  [ 13] pushcons 8 .............................. <"Vibes">
+  [ 15] eq ...................................... <instrument = "Vibes">
+  [ 16] jmpifz [ 31] ............................ if instrument = "Vibes" then / else
+  [ 19] pushzero ................................ <0>
+  [ 20] setglobal 4 ............................. set reject to 0
+  [ 22] pushcons 16 ............................. <"Vibes">
+  [ 24] pusharglistnoret 1 ...................... <"Vibes">
+  [ 26] extcall 6 ............................... play frame "Vibes"
+  [ 28] jmp [ 41]
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] setglobal 4 ............................. set reject to 1
+  [ 35] pushcons 24 ............................. <"Reject Vibes">
+  [ 37] pusharglistnoret 1 ...................... <"Reject Vibes">
+  [ 39] extcall 6 ............................... play frame "Reject Vibes"
+  [ 41] ret
+end

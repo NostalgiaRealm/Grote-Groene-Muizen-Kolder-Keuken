@@ -1,0 +1,10 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"askeng">
+  [  2] pusharglist 1 ........................... <"askeng">
+  [  4] extcall 45 .............................. <label("askeng")>
+  [  6] pushint8 1 .............................. <1>
+  [  8] sub ..................................... <label("askeng") - 1>
+  [  9] pusharglistnoret 1 ...................... <label("askeng") - 1>
+  [ 11] extcall 3 ............................... go(label("askeng") - 1)
+  [ 13] ret
+end

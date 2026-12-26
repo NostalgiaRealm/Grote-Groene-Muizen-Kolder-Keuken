@@ -1,0 +1,1107 @@
+movie,castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+EMBEDDED_MMSTART,1,1,1,,score,exitFrame,,,92,0x2118,9
+CREDENG,1,1,2,,score,exitFrame,,,92,0xe4c4,5
+CREDENG,1,2,5,,score,exitFrame,,,92,0xe590,5
+CREDENG,1,3,21,,score,exitFrame,,,92,0xe65c,5
+CREDENG,1,4,22,,score,exitFrame,,,92,0xe726,5
+CREDENG,1,5,24,,score,exitFrame,,,92,0xe7f0,5
+CREDENG,1,6,25,,score,exitFrame,,,92,0xe8a6,5
+CREDENG,1,7,26,,score,exitFrame,,,92,0xe972,5
+CREDENG,1,9,37,,movie,startexit,,x gomarker mymarker,92,0xea8c,87
+CREDENG,1,9,37,,movie,nosave,,,202,0xeafa,5
+CREDENG,1,9,37,,movie,saveit,,x,210,0xeb02,65
+CREDENG,1,9,37,,movie,selectnext,,gomarker mymarker,286,0xeb4e,74
+CREDENG,1,9,37,,movie,entered,,x,376,0xeba8,67
+CREDENG,1,9,37,,movie,saveinfo,,x userName myfile,454,0xebf6,151
+CREDENG,1,9,37,,movie,playcredits,,,632,0xeca8,9
+CREDENG,1,10,73,,score,exitFrame,,,92,0xef76,11
+CREDENG,1,11,75,,movie,clickedscreen,,,92,0xf036,7
+CREDENG,1,12,82,,score,exitFrame,,,92,0xf0e0,7
+CREDENG,1,13,83,,score,exitFrame,,,92,0xf1b2,20
+CREDENG,1,14,260,,score,exitFrame,,,92,0xf294,19
+CREDENG,1,15,262,,score,exitFrame,,,92,0x10fb98,23
+CREDENG,1,16,290,,movie,hilite,instclicked,myinst,92,0xf47a,88
+CREDENG,1,17,31,,score,exitFrame,,,92,0x10fca2,9
+CREDENG,1,18,27,,score,exitFrame,,numofmice i,92,0x10fd5c,121
+CREDENG,1,19,1,,score,enterFrame,,m smkmovie x r,92,0x10ff14,175
+CREDENG,1,20,3,,score,enterFrame,,m smkmovie x r,92,0x11019c,175
+CREDENG,1,21,32,,score,mouseUp,,,92,0x110416,7
+CREDENG,1,22,33,,score,mouseUp,,,92,0x1104c6,12
+CREDNL,1,1,2,,score,exitFrame,,,92,0xd950,5
+CREDNL,1,2,5,,score,exitFrame,,,92,0xda1c,5
+CREDNL,1,3,21,,score,exitFrame,,,92,0xdae8,5
+CREDNL,1,4,22,,score,exitFrame,,,92,0xdbb2,5
+CREDNL,1,5,24,,score,exitFrame,,,92,0xdc7c,5
+CREDNL,1,6,25,,score,exitFrame,,,92,0xdd32,5
+CREDNL,1,7,26,,score,exitFrame,,,92,0xddfe,5
+CREDNL,1,9,37,,movie,startexit,,x gomarker mymarker,92,0xdf18,87
+CREDNL,1,9,37,,movie,nosave,,,202,0xdf86,5
+CREDNL,1,9,37,,movie,saveit,,x,210,0xdf8e,65
+CREDNL,1,9,37,,movie,selectnext,,gomarker mymarker,286,0xdfda,74
+CREDNL,1,9,37,,movie,entered,,x,376,0xe034,67
+CREDNL,1,9,37,,movie,saveinfo,,x userName myfile,454,0xe082,151
+CREDNL,1,9,37,,movie,playcredits,,,632,0xe134,9
+CREDNL,1,10,73,,score,exitFrame,,,92,0xe402,11
+CREDNL,1,11,75,,movie,clickedscreen,,,92,0xe4c2,7
+CREDNL,1,12,82,,score,exitFrame,,,92,0xe56c,7
+CREDNL,1,13,83,,score,exitFrame,,,92,0xe63e,20
+CREDNL,1,14,260,,score,exitFrame,,,92,0xe720,19
+CREDNL,1,15,262,,score,exitFrame,,,92,0x6928,23
+CREDNL,1,16,290,,movie,hilite,instclicked,myinst,92,0xe906,88
+CREDNL,1,17,32,,score,mouseUp,,,92,0x6a32,7
+CREDNL,1,18,31,,score,exitFrame,,,92,0x6ae2,9
+CREDNL,1,19,1,,score,enterFrame,,m smkmovie x r,92,0xffee,175
+CREDNL,1,20,3,,score,exitFrame,,numofmice i,92,0x6e1a,121
+CREDNL,1,21,33,,score,exitFrame,,,92,0x6fd2,24
+CREDNL,1,22,36,,score,mouseUp,,,92,0x70da,12
+EXIT,1,1,98,,score,exitFrame,,,92,0xdf56,5
+EXIT,1,2,99,,score,exitFrame,,,92,0xe022,5
+EXIT,1,3,100,,score,exitFrame,,,92,0xe0ee,5
+EXIT,1,4,101,,score,exitFrame,,,92,0xe1b8,5
+EXIT,1,5,102,,score,exitFrame,,,92,0xe282,5
+EXIT,1,6,103,,score,exitFrame,,,92,0xe34e,5
+EXIT,1,7,104,,score,exitFrame,,,92,0xe418,5
+EXIT,1,8,105,,score,mouseUp,,,92,0xe4e4,5
+EXIT,1,9,106,,score,mouseUp,,,92,0xe57e,5
+EXIT,1,10,107,,score,mouseUp,,,92,0xe618,5
+EXIT,1,11,108,,score,exitFrame,,,92,0xe6b2,5
+EXIT,1,13,110,,movie,startMovie,,path,92,0xe768,45
+EXIT,1,13,110,,movie,stopMovie,,,148,0xe7a0,16
+EXIT,1,15,112,,score,exitFrame,,,92,0xe8d4,26
+EXIT,1,16,113,,score,exitFrame,,,92,0xe9b8,23
+EXIT,1,17,114,,score,exitFrame,,,92,0xeac2,15
+EXIT,1,18,115,,movie,bored,,,92,0xeb84,7
+EXIT,1,19,116,,movie,hilite,instclicked,myinst,92,0xec2e,88
+EXIT,1,20,119,,,exitFrame,,nn,92,0xed36,45
+EXIT,1,21,120,,score,exitFrame,,,92,0xee4a,9
+EXIT,1,22,118,,score,exitFrame,,,92,0xef04,76
+EXIT,1,25,109,,movie,startexit,,x gomarker mymarker,92,0xf068,98
+EXIT,1,25,109,,movie,nosave,,,212,0xf0e0,11
+EXIT,1,25,109,,movie,saveit,,x,228,0xf0f0,79
+EXIT,1,25,109,,movie,selectnext,,gomarker mymarker,320,0xf14c,64
+EXIT,1,25,109,,movie,entered,,x,400,0xf19c,67
+EXIT,1,25,109,,movie,saveinfo,,tmpcastlist ch n nm nm2 x blank savetext,480,0xf1ec,279
+EXIT,1,25,109,,movie,playcredits,,,836,0xf350,19
+FIND1,1,1,21,,score,exitFrame,,,92,0x51d8,9
+FIND1,1,2,22,,score,exitFrame,,,92,0x5292,7
+FIND1,1,3,24,,score,mouseUp,,,92,0x535c,5
+FIND1,1,4,63,,score,mouseUp,,soundnum,92,0x53f6,41
+FIND1,1,5,78,,score,mouseUp,,soundnum,92,0x5508,41
+FIND1,1,6,79,,score,mouseUp,,soundnum,92,0x5616,41
+FIND1,1,7,81,,score,mouseUp,,soundnum,92,0x5728,41
+FIND1,1,8,82,,score,mouseUp,,soundnum,92,0x583e,41
+FIND1,1,9,83,,score,mouseUp,,soundnum,92,0x5950,41
+FIND1,1,10,84,,score,mouseUp,,soundnum,92,0x5a62,41
+FIND1,1,11,85,,score,mouseUp,,,92,0x5b70,7
+FIND1,1,12,86,,score,mouseUp,,soundnum,92,0x5c1e,41
+FIND1,1,13,87,,score,mouseUp,,soundnum,92,0x5d30,41
+FIND1,1,14,91,,score,mouseUp,,soundnum,92,0x5e46,41
+FIND1,1,15,92,,score,exitFrame,,,92,0x5f5c,7
+FIND1,1,16,93,,score,exitFrame,,,92,0x6026,11
+FIND1,1,17,94,,,mouseUp,,,92,0x60fc,127
+FIND1,1,18,95,,score,exitFrame,,,92,0x6290,9
+FIND1,1,19,3,,score,exitFrame,,,92,0x636e,28
+FIND10,1,1,48,,score,exitFrame,,,92,0x7420,9
+FIND10,1,2,49,,score,exitFrame,,,92,0x74da,7
+FIND10,1,3,51,,score,mouseUp,,,92,0x75a4,5
+FIND10,1,4,67,,score,mouseUp,,soundnum,92,0x763e,41
+FIND10,1,5,68,,score,mouseUp,,soundnum,92,0x7754,41
+FIND10,1,6,71,,score,mouseUp,,soundnum,92,0x7866,41
+FIND10,1,7,72,,score,mouseUp,,soundnum,92,0x7978,41
+FIND10,1,8,73,,score,mouseUp,,soundnum,92,0x7a8a,41
+FIND10,1,9,74,,score,mouseUp,,soundnum,92,0x7b9c,41
+FIND10,1,10,75,,score,mouseUp,,soundnum,92,0x7caa,41
+FIND10,1,11,76,,score,mouseUp,,soundnum,92,0x7dbc,41
+FIND10,1,12,77,,score,mouseUp,,soundnum,92,0x7eca,41
+FIND10,1,13,78,,score,mouseUp,,soundnum,92,0x7fdc,41
+FIND10,1,14,79,,score,exitFrame,,,92,0x80ea,9
+FIND10,1,15,80,,score,exitFrame,,,92,0x81c8,7
+FIND10,1,16,84,,,mouseUp,,,92,0x8292,110
+FIND10,1,17,2,,score,exitFrame,,,92,0x83f4,26
+FIND10,1,18,52,,score,exitFrame,,,92,0xe462c,11
+FIND11,1,1,35,,score,exitFrame,,,92,0x8d66,41
+FIND11,1,2,59,,score,exitFrame,,,92,0x8e82,7
+FIND11,1,3,61,,score,mouseDown,,,92,0x8f4c,5
+FIND11,1,4,81,,score,exitFrame,,,92,0x8fe4,9
+FIND11,1,5,86,,score,mouseUp,,soundnum,92,0x15f5b0,41
+FIND11,1,6,87,,score,mouseUp,,soundnum,92,0x15f6c2,41
+FIND11,1,7,88,,score,mouseUp,,soundnum,92,0x15f7d8,41
+FIND11,1,8,89,,score,mouseUp,,soundnum,92,0x15f8e6,41
+FIND11,1,9,90,,score,mouseUp,,soundnum,92,0x15f9fc,41
+FIND11,1,10,91,,score,mouseUp,,soundnum,92,0x15fb0a,41
+FIND11,1,11,92,,score,mouseUp,,soundnum,92,0x15fc1c,41
+FIND11,1,12,97,,score,mouseUp,,soundnum,92,0x15fd32,41
+FIND11,1,13,93,,score,exitFrame,,,92,0x9932,9
+FIND11,1,14,94,,score,exitFrame,,,92,0x9a10,7
+FIND11,1,15,99,,score,mouseUp,,soundnum,92,0x15fe44,41
+FIND11,1,16,101,,,mouseUp,,,92,0x15ff56,110
+FIND11,1,17,63,,score,exitFrame,,,92,0x1600b8,28
+FIND11,1,18,84,,score,exitFrame,,,92,0x16023e,11
+FIND12,1,1,14,,score,exitFrame,,,92,0x7152,9
+FIND12,1,2,19,,score,exitFrame,,,92,0x720c,7
+FIND12,1,3,72,,score,mouseUp,,soundnum,92,0xf5ee0,41
+FIND12,1,4,73,,score,mouseUp,,soundnum,92,0xf5ff2,41
+FIND12,1,5,74,,score,mouseUp,,soundnum,92,0xf6104,41
+FIND12,1,6,75,,score,mouseUp,,soundnum,92,0xf6212,41
+FIND12,1,7,76,,score,mouseUp,,soundnum,92,0xf6320,41
+FIND12,1,8,77,,score,mouseUp,,soundnum,92,0xf6432,41
+FIND12,1,9,78,,score,mouseUp,,soundnum,92,0xf6544,41
+FIND12,1,10,79,,score,mouseUp,,soundnum,92,0xf6656,41
+FIND12,1,11,81,,score,exitFrame,,,92,0x7b66,9
+FIND12,1,12,84,,score,mouseUp,,soundnum,92,0xf6770,41
+FIND12,1,13,85,,score,mouseUp,,soundnum,92,0xf6886,41
+FIND12,1,14,86,,score,mouseUp,,soundnum,92,0xf699c,41
+FIND12,1,15,87,,score,exitFrame,,,92,0x7f86,7
+FIND12,1,16,88,,,mouseUp,,,92,0xf6ab2,110
+FIND12,1,17,11,,score,exitFrame,,,92,0xf6c14,30
+FIND12,1,18,56,,score,exitFrame,,,92,0xf6db2,11
+FIND13,1,1,18,,score,exitFrame,,,92,0x70d0,7
+FIND13,1,2,71,,score,exitFrame,,,92,0x719a,9
+FIND13,1,3,72,,score,mouseUp,,soundnum,92,0xe6908,41
+FIND13,1,4,73,,score,mouseUp,,soundnum,92,0xe6a1a,41
+FIND13,1,5,74,,score,mouseUp,,soundnum,92,0xe6b2c,41
+FIND13,1,6,75,,score,mouseUp,,,92,0xe6c40,7
+FIND13,1,7,76,,score,mouseUp,,,92,0x763a,7
+FIND13,1,8,77,,score,mouseUp,,soundnum,92,0xe6cee,41
+FIND13,1,9,78,,score,mouseUp,,soundnum,92,0xe6e00,41
+FIND13,1,10,79,,score,mouseUp,,soundnum,92,0xe6f1a,41
+FIND13,1,11,80,,score,mouseUp,,soundnum,92,0xe7028,41
+FIND13,1,12,81,,score,exitFrame,,,92,0x7b36,9
+FIND13,1,13,82,,score,exitFrame,,,92,0x7c14,7
+FIND13,1,14,84,,score,mouseUp,,soundnum,92,0xe713a,41
+FIND13,1,15,86,,,mouseUp,,,92,0xe724c,110
+FIND13,1,16,11,,score,exitFrame,,,92,0xe73ae,28
+FIND13,1,17,40,,score,exitFrame,,,92,0xe7536,11
+FIND14,1,1,38,,score,exitFrame,,,92,0x716e,5
+FIND14,1,2,39,,score,exitFrame,,,92,0x7224,7
+FIND14,1,3,57,,score,exitFrame,,,92,0x72ee,9
+FIND14,1,4,58,,score,mouseUp,,soundnum,92,0xe9c28,41
+FIND14,1,5,59,,score,mouseUp,,soundnum,92,0xe9d3e,41
+FIND14,1,6,60,,score,mouseUp,,soundnum,92,0xe9e54,41
+FIND14,1,7,61,,score,mouseUp,,soundnum,92,0xe9f6a,41
+FIND14,1,8,62,,score,mouseUp,,soundnum,92,0xea080,41
+FIND14,1,9,63,,score,mouseUp,,soundnum,92,0xea192,41
+FIND14,1,10,64,,score,mouseUp,,soundnum,92,0xea2a0,41
+FIND14,1,11,65,,score,mouseUp,,soundnum,92,0xea3b6,41
+FIND14,1,12,67,,score,mouseUp,,soundnum,92,0xea4c4,41
+FIND14,1,13,69,,score,mouseUp,,soundnum,92,0xea5da,41
+FIND14,1,14,70,,score,exitFrame,,,92,0x7e74,7
+FIND14,1,15,71,,score,exitFrame,,,92,0x7f3e,9
+FIND14,1,16,75,,,mouseUp,,,92,0x801c,110
+FIND14,1,17,72,,score,exitFrame,,,92,0xea6f4,30
+FIND14,1,18,76,,score,exitFrame,,,92,0xea898,11
+FIND15,1,1,3,,score,exitFrame,,,92,0x6a5a,7
+FIND15,1,2,57,,score,exitFrame,,,92,0x6b24,9
+FIND15,1,3,58,,score,exitFrame,,,92,0x6bde,9
+FIND15,1,4,59,,score,mouseUp,,soundnum,92,0x6cbc,41
+FIND15,1,5,60,,score,mouseUp,,soundnum,92,0x6dca,41
+FIND15,1,6,61,,score,mouseUp,,soundnum,92,0x6edc,41
+FIND15,1,7,62,,score,mouseUp,,soundnum,92,0x6fee,41
+FIND15,1,8,63,,score,mouseUp,,soundnum,92,0x7104,41
+FIND15,1,9,64,,score,mouseUp,,soundnum,92,0x721a,41
+FIND15,1,10,66,,score,mouseUp,,soundnum,92,0x7330,41
+FIND15,1,11,68,,score,mouseUp,,soundnum,92,0x7446,41
+FIND15,1,12,70,,score,mouseUp,,soundnum,92,0x7558,41
+FIND15,1,13,71,,score,exitFrame,,,92,0x766a,7
+FIND15,1,14,73,,,mouseUp,,,92,0x7734,110
+FIND15,1,15,1,,score,exitFrame,,,92,0x7896,28
+FIND15,1,16,37,,score,exitFrame,,,92,0x7a20,11
+FIND16,1,1,55,,score,exitFrame,,,92,0x75a8,7
+FIND16,1,2,72,,score,exitFrame,,,92,0x7672,9
+FIND16,1,3,73,,score,mouseUp,,soundnum,92,0x772c,41
+FIND16,1,4,74,,score,mouseUp,,soundnum,92,0x783e,41
+FIND16,1,5,1,,score,exitFrame,,,92,0x794c,28
+FIND16,1,6,76,,score,mouseUp,,,92,0x7ace,1
+FIND16,1,7,77,,score,mouseUp,,soundnum,92,0x7b64,41
+FIND16,1,8,78,,score,mouseUp,,soundnum,92,0x7c76,41
+FIND16,1,9,79,,score,mouseUp,,soundnum,92,0x7d84,41
+FIND16,1,10,87,,,mouseUp,,,92,0x7e96,110
+FIND16,1,11,81,,score,mouseUp,,soundnum,92,0x7ff8,41
+FIND16,1,12,83,,score,mouseUp,,soundnum,92,0x810a,41
+FIND16,1,13,82,,score,mouseUp,,soundnum,92,0x821c,41
+FIND16,1,14,84,,score,exitFrame,,,92,0x832e,9
+FIND16,1,15,85,,score,exitFrame,,,92,0x840c,7
+FIND16,1,16,68,,score,exitFrame,,,92,0xfea46,11
+FIND17,1,1,12,,score,exitFrame,,,92,0x6cca,7
+FIND17,1,2,21,,score,exitFrame,,,92,0x6d94,5
+FIND17,1,3,54,,score,exitFrame,,,92,0x6e4a,9
+FIND17,1,4,55,,score,mouseUp,,soundnum,92,0x6f04,41
+FIND17,1,5,56,,score,mouseUp,,soundnum,92,0x701a,41
+FIND17,1,6,57,,score,mouseUp,,soundnum,92,0x7130,41
+FIND17,1,7,58,,score,mouseUp,,soundnum,92,0x7242,41
+FIND17,1,8,59,,score,mouseUp,,soundnum,92,0x7354,41
+FIND17,1,9,60,,score,mouseUp,,soundnum,92,0x7466,41
+FIND17,1,10,61,,score,mouseUp,,soundnum,92,0x757c,41
+FIND17,1,11,62,,score,mouseUp,,soundnum,92,0x768e,41
+FIND17,1,12,64,,score,mouseUp,,soundnum,92,0x77a0,41
+FIND17,1,13,65,,score,exitFrame,,,92,0x78b6,7
+FIND17,1,14,67,,score,exitFrame,,,92,0x7980,9
+FIND17,1,15,69,,,mouseUp,,,92,0x7a4c,110
+FIND17,1,16,51,,score,exitFrame,,,92,0x7bae,28
+FIND17,1,17,70,,score,exitFrame,,,92,0xe16c6,11
+FIND18,1,1,17,,score,exitFrame,,,92,0x8f88,7
+FIND18,1,2,82,Vibes,,mouseDown,,,92,0x9052,42
+FIND18,1,3,86,Vibes,,mouseDown,,,92,0x916c,42
+FIND18,1,4,65,,score,exitFrame,,,92,0x9286,9
+FIND18,1,5,89,,score,mouseUp,,soundnum,92,0x9340,41
+FIND18,1,6,90,,score,mouseUp,,soundnum,92,0x944e,41
+FIND18,1,7,91,,score,mouseUp,,soundnum,92,0x9564,41
+FIND18,1,8,92,,score,mouseUp,,soundnum,92,0x967a,41
+FIND18,1,9,93,,score,mouseUp,,soundnum,92,0x978c,41
+FIND18,1,10,94,,score,mouseUp,,soundnum,92,0x989e,41
+FIND18,1,11,95,,score,mouseUp,,soundnum,92,0x99ac,41
+FIND18,1,12,97,,score,mouseUp,,soundnum,92,0x9ac6,41
+FIND18,1,13,99,,score,mouseUp,,soundnum,92,0x9bd8,41
+FIND18,1,14,100,,score,exitFrame,,,92,0x9cee,7
+FIND18,1,15,105,,score,exitFrame,,,92,0x9db8,9
+FIND18,1,16,110,,,mouseUp,,,92,0x9e96,110
+FIND18,1,17,1,,score,exitFrame,,,92,0x9ff8,28
+FIND18,1,18,84,,score,exitFrame,,,92,0x13e9be,11
+FIND19,1,1,2,,score,exitFrame,,,92,0x5dbc,7
+FIND19,1,2,64,,,mouseUp,,,92,0x5e86,110
+FIND19,1,3,51,,score,exitFrame,,,92,0x5fe8,9
+FIND19,1,4,52,,score,mouseUp,,soundnum,92,0x60a2,41
+FIND19,1,5,53,,score,mouseUp,,soundnum,92,0x61b4,41
+FIND19,1,6,54,,score,mouseUp,,soundnum,92,0x62ca,41
+FIND19,1,7,55,,score,mouseUp,,soundnum,92,0x63e0,41
+FIND19,1,8,56,,score,mouseUp,,soundnum,92,0x64f2,41
+FIND19,1,9,57,,score,mouseUp,,soundnum,92,0x6600,41
+FIND19,1,10,58,,score,mouseUp,,soundnum,92,0x6716,41
+FIND19,1,11,59,,score,mouseUp,,soundnum,92,0x6824,41
+FIND19,1,12,60,,score,mouseUp,,soundnum,92,0x6932,41
+FIND19,1,13,50,,score,exitFrame,,,92,0x6a44,7
+FIND19,1,14,62,,score,exitFrame,,,92,0x6b0e,9
+FIND19,1,15,1,,score,exitFrame,,,92,0x6bec,28
+FIND19,1,16,35,,score,exitFrame,,,92,0x10a64e,11
+FIND2,1,1,16,,score,exitFrame,,,92,0x7890,7
+FIND2,1,2,75,,score,mouseUp,,soundnum,92,0x156ad0,41
+FIND2,1,3,76,,score,mouseUp,,soundnum,92,0x156be2,41
+FIND2,1,4,79,,score,mouseUp,,soundnum,92,0x156cf4,41
+FIND2,1,5,80,,score,mouseUp,,soundnum,92,0x156e0a,41
+FIND2,1,6,81,,score,mouseUp,,soundnum,92,0x156f1c,41
+FIND2,1,7,82,,score,mouseUp,,soundnum,92,0x15702e,41
+FIND2,1,8,83,,score,mouseUp,,soundnum,92,0x157140,41
+FIND2,1,9,84,,score,mouseUp,,soundnum,92,0x157252,41
+FIND2,1,10,85,,score,mouseUp,,soundnum,92,0x157360,41
+FIND2,1,11,86,,score,exitFrame,,,92,0x8300,7
+FIND2,1,12,87,,score,exitFrame,,,92,0x83ca,9
+FIND2,1,13,77,,score,exitFrame,,,92,0x8484,9
+FIND2,1,14,93,,,mouseUp,,,92,0x157476,127
+FIND2,1,15,43,,score,exitFrame,,,92,0x15760a,28
+FIND2,1,16,90,,score,exitFrame,,,92,0x157790,11
+FIND3,1,1,16,,score,exitFrame,,,92,0x7252,7
+FIND3,1,2,62,,score,mouseUp,,soundnum,92,0xe1424,41
+FIND3,1,3,63,,score,mouseUp,,,92,0x7432,7
+FIND3,1,4,64,,score,mouseUp,,soundnum,92,0xe153a,41
+FIND3,1,5,65,,score,mouseUp,,soundnum,92,0xe164c,41
+FIND3,1,6,66,,score,mouseUp,,soundnum,92,0xe175a,41
+FIND3,1,7,67,,score,mouseUp,,soundnum,92,0xe186c,41
+FIND3,1,8,69,,score,mouseUp,,soundnum,92,0xe197e,41
+FIND3,1,9,70,,score,mouseUp,,soundnum,92,0xe1a94,41
+FIND3,1,10,71,,score,mouseUp,,soundnum,92,0xe1baa,41
+FIND3,1,11,72,,score,mouseUp,,soundnum,92,0xe1cc0,41
+FIND3,1,12,74,,score,mouseUp,,soundnum,92,0xe1dd6,41
+FIND3,1,13,75,,score,exitFrame,,,92,0x7e92,7
+FIND3,1,14,76,,score,exitFrame,,,92,0x7f5c,9
+FIND3,1,15,77,,score,exitFrame,,,92,0xe1eec,9
+FIND3,1,16,79,,,mouseUp,,,92,0xe1fca,110
+FIND3,1,17,59,,score,exitFrame,,,92,0xe212c,28
+FIND3,1,18,83,,score,exitFrame,,,92,0xe22ba,11
+FIND4,1,1,9,,score,exitFrame,,,92,0x7584,7
+FIND4,1,2,72,,score,mouseUp,,soundnum,92,0x13e626,41
+FIND4,1,3,73,,score,mouseUp,,soundnum,92,0x13e73c,41
+FIND4,1,4,74,,score,mouseUp,,soundnum,92,0x13e84e,41
+FIND4,1,5,75,,score,mouseUp,,soundnum,92,0x13e964,41
+FIND4,1,6,71,,score,mouseUp,,soundnum,92,0x13ea76,41
+FIND4,1,7,77,,score,mouseUp,,soundnum,92,0x13eb88,41
+FIND4,1,8,78,,score,mouseUp,,soundnum,92,0x13ec9e,41
+FIND4,1,9,80,,score,mouseUp,,soundnum,92,0x13edb4,41
+FIND4,1,10,81,,score,mouseUp,,soundnum,92,0x13eec6,41
+FIND4,1,11,83,,score,exitFrame,,,92,0x8000,7
+FIND4,1,12,84,,score,exitFrame,,,92,0x80ca,9
+FIND4,1,13,85,,score,exitFrame,,,92,0x8184,9
+FIND4,1,14,91,,,mouseUp,,,92,0x13efd8,110
+FIND4,1,15,8,,score,exitFrame,,,92,0x13f13a,28
+FIND4,1,16,68,,score,exitFrame,,,92,0x13f2c6,11
+FIND5,1,1,9,,score,exitFrame,,,92,0x7a60,5
+FIND5,1,2,60,,score,exitFrame,,,92,0x7b16,7
+FIND5,1,3,62,,score,mouseUp,,,92,0x7be0,5
+FIND5,1,4,63,,score,exitFrame,,,92,0x7c7a,5
+FIND5,1,5,85,,score,exitFrame,,,92,0x7d30,9
+FIND5,1,6,86,,score,mouseUp,,soundnum,92,0x104812,41
+FIND5,1,7,87,,score,mouseUp,,soundnum,92,0x104924,41
+FIND5,1,8,88,,score,mouseUp,,soundnum,92,0x104a36,41
+FIND5,1,9,89,,score,mouseUp,,soundnum,92,0x104b48,41
+FIND5,1,10,91,,score,mouseUp,,soundnum,92,0x104c5a,41
+FIND5,1,11,92,,score,mouseUp,,soundnum,92,0x104d6c,41
+FIND5,1,12,93,,score,mouseUp,,soundnum,92,0x104e7e,41
+FIND5,1,13,94,,score,mouseUp,,soundnum,92,0x104f90,41
+FIND5,1,14,95,,score,mouseUp,,soundnum,92,0x1050a6,41
+FIND5,1,15,96,,score,mouseUp,,soundnum,92,0x1051bc,41
+FIND5,1,16,97,,score,exitFrame,,soundnum,92,0x1052ce,41
+FIND5,1,17,100,,score,exitFrame,,,92,0x1053fc,9
+FIND5,1,18,102,,,mouseUp,,,92,0x1054de,110
+FIND5,1,19,22,,score,exitFrame,,,92,0x105640,30
+FIND5,1,20,23,,score,exitFrame,,,92,0x1057dc,11
+FIND6,1,1,11,,score,exitFrame,,,92,0x5a0c,9
+FIND6,1,2,17,,score,exitFrame,,,92,0x5ac6,7
+FIND6,1,3,18,,score,exitFrame,,,92,0x5b90,7
+FIND6,1,4,19,,score,exitFrame,,,92,0x5c5a,7
+FIND6,1,5,20,,score,exitFrame,,,92,0x5d24,7
+FIND6,1,6,21,,score,exitFrame,,,92,0x101be6,7
+FIND6,1,7,22,,score,exitFrame,,,92,0x5eb8,7
+FIND6,1,8,23,,score,mouseUp,,soundnum,92,0x101cb0,41
+FIND6,1,9,24,,score,mouseUp,,soundnum,92,0x101dc2,41
+FIND6,1,10,25,,score,mouseUp,,soundnum,92,0x101ed4,41
+FIND6,1,11,26,,score,mouseUp,,soundnum,92,0x101fe6,41
+FIND6,1,12,27,,score,mouseUp,,soundnum,92,0x102100,41
+FIND6,1,13,28,,score,mouseUp,,soundnum,92,0x10220e,41
+FIND6,1,14,49,,score,exitFrame,,,92,0x102328,9
+FIND6,1,15,57,,,mouseUp,,,92,0x10240a,110
+FIND6,1,16,56,,score,exitFrame,,,92,0x10256c,22
+FIND6,1,17,58,,score,exitFrame,,,92,0x1026ba,11
+FIND7,1,1,13,,score,exitFrame,,,92,0x724c,7
+FIND7,1,2,37,,score,mouseDown,,,92,0x7316,5
+FIND7,1,3,53,,,mouseDown,,,92,0x73ae,42
+FIND7,1,4,60,,score,exitFrame,,,92,0x74c8,9
+FIND7,1,5,61,,score,mouseUp,,soundnum,92,0x12fede,41
+FIND7,1,6,62,,score,mouseUp,,soundnum,92,0x12fff4,41
+FIND7,1,7,63,,score,mouseUp,,soundnum,92,0x130106,41
+FIND7,1,8,64,,score,mouseUp,,soundnum,92,0x130218,41
+FIND7,1,9,65,,score,mouseUp,,soundnum,92,0x13032a,41
+FIND7,1,10,66,,score,mouseUp,,soundnum,92,0x13043c,41
+FIND7,1,11,67,,score,mouseUp,,soundnum,92,0x13054e,41
+FIND7,1,12,68,,score,mouseUp,,soundnum,92,0x130664,41
+FIND7,1,13,70,,score,mouseUp,,soundnum,92,0x13077a,41
+FIND7,1,14,72,,score,mouseUp,,soundnum,92,0x130890,41
+FIND7,1,15,73,,score,exitFrame,,,92,0x804a,7
+FIND7,1,16,74,,score,exitFrame,,,92,0x1309a6,11
+FIND7,1,17,75,,,mouseUp,,,92,0x130a7c,110
+FIND7,1,18,76,,score,exitFrame,,,92,0x130bde,9
+FIND7,1,19,12,,score,exitFrame,,,92,0x130cbc,28
+FIND8,1,1,19,,score,exitFrame,,,92,0x6dbe,9
+FIND8,1,2,47,,score,mouseUp,,,92,0x6e78,5
+FIND8,1,3,48,,score,exitFrame,,,92,0x6f12,7
+FIND8,1,4,63,,score,mouseUp,,soundnum,92,0x4b24,41
+FIND8,1,5,68,,score,mouseUp,,soundnum,92,0x4c3a,41
+FIND8,1,6,69,,score,mouseUp,,soundnum,92,0x4d48,41
+FIND8,1,7,70,,score,mouseUp,,soundnum,92,0x4e5a,41
+FIND8,1,8,71,,score,mouseUp,,soundnum,92,0x4f6c,41
+FIND8,1,9,72,,score,mouseUp,,soundnum,92,0x507e,41
+FIND8,1,10,73,,score,mouseUp,,soundnum,92,0x518c,41
+FIND8,1,11,74,,score,mouseUp,,soundnum,92,0x529e,41
+FIND8,1,12,75,,score,mouseUp,,soundnum,92,0x53b4,41
+FIND8,1,13,76,,score,exitFrame,,,92,0x7986,9
+FIND8,1,14,78,,score,exitFrame,,,92,0x54ce,7
+FIND8,1,15,80,,,mouseUp,,,92,0x5598,110
+FIND8,1,16,45,,score,exitFrame,,,92,0x56fa,28
+FIND8,1,17,50,,score,exitFrame,,,92,0x5882,11
+FIND9,1,1,18,,score,exitFrame,,,92,0x6e3a,7
+FIND9,1,2,63,,score,exitFrame,,,92,0x6f04,9
+FIND9,1,3,66,,score,mouseUp,,soundnum,92,0xec456,41
+FIND9,1,4,67,,score,mouseUp,,soundnum,92,0xec56c,41
+FIND9,1,5,68,,score,mouseUp,,soundnum,92,0xec67e,41
+FIND9,1,6,69,,score,mouseUp,,soundnum,92,0xec78c,41
+FIND9,1,7,70,,score,mouseUp,,soundnum,92,0xec89e,41
+FIND9,1,8,71,,score,mouseUp,,soundnum,92,0xec9b4,41
+FIND9,1,9,72,,score,mouseUp,,soundnum,92,0xecac6,41
+FIND9,1,10,73,,score,mouseUp,,soundnum,92,0xecbdc,41
+FIND9,1,11,75,,score,mouseUp,,soundnum,92,0xeccf2,41
+FIND9,1,12,76,,score,exitFrame,,,92,0x7974,7
+FIND9,1,13,77,,score,exitFrame,,,92,0xece0c,9
+FIND9,1,14,79,,,mouseUp,,,92,0xeceea,110
+FIND9,1,15,1,,score,exitFrame,,,92,0xed04c,30
+FIND9,1,16,48,,score,exitFrame,,,92,0xed1ec,11
+MENU1,1,1,16,,score,mouseUp,,,92,0x1f8d4,16
+MENU1,1,2,19,,score,mouseUp,,,92,0x1f97c,16
+MENU1,1,3,23,,score,mouseUp,,,92,0x1fa24,16
+MENU1,1,4,54,,score,mouseUp,,,92,0x1e760,25
+MENU1,1,5,55,,score,mouseUp,,,92,0x1e840,25
+MENU1,1,6,57,,score,mouseUp,,,92,0x1e920,25
+MENU1,1,7,58,,score,mouseUp,,,92,0x1ea00,25
+MENU1,1,8,59,,score,mouseUp,,,92,0x1eae0,25
+MENU1,1,9,60,,score,mouseUp,,,92,0x1ebc0,25
+MENU1,1,10,62,,score,mouseUp,,,92,0x1eca0,25
+MENU1,1,11,63,,score,mouseUp,,,92,0x1ed80,25
+MENU1,1,12,101,,score,mouseUp,,,92,0x1ee62,25
+MENU1,1,13,113,,score,mouseUp,,,92,0x1ef44,25
+MENU1,1,14,115,,score,mouseUp,,,92,0x2034a,7
+MENU1,1,15,117,,score,mouseUp,,,92,0x203fa,7
+MENU1,1,16,118,,score,mouseUp,,,92,0x1f026,25
+MENU1,1,17,119,,score,mouseUp,,,92,0x20584,7
+MENU1,1,19,137,,score,mouseUp,,,92,0x1f28e,25
+MENU1,1,20,144,,score,mouseUp,,,92,0x1f370,25
+MENU1,1,21,145,,score,mouseUp,,,92,0x1f452,25
+MENU1,1,22,146,,score,mouseUp,,,92,0x2095a,16
+MENU1,1,23,147,,score,mouseUp,,,92,0x20a02,16
+MENU1,1,24,148,,score,mouseUp,,,92,0x20aaa,16
+MENU1,1,25,149,,score,exitFrame,,,92,0x20b52,7
+MENU1,1,26,150,,score,exitFrame,,,92,0x1f534,9
+MENU1,1,27,151,,movie,initialisesmacker,,s m smkmovie x r,92,0x1facc,218
+MENU1,1,27,151,,movie,endsmacker,,smkmovie x r,364,0x1fbdc,163
+MENU1,1,28,152,,score,exitFrame,,,92,0x21170,5
+MENU1,1,29,154,,score,mouseUp,,,92,0x21226,7
+MENU1,1,30,155,,score,exitFrame,,,92,0x1f5ee,28
+MENU1,1,31,159,,movie,startMovie,,path,92,0x1ff9e,92
+MENU1,1,31,159,,movie,stopMovie,,,202,0x2000c,23
+MENU1,1,31,159,,movie,clear_most_globals,,localspritelist locallevel localplayedlist language,228,0x20026,37
+MENU1,1,33,161,,score,exitFrame,,,92,0x20c1c,102
+MENU1,1,34,163,,score,exitFrame,,nn,92,0x20634,108
+MENU1,1,35,164,,score,exitFrame,,,92,0x21bc0,9
+MENU1,1,36,167,,score,mouseUp,,,92,0x21c7c,14
+MENU1,1,37,168,,score,mouseUp,,,92,0x1f6fa,7
+MENU1,1,38,169,,score,exitFrame,,n x l,92,0x20f14,108
+MENU1,1,39,171,,score,exitFrame,,,92,0x21fa4,9
+MENU1,1,40,172,,score,mouseDown,,,92,0x2205e,7
+MENU1,1,40,172,,score,mouseUp,,x mem gsaved,106,0x2206c,86
+MENU1,1,41,173,,score,exitFrame,,,92,0x221c0,19
+MENU1,1,42,175,loadgame?,,exitFrame,,nn,92,0x2229a,45
+MENU1,1,43,176,selectagame,,exitFrame,,nn,92,0x223ae,45
+MENU1,1,44,226,,,mouseUp,,,92,0x224c2,118
+MENU1,1,45,52,,,mouseUp,,,92,0x22620,99
+MENU1,1,46,99,,score,mouseUp,,,92,0x1f7aa,25
+MENU1,1,47,174,,score,mouseUp,,,92,0x212d4,25
+MENU1,1,48,177,loadgameE,,exitFrame,,nn,92,0x22916,45
+MENU1,1,49,178,selectagameE,,exitFrame,,nn,92,0x22a2a,45
+MENU1,1,50,185,,score,mouseUp,,,92,0x22b3e,7
+MENU1,1,51,186,,score,mouseUp,,,92,0x22bee,14
+MENU1,1,52,188,,score,mouseUp,,,92,0x213b6,25
+MENU1,1,72,189,,score,exitFrame,,,92,0x21498,31
+MENU1,2,1,1,,score,mouseUp,,,92,0x23218,25
+MENU1,2,2,2,,score,exitFrame,,x numofmice i spr,92,0x23db8,230
+MENU1,2,3,3,,score,exitFrame,,,92,0x23ff0,33
+MENU1,2,22,25,,score,mouseUp,,,92,0x278fe,16
+MENU1,2,24,27,,score,exitFrame,,,92,0x27a54,9
+MENU1,2,25,28,,score,mouseUp,,,92,0x240ca,25
+MENU1,2,26,32,,score,mouseUp,,,92,0x241ac,25
+MMSTART,1,1,1,,score,exitFrame,,,92,0x2166,9
+MOV01XX,1,1,21,,score,enterFrame,,a,92,0x82aa,107
+MOV01XX,1,1,21,,score,exitFrame,,,232,0x8336,5
+MOV01XX,1,2,22,,score,mouseUp,,j,92,0x6190,158
+MOV01XX,1,3,31,,movie,glevel1,,r,92,0x6312,649
+MOV01XX,1,4,32,,movie,glevel2,,r,92,0x88d8,697
+MOV01XX,1,5,33,,movie,glevel3,,r,92,0x8c3e,551
+MOV01XX,1,6,34,,score,mouseUp,,,92,0x67ae,7
+MOV01XX,1,7,35,,score,exitFrame,,,92,0x8fe0,5
+MOV01XX,1,8,36,,score,enterFrame,,a,92,0x6652,71
+MOV01XX,1,8,36,,score,exitFrame,,,196,0x66ba,5
+MOV01XX,1,9,37,,score,exitFrame,,,92,0x91f2,12
+MOV01XX,1,9,37,,score,mouseUp,,,106,0x9200,7
+MOV01XX,1,10,38,,movie,moveone,,winner a sq,92,0x685c,326
+MOV01XX,1,11,39,,movie,moveback,,,92,0x95d8,65
+MOV01XX,1,12,40,,score,exitFrame,,,92,0x96c4,12
+MOV01XX,1,12,40,,score,mouseUp,,,106,0x96d2,7
+MOV01XX,1,13,45,,score,exitFrame,,,92,0x701c,110
+MOV01XX,1,14,50,startmovie,movie,startMovie,,,92,0x9912,5
+MOV01XX,1,14,50,startmovie,movie,hPuppetsOff,,vX,102,0x991c,29
+MOV01XX,1,15,51,,,mouseUp,,,92,0x6c38,139
+MOV01XX,1,16,52,,score,exitFrame,,,92,0x9b6e,9
+MOV01XX,1,17,55,,score,exitFrame,,,92,0x9c3a,25
+MOV01XX,1,18,24,,score,mouseUp,,,92,0x6b4c,15
+MOV01XX,1,19,19,,score,exitFrame,,,92,0x6dcc,53
+MOV01XX,1,20,20,,score,exitFrame,,,92,0x6f60,12
+MOV02XX,1,1,3,,score,mouseUp,,,92,0x15074,47
+MOV02XX,1,2,5,,score,exitFrame,,,92,0x1513e,11
+MOV02XX,1,3,8,,score,mouseUp,,,92,0x15210,5
+MOV02XX,1,5,234,,movie,hPuppetsOff,,vX,92,0x152aa,29
+MOV02XX,1,5,234,,movie,hCountTime,x,,128,0x152ce,24
+MOV02XX,1,5,234,,movie,hPuppetsOff2,,vX,158,0x152ec,29
+MOV02XX,1,5,234,,movie,checksolution,,thehole,194,0x15310,45
+MOV02XX,1,6,235,,score,exitFrame,,,92,0x1547c,10
+MOV02XX,1,7,236,,score,exitFrame,,,92,0xd7fc,32
+MOV02XX,1,8,237,,score,exitFrame,,,92,0xdb1a,30
+MOV02XX,1,9,238,,score,exitFrame,,,92,0xdc1a,41
+MOV02XX,1,10,239,,score,enterFrame,,,92,0xdd1a,71
+MOV02XX,1,15,243,,score,exitFrame,,,92,0x15956,13
+MOV02XX,1,16,2,,score,exitFrame,,,92,0x15a18,481
+MOV02XX,1,18,298,,score,exitFrame,,,92,0x15d4e,13
+MOV02XX,1,19,299,,score,exitFrame,,,92,0x15e22,13
+MOV02XX,1,20,300,,score,exitFrame,,,92,0x15ef6,13
+MOV02XX,1,21,301,,score,exitFrame,,,92,0x15fc8,13
+MOV02XX,1,22,302,,score,exitFrame,,,92,0x1609a,13
+MOV02XX,1,23,303,,score,exitFrame,,,92,0x1616e,13
+MOV02XX,1,24,304,,score,exitFrame,,,92,0x16242,13
+MOV02XX,1,25,305,,score,exitFrame,,,92,0x16304,13
+MOV02XX,1,26,306,,score,exitFrame,,,92,0xde62,109
+MOV02XX,1,27,308,,score,exitFrame,,,92,0x1652a,325
+MOV02XX,1,28,319,,score,exitFrame,,,92,0x16792,331
+MOV02XX,1,29,322,x1off,,mouseUp,,vTmp,92,0x16a00,96
+MOV02XX,1,30,338,x2off,,mouseUp,,vTmp,92,0x16b16,96
+MOV02XX,1,31,324,x3off,,mouseUp,,vTmp,92,0x16c2c,96
+MOV02XX,1,32,325,x4off,,mouseUp,,vTmp,92,0x16d42,96
+MOV02XX,1,33,327,Feet1wst,,mouseUp,,vTmp,92,0x16e58,88
+MOV02XX,1,34,328,Feet3wst,,mouseUp,,vTmp,92,0x16f52,88
+MOV02XX,1,35,329,Feet4wst,,mouseUp,,vTmp,92,0x1704c,88
+MOV02XX,1,36,330,Feet7wst,,mouseUp,,vTmp,92,0x17146,88
+MOV02XX,1,37,240,,,mouseUp,,,92,0x7145a,124
+MOV02XX,1,38,241,,score,exitFrame,,,92,0x1739e,9
+MOV02XX,1,39,242,,score,exitFrame,,,92,0x1746a,25
+MOV02XX,1,40,339,Feet1wst,,mouseUp,,vTmp,92,0x17564,88
+MOV03XX,1,1,2,,score,exitFrame,,,92,0x469e4,5
+MOV03XX,1,2,3,,score,exitFrame,,,92,0x46a9a,25
+MOV03XX,1,3,4,,score,exitFrame,,,92,0x46b94,9
+MOV03XX,1,4,5,,score,exitFrame,,,92,0x46c60,9
+MOV03XX,1,5,6,,score,exitFrame,,,92,0x46d1a,5
+MOV03XX,1,6,10,,score,exitFrame,,,92,0x46dd0,5
+MOV03XX,1,7,17,,score,mouseUp,,,92,0x46e86,8
+MOV03XX,1,8,28,,score,exitFrame,,,92,0x46f2c,5
+MOV03XX,1,9,34,,score,enterFrame,,,92,0x46fe2,54
+MOV03XX,1,9,34,,score,exitFrame,,a,158,0x47024,49
+MOV03XX,1,10,35,,score,mouseDown,,,92,0x47168,191
+MOV03XX,1,11,36,Fruit Check,score,mouseDown,,,92,0x472e4,24
+MOV03XX,1,11,36,Fruit Check,score,mouseUp,,,124,0x47304,85
+MOV03XX,1,14,72,,score,enterFrame,,a dir,92,0x47502,122
+MOV03XX,1,16,80,,score,enterFrame,,,92,0x4769c,61
+MOV03XX,1,17,114,Global Apple Handlers,movie,hApple,,,92,0x477b2,47
+MOV03XX,1,17,114,Global Apple Handlers,movie,hOnBal,Fruit x,vX,152,0x477ee,76
+MOV03XX,1,17,114,Global Apple Handlers,movie,hBack,,,248,0x4784e,27
+MOV03XX,1,17,114,Global Apple Handlers,movie,hAdd,Fruit x,Fweight,282,0x47870,270
+MOV03XX,1,17,114,Global Apple Handlers,movie,endgame,,,626,0x479c8,44
+MOV03XX,1,17,114,Global Apple Handlers,movie,checkifdone,,,686,0x47a04,158
+MOV03XX,1,17,114,Global Apple Handlers,movie,offpuppets,,x,892,0x47ad2,29
+MOV03XX,1,18,115,Global Orange Handlers,movie,hOrange,,,92,0x47dda,47
+MOV03XX,1,19,116,Global Plum Handlers,movie,hPlum,,,92,0x47ecc,47
+MOV03XX,1,20,117,Global Tomato Handlers,movie,htomato,,,92,0x47fba,43
+MOV03XX,1,21,118,Global Straw Handlers,movie,hStraw,,,92,0x480a8,47
+MOV03XX,1,22,164,,score,exitFrame,,,92,0x18904,5
+MOV03XX,1,23,122,Global Vars Script,movie,hFindSpace,Fruit x,vX,92,0x48320,104
+MOV03XX,1,24,125,CheckMasses,movie,startstuff,,,92,0x189ba,87
+MOV03XX,1,24,125,CheckMasses,movie,endrun,,,210,0x18a30,41
+MOV03XX,1,24,125,CheckMasses,movie,SetUp,,vX,260,0x18a62,313
+MOV03XX,1,24,125,CheckMasses,movie,setL1,,,618,0x18bc8,9
+MOV03XX,1,24,125,CheckMasses,movie,setL2,,L2game x,636,0x18bda,260
+MOV03XX,1,24,125,CheckMasses,movie,setL3,,L3game x,932,0x18d02,399
+MOV03XX,1,24,125,CheckMasses,movie,hSetInvisible,,vX,1384,0x18ec6,170
+MOV03XX,1,24,125,CheckMasses,movie,hSetLevel,,tilt x bal tnum mytilt,1580,0x18f8a,604
+MOV03XX,1,25,126,,movie,setuplevels,,LH LV RH RV x difflh difflv diffrh diffrv z,92,0x4842e,583
+MOV03XX,1,26,127,,score,mouseUp,,,92,0x4874a,5
+MOV03XX,1,27,129,,score,enterFrame,,,92,0x4bca8,1
+MOV03XX,1,28,130,Frame Script:SetTask,score,exitFrame,,,92,0x4bd5c,41
+MOV03XX,1,29,131,,score,enterFrame,,,92,0x4be42,5
+MOV03XX,1,30,132,,score,mouseUp,,,92,0x4bef6,26
+MOV03XX,1,31,139,,,mouseUp,,n,92,0x4bfaa,159
+MOV03XX,1,32,152,,score,mouseUp,,vX Fruit Fweight,92,0x4c140,269
+MOV04XX,1,1,3,,score,enterFrame,,,92,0x1acc2,70
+MOV04XX,1,1,3,,score,exitFrame,,,176,0x1ad16,9
+MOV04XX,1,2,4,,score,mouseDown,,fnum a z b temp,92,0x90b8,235
+MOV04XX,1,3,5,,score,exitFrame,,a,92,0x1ae14,115
+MOV04XX,1,3,5,,score,keyDown,,z a vX vZ vDone,238,0x1aea6,343
+MOV04XX,1,4,6,,score,exitFrame,,,92,0x967e,13
+MOV04XX,1,7,8,,score,exitFrame,,a,92,0x9752,138
+MOV04XX,1,8,9,,score,exitFrame,,,92,0x1b208,25
+MOV04XX,1,9,10,,movie,startMovie,,,92,0x1b302,19
+MOV04XX,1,9,10,,movie,hPuppetsOff,,vX,120,0x1b31e,29
+MOV04XX,1,9,10,,movie,startgrid,,a horvalue temp b x str vertvalue,156,0x1b342,790
+MOV04XX,1,9,10,,movie,testgrid,,maxnum a blank temp b x,1056,0x1b6c6,316
+MOV04XX,1,9,10,,movie,buildgrid,,a temp z z1 lev b x,1432,0x1b83e,321
+MOV04XX,1,10,56,,,mouseUp,,,92,0x1bb26,118
+MOV04XX,1,11,11,,score,exitFrame,,,92,0xa3b2,9
+MOV04XX,1,12,14,,score,mouseDown,,a,92,0xa47e,35
+MOV04XX,1,14,16,,score,exitFrame,,,92,0xa54a,8
+MOV04XX,1,15,22,,movie,finished,,i finish t j,92,0xa602,120
+MOV04XX,1,15,22,,movie,hCountTime,x,,240,0xa696,24
+MOV04XX,1,16,29,,score,exitFrame,,,92,0xa77a,49
+MOV04XX,1,17,54,,score,mouseUp,,,92,0xa888,19
+MOV04XX,1,18,55,,score,exitFrame,,,92,0xa930,9
+MOV04XX,1,19,94,,score,exitFrame,,i,92,0xa9ea,39
+MOV04XX,1,20,105,,score,exitFrame,,a,92,0xaaca,146
+MOV04XX,1,21,106,,score,exitFrame,,a,92,0xac96,138
+MOV05XX,1,37,32,,score,exitFrame,,,92,0xf548,9
+MOV05XX,1,38,5,,score,exitFrame,,,92,0xf614,25
+MOV05XX,1,39,107,,,mouseUp,,,92,0x7f12,118
+MOV05XX,1,40,30,,score,exitFrame,,,92,0x806e,37
+MOV05XX,1,41,29,,score,mouseUp,,,92,0xf954,7
+MOV05XX,1,42,10,,score,exitFrame,,,92,0xfa04,5
+MOV05XX,1,43,9,,score,exitFrame,,,92,0xfaba,5
+MOV05XX,1,44,8,,score,exitFrame,,,92,0xfb70,7
+MOV05XX,1,45,7,,score,mouseUp,,,92,0xfc3c,14
+MOV05XX,1,46,3,,score,mouseUp,,,92,0x8160,55
+MOV05XX,1,47,1,,movie,startMovie,,z,92,0x823c,204
+MOV05XX,1,47,1,,movie,setlevel,,x y tlist mynum bigtarget unit z,334,0x832e,354
+MOV05XX,1,47,1,,movie,checklevels,,x notready,754,0x84d2,74
+MOV05XX,1,47,1,,movie,fillbigone,,totfill x fillunits q,858,0x853a,119
+MOV05XX,1,47,1,,movie,checklevel3,,z tottarget totfill,1012,0x85d4,84
+MOV05XX,1,47,1,,movie,dowinthing,,x,1122,0x8642,75
+MOV05XX,1,47,1,,movie,dolosething,,,1212,0x869c,47
+MOV05XX,1,47,1,,movie,settlecontents,,tol x theg z,1270,0x86d6,229
+MOV05XX,1,47,1,,movie,moveg,x,posH posV,1542,0x87e6,82
+MOV05XX,1,47,1,,movie,slide,x,stepH stepV q z diffH diffV,1652,0x8854,337
+MOV05XX,1,47,1,,movie,moveoldg,,posH posV,2054,0x89e6,48
+MOV05XX,1,47,1,,movie,bottomg,,theg,2126,0x8a2e,27
+MOV05XX,1,47,1,,movie,fillit,,fill theg,2166,0x8a56,142
+MOV05XX,1,47,1,,movie,wait,n,endtime,2336,0x8b00,22
+MOV05XX,1,47,1,,movie,hPuppetsOff,,x,2366,0x8b1e,33
+MOV05XX,1,48,2,,score,exitFrame,,,92,0x10a1a,9
+MOV06XX,8,1,1,,score,exitFrame,,,92,0x1304c,5
+MOV06XX,8,2,2,,score,exitFrame,,a b t,92,0x13102,453
+MOV06XX,8,3,3,L1 cake script,score,mouseUp,,c s sc adj cc a t n,92,0xe74ec,1064
+MOV06XX,8,4,4,,score,exitFrame,,,92,0xe7b02,106
+MOV06XX,8,5,5,,movie,wrong,,,92,0x13b4e,7
+MOV06XX,8,5,5,,movie,hPuppetsOff,,vX,102,0x13b58,29
+MOV06XX,8,6,8,Restart,score,mouseUp,,lselectedcast x a,92,0xe7c5e,121
+MOV06XX,8,7,9,L2 cake script,score,mouseUp,,c s sc adj cc a t n,92,0x13db2,1062
+MOV06XX,8,8,10,L3 cake script,score,mouseUp,,c s sc adj a t,92,0x143c8,429
+MOV06XX,8,9,80,,score,exitFrame,,,92,0xe7dc8,51
+MOV06XX,8,10,81,,score,enterFrame,,,92,0x147a2,1
+MOV06XX,8,12,83,,score,exitFrame,,,92,0xe7ed0,11
+MOV06XX,8,13,84,,score,mouseUp,,c s sc adj cc a t n,92,0x149b0,1058
+MOV06XX,8,14,87,,,mouseUp,,,92,0xe7fa8,118
+MOV06XX,8,15,88,,score,mouseDown,,,92,0x1511c,5
+MOV06XX,8,15,88,,score,mouseUp,,,100,0x15124,5
+MOV06XX,8,16,89,,score,exitFrame,,,92,0x151e8,9
+MOV06XX,8,17,90,,score,exitFrame,,,92,0x152b4,25
+MOV06XX,8,18,91,level 1 setup ,score,exitFrame,,a,92,0x153ae,170
+MOV06XX,8,19,95,,,mouseUp,,,92,0xe8104,118
+MOV06XX,8,20,98,,,mouseUp,,,92,0xe8260,118
+MOV06XX,8,21,99,,,mouseUp,,,92,0xe83bc,118
+MOV07XX,1,2,13,,score,exitFrame,,,92,0x1006a,9
+MOV07XX,1,3,14,,score,exitFrame,,,92,0x10136,25
+MOV07XX,1,4,17,,score,mouseUp,,,92,0x10230,51
+MOV07XX,1,5,263,,,mouseUp,,,92,0x8602,124
+MOV07XX,2,1,1,,movie,hSetVars,,,92,0x14dbc,26
+MOV07XX,2,1,1,,movie,hCountTime,x,,138,0x14dea,24
+MOV07XX,2,2,2,Global Check scripts,movie,hCheckMix,,,92,0xd2cc,47
+MOV07XX,2,2,2,Global Check scripts,movie,hCheckMix1,,,148,0xd304,92
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix1,,,254,0xd36e,63
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix2,,,330,0xd3ba,63
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix3,,,406,0xd406,63
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix4,,,482,0xd452,63
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix5,,,558,0xd49e,63
+MOV07XX,2,2,2,Global Check scripts,movie,h1Mix6,,,634,0xd4ea,63
+MOV07XX,2,2,2,Global Check scripts,movie,hCheckMix2,,,710,0xd536,92
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix1,,,816,0xd5a0,91
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix2,,,922,0xd60a,91
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix3,,,1028,0xd674,91
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix4,,,1134,0xd6de,91
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix5,,,1240,0xd748,92
+MOV07XX,2,2,2,Global Check scripts,movie,h2Mix6,,,1346,0xd7b2,94
+MOV07XX,2,2,2,Global Check scripts,movie,hCheckMix3,,target,1454,0xd81e,241
+MOV07XX,2,3,3,Level1Tasks,movie,hSetTask,,vX,92,0x15b62,75
+MOV07XX,2,3,3,Level1Tasks,movie,hSetTask1,,vRand,182,0x15bbc,115
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task1,,,312,0x15c3e,52
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task2,,,376,0x15c7e,52
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task3,,,440,0x15cbe,52
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task4,,,504,0x15cfe,52
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task5,,,568,0x15d3e,52
+MOV07XX,2,3,3,Level1Tasks,movie,h1Task6,,,632,0x15d7e,52
+MOV07XX,2,4,4,Level2Tasks,movie,hSetTask2,,vRand,92,0x16056,100
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task1,,,204,0x160c6,47
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task2,,,264,0x16102,47
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task3,,,324,0x1613e,47
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task4,,,384,0x1617a,47
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task5,,,444,0x161b6,47
+MOV07XX,2,4,4,Level2Tasks,movie,h2Task6,,,504,0x161f2,47
+MOV07XX,2,5,5,Level3Tasks,movie,hSetTask3,,vRand,92,0x16430,151
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task1,,,268,0x164e0,23
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task2,,,300,0x16500,23
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task3,,,332,0x16520,23
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task4,,,364,0x16540,23
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task5,,,396,0x16560,23
+MOV07XX,2,5,5,Level3Tasks,movie,h3Task6,,,428,0x16580,23
+MOV07XX,2,6,6,,score,exitFrame,,,92,0x167a2,6
+MOV07XX,2,7,7,,score,exitFrame,,,92,0xdf6c,20
+MOV07XX,2,8,9,,score,mouseUp,,,92,0x16932,7
+MOV07XX,2,9,10,,score,mouseUp,,,92,0x169e4,7
+MOV07XX,2,10,11,,score,mouseUp,,,92,0x16a96,7
+MOV07XX,2,11,12,,score,mouseUp,,,92,0x16b48,7
+MOV07XX,2,12,14,,score,enterFrame,,gSnd,92,0x106a0,109
+MOV07XX,2,12,14,,score,exitFrame,,vX,228,0x10728,41
+MOV07XX,2,13,15,,score,enterFrame,,,92,0x1085c,9
+MOV07XX,2,13,15,,score,exitFrame,,,104,0x10868,9
+MOV07XX,2,13,15,,score,hShowLadles,,,116,0x10874,129
+MOV07XX,2,14,16,,score,exitFrame,,,92,0x10a58,88
+MOV07XX,2,15,17,,score,exitFrame,,,92,0xe312,26
+MOV07XX,2,16,18,startMovie,movie,startMovie,,,92,0x17202,5
+MOV07XX,2,16,18,startMovie,movie,hPuppetsOff,,vX,102,0x1720c,29
+MOV07XX,2,17,21,,score,exitFrame,,,92,0x17300,14
+MOV07XX,2,18,22,,score,exitFrame,,,92,0x173d4,14
+MOV07XX,2,19,23,,score,exitFrame,,,92,0x174a8,14
+MOV07XX,2,20,24,,score,exitFrame,,,92,0x1757c,14
+MOV07XX,2,21,8,,score,exitFrame,,,92,0x17650,8
+MOV08XX,1,1,3,,movie,doit,firstcast lastcast,n,92,0x1037c,39
+MOV08XX,1,2,5,,score,exitFrame,,,92,0x10440,9
+MOV08XX,1,4,163,,score,exitFrame,,,92,0x10502,25
+MOV08XX,1,5,164,,score,exitFrame,,,92,0x105d2,29
+MOV08XX,1,6,165,,movie,startMovie,,n a z,92,0x106a2,621
+MOV08XX,1,6,165,,movie,hPuppetsOff,,vX,826,0x10980,29
+MOV08XX,1,8,167,,score,mouseUp,,,92,0x10bbc,24
+MOV08XX,1,9,168,,score,mouseUp,,,92,0x10c92,31
+MOV08XX,1,10,169,,score,mouseDown,,mypan,92,0x10d70,171
+MOV08XX,1,16,175,,score,exitFrame,,HPositionList VPositionList a go,92,0x10f1a,418
+MOV08XX,1,18,178,,score,exitFrame,,,92,0x11278,57
+MOV08XX,1,19,179,,score,exitFrame,,HFloorList VFloorList h v Animation,92,0x11394,294
+MOV08XX,1,20,180,,score,exitFrame,,,92,0x115b8,26
+MOV08XX,1,21,182,,score,exitFrame,,,92,0x1168a,44
+MOV08XX,1,22,183,,score,exitFrame,,,92,0x117b8,9
+MOV08XX,1,23,187,,score,enterFrame,,a,92,0x11872,37
+MOV08XX,1,23,187,,score,exitFrame,,,140,0x118a2,7
+MOV08XX,1,24,188,,score,exitFrame,,,92,0x1199e,50
+MOV08XX,1,25,189,,score,exitFrame,,HFloorList VFloorList h v z a,92,0x11ab0,335
+MOV08XX,1,26,6,,score,exitFrame,,,92,0x11cec,52
+MOV08XX,1,27,191,,score,exitFrame,,,92,0x11dfe,27
+MOV08XX,1,28,192,,score,exitFrame,,Notes CorrectList N1 CL1 z c,92,0x11ed2,167
+MOV08XX,1,29,193,,score,exitFrame,,,92,0x120e2,52
+MOV08XX,1,30,186,,score,exitFrame,,c cc loc,92,0x121ce,179
+MOV08XX,1,31,207,,score,exitFrame,,,92,0x123b8,26
+MOV08XX,1,32,208,,score,exitFrame,,,92,0x124a2,25
+MOV08XX,1,33,209,,score,exitFrame,,,92,0x1259c,9
+MOV08XX,1,34,210,,score,exitFrame,,,92,0x12668,22
+MOV08XX,1,35,212,,score,exitFrame,,,92,0x1274e,11
+MOV08XX,1,36,213,,score,exitFrame,,x,92,0x1280a,62
+MOV08XX,1,37,214,,,mouseUp,,n,92,0x1292e,152
+MOV08XX,1,39,216,,score,enterFrame,,a,92,0x12b26,37
+MOV08XX,1,39,216,,score,exitFrame,,,140,0x12b56,7
+MOV08XX,1,40,217,,score,enterFrame,,,92,0x12c52,33
+MOV08XX,1,41,2,,score,exitFrame,,,92,0x12d2a,30
+MOV09XX,1,1,74,,score,exitFrame,,z a,92,0xf320,63
+MOV09XX,1,2,75,,score,exitFrame,,,92,0xf42e,131
+MOV09XX,1,3,79,,movie,startMovie,,,92,0xf57a,9
+MOV09XX,1,3,79,,movie,hStart,,a,108,0xf58a,8751
+MOV09XX,1,4,80,,score,mouseDown,,rot a,92,0x11900,225
+MOV09XX,1,5,81,,score,exitFrame,,,92,0x11ad0,25
+MOV09XX,1,6,82,,score,exitFrame,,,92,0x11bca,9
+MOV09XX,1,7,87,,score,exitFrame,,,92,0x11c96,9
+MOV09XX,1,8,88,,score,mouseDown,,,92,0x11d50,56
+MOV09XX,1,10,93,global cube lists,movie,checkresult,,mylist x,92,0x11e3a,225
+MOV09XX,1,10,93,global cube lists,movie,playlosesound,,,356,0x11f42,45
+MOV09XX,1,11,106,,score,enterFrame,,a,92,0x120ce,73
+MOV09XX,1,12,107,,score,enterFrame,,vTmp a,92,0x121e2,163
+MOV09XX,1,13,108,,score,exitFrame,,,92,0x12350,5
+MOV09XX,1,14,110,,score,enterFrame,,vTmp a,92,0x12406,163
+MOV09XX,1,15,115,,,mouseUp,,n,92,0x12574,142
+MOV09XX,1,16,43,,movie,testit,,x z,92,0x126ee,82
+MOV09XX,1,17,45,,score,exitFrame,,,92,0x127e8,37
+MOV10XX,1,1,15,,movie,startMovie,,,92,0x9754,21
+MOV10XX,1,1,15,,movie,endrun,,,136,0x9780,42
+MOV10XX,1,1,15,,movie,SetUp,x,mysetup,186,0x97b2,1360
+MOV10XX,1,1,15,,movie,setupgrid,h v,horpoints add verpoints hor ver x starters typenum q z,1692,0x9d94,493
+MOV10XX,1,1,15,,movie,snaptogrid,,check x myslot mytype,2280,0x9fe0,436
+MOV10XX,1,1,15,,movie,snaptogrid2,,check x myslot mytype,2802,0xa1ea,361
+MOV10XX,1,1,15,,movie,checktype,x,mylist thetype z,3244,0xa3a4,115
+MOV10XX,1,1,15,,movie,checkifright,,,3384,0xa430,98
+MOV10XX,1,1,15,,movie,hPuppetsOff,,vX,3516,0xa4b4,29
+MOV10XX,1,2,16,,score,exitFrame,,,92,0xa95a,9
+MOV10XX,1,3,17,,score,mouseDown,,mnum newcast,92,0xaa14,108
+MOV10XX,1,3,17,,score,mouseUp,,,226,0xaa9a,13
+MOV10XX,1,4,13,,score,exitFrame,,,92,0xab7a,9
+MOV10XX,1,5,14,,score,exitFrame,,,92,0xac46,25
+MOV10XX,1,6,2,,score,exitFrame,,x vR,92,0xad42,109
+MOV10XX,1,7,18,,score,exitFrame,,,92,0xae72,76
+MOV10XX,1,8,19,,,mouseUp,,,92,0xafe0,118
+MOV10XX,1,9,20,,score,mouseDown,,mnum,92,0xb13c,87
+MOV10XX,1,9,20,,score,mouseUp,,,202,0xb1aa,13
+MOV10XX,1,10,23,,score,exitFrame,,,92,0xb29c,5
+MOV11XX,1,2,83,,,mouseUp,,,92,0x8c9e,118
+MOV11XX,1,3,82,,score,exitFrame,,,92,0x8df8,9
+MOV11XX,1,4,87,,score,exitFrame,,,92,0x8ec4,25
+MOV11XX,3,1,6,,score,mouseUp,,vTmp,92,0x9556,49
+MOV11XX,2,1,1,Global Scripts,movie,hCLickitems,,,92,0x1030a,282
+MOV11XX,2,2,2,,movie,hCheckWeight,,vX,92,0x104dc,114
+MOV11XX,2,2,2,,movie,hCalcShelfWeight,,smax shelf vmass myshelf items vX vTmp vA vB vC tar,232,0x10568,786
+MOV11XX,2,3,3,,score,exitFrame,,vX,92,0x109f6,119
+MOV11XX,2,4,4,,score,exitFrame,,,92,0x10b64,44
+MOV11XX,2,5,5,empty channel script,score,mouseUp,,,92,0x10c4a,220
+MOV11XX,2,6,6,,score,exitFrame,,,92,0x10df4,9
+MOV11XX,2,7,7,,score,mouseDown,,,92,0x10eae,174
+MOV11XX,2,8,8,,score,mouseDown,,,92,0x11010,27
+MOV11XX,2,8,8,,score,mouseUp,,,128,0x11034,106
+MOV11XX,2,9,9,,score,exitFrame,,,92,0x11170,9
+MOV11XX,2,10,10,,score,mouseUp,,,92,0x1122a,5
+MOV11XX,2,11,11,,score,enterFrame,,,92,0x112c4,48
+MOV11XX,2,12,12,,score,mouseUp,,,92,0x113ac,33
+MOV11XX,2,13,13,,score,exitFrame,,vX,92,0x11476,60
+MOV11XX,2,14,14,,score,exitFrame,,,92,0x115a0,14
+MOV11XX,2,15,16,,score,enterFrame,,,92,0x1166e,74
+MOV11XX,2,15,16,,score,exitFrame,,,182,0x116c8,69
+MOV11XX,2,16,17,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11840,262
+MOV11XX,2,17,18,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11a1c,262
+MOV11XX,2,18,19,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11bfa,262
+MOV11XX,2,19,20,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11dd6,262
+MOV11XX,2,20,21,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11fb0,262
+MOV11XX,2,21,22,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x1218c,262
+MOV11XX,2,22,23,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12366,262
+MOV11XX,2,23,24,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12542,262
+MOV11XX,2,24,25,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x1271e,262
+MOV11XX,2,25,26,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x128fa,262
+MOV11XX,2,26,27,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12ad6,262
+MOV11XX,2,27,28,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12cb2,262
+MOV11XX,2,28,29,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12e8e,262
+MOV11XX,2,29,30,,movie,startMovie,,,92,0x1306a,5
+MOV11XX,2,29,30,,movie,setstart,,x,102,0x13074,39
+MOV11XX,2,29,30,,movie,hCountTime,x,,152,0x130a6,24
+MOV11XX,2,29,30,,movie,hPuppetsOff,,vX,182,0x130c4,29
+MOV11XX,2,29,30,,movie,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,218,0x130e8,271
+MOV11XX,2,30,31,,score,exitFrame,,,92,0x1338c,5
+MOV12XX,1,1,18,,score,exitFrame,,a,92,0xd760,30
+MOV12XX,1,2,2,,score,mouseUp,,,92,0xd832,1
+MOV12XX,1,3,3,,score,mouseUp,,,92,0xd8c8,1
+MOV12XX,1,4,96,,score,exitFrame,,,92,0xd95e,25
+MOV12XX,1,5,188,StartMovie,movie,startMovie,,z a,92,0xa0f4,1354
+MOV12XX,1,5,188,StartMovie,movie,change,,a,1536,0xa698,638
+MOV12XX,1,5,188,StartMovie,movie,jump,,x move y a z,2230,0xa94e,683
+MOV12XX,1,5,188,StartMovie,movie,jumpleft,,x move y a z,3026,0xac6a,683
+MOV12XX,1,5,188,StartMovie,movie,checkit,,lWinCheck x,3818,0xaf82,180
+MOV12XX,1,5,188,StartMovie,movie,timestart,,,4026,0xb052,26
+MOV12XX,1,5,188,StartMovie,movie,timecheck,,mytime,4060,0xb074,121
+MOV12XX,1,5,188,StartMovie,movie,hPuppetsOff,,vX,4218,0xb112,29
+MOV12XX,1,5,188,StartMovie,movie,hGo,,,4256,0xb138,59
+MOV12XX,1,6,4,,score,exitFrame,,,92,0xee3c,70
+MOV12XX,1,7,97,,score,exitFrame,,,92,0xef3c,16
+MOV12XX,1,8,28,,score,mouseDown,,,92,0xf006,17
+MOV12XX,1,8,28,,score,mouseUp,,x select,118,0xf020,155
+MOV12XX,1,9,110,,,mouseUp,,,92,0xb4b6,122
+MOV12XX,1,10,105,,score,exitFrame,,,92,0xf306,9
+MOV12XX,1,11,104,,score,enterFrame,,,92,0xb726,78
+MOV12XX,1,11,104,,score,exitFrame,,,188,0xb786,15
+MOV12XX,1,12,5,,score,exitFrame,,,92,0xf570,21
+MOV13XX,1,1,4,,score,mouseUp,,,92,0xc2fe,77
+MOV13XX,1,2,5,,score,mouseUp,,myegg found x,92,0x72ba,149
+MOV13XX,1,3,6,,score,enterFrame,,,92,0xc5b8,5
+MOV13XX,1,3,6,,score,exitFrame,,,100,0xc5c0,1
+MOV13XX,1,5,15,,score,mouseUp,,,92,0xc776,77
+MOV13XX,1,7,68,startmovie,movie,startMovie,,,92,0x7464,99
+MOV13XX,1,7,68,startmovie,movie,hPuppetsOff,,vX,218,0x74e2,29
+MOV13XX,1,7,68,startmovie,movie,hSetUp,,a,254,0x7506,145
+MOV13XX,1,8,37,,score,enterFrame,,,92,0xcb3e,71
+MOV13XX,1,9,56,restore script,score,mouseUp,,a,92,0xcc94,115
+MOV13XX,1,10,58,,score,mouseUp,,a,92,0xcdb4,115
+MOV13XX,1,11,65,,score,mouseUp,,a,92,0xced4,115
+MOV13XX,1,12,136,,,mouseUp,,,92,0x771e,122
+MOV13XX,1,13,40,,score,exitFrame,,,92,0x787e,32
+MOV13XX,1,14,70,,score,exitFrame,,,92,0x7988,43
+MOV13XX,1,15,66,,score,exitFrame,,,92,0xd394,9
+MOV13XX,1,16,67,,score,exitFrame,,,92,0xd460,25
+MOV13XX,1,23,18,,score,exitFrame,,,92,0xd5f6,9
+MOV14XX,1,2,27,Global Handlers,movie,startMovie,,,92,0x605e6,8
+MOV14XX,1,2,27,Global Handlers,movie,badone,,,106,0x605f4,53
+MOV14XX,1,2,27,Global Handlers,movie,hPuppetsOff,,vX,172,0x60636,29
+MOV14XX,1,2,27,Global Handlers,movie,hSetUp,,,208,0x6065a,69
+MOV14XX,1,2,27,Global Handlers,movie,hGames1,,,296,0x606b2,40
+MOV14XX,1,2,27,Global Handlers,movie,hGames2,,,342,0x606e0,57
+MOV14XX,1,2,27,Global Handlers,movie,hGames3,,,406,0x60720,74
+MOV14XX,1,3,4,,score,mouseDown,,vloch vlocv vTmp gMove,92,0x609d2,216
+MOV14XX,1,4,5,,score,enterFrame,,,92,0x60bac,27
+MOV14XX,1,4,5,,score,exitFrame,,,126,0x60bce,13
+MOV14XX,1,4,5,,score,hCheck,,vZ vX vCount,148,0x60be4,140
+MOV14XX,1,5,7,,score,exitFrame,,vX,92,0x60ddc,29
+MOV14XX,1,6,6,,score,mouseUp,,,92,0x60eae,127
+MOV14XX,1,7,26,,score,enterFrame,,,92,0x61008,27
+MOV14XX,1,7,26,,score,exitFrame,,,126,0x6102a,13
+MOV14XX,1,7,26,,score,hCheck,,vZ vX vCount,144,0x6103c,137
+MOV14XX,1,8,29,,score,enterFrame,,,92,0x61230,27
+MOV14XX,1,8,29,,score,exitFrame,,,126,0x61252,13
+MOV14XX,1,8,29,,score,hCheck,,vZ vX vCount,144,0x61264,144
+MOV14XX,1,9,30,,score,enterFrame,,,92,0x61460,27
+MOV14XX,1,9,30,,score,exitFrame,,,126,0x61482,13
+MOV14XX,1,9,30,,score,hCheck,,vZ vX vCount,144,0x61494,144
+MOV14XX,1,10,31,,score,enterFrame,,,92,0x61690,27
+MOV14XX,1,10,31,,score,exitFrame,,,126,0x616b2,13
+MOV14XX,1,10,31,,score,hCheck,,vZ vY vX vCount,144,0x616c4,171
+MOV14XX,1,11,32,,score,enterFrame,,,92,0x618e0,27
+MOV14XX,1,11,32,,score,exitFrame,,,126,0x61902,13
+MOV14XX,1,11,32,,score,hCheck,,vZ vY vX vCount,144,0x61914,171
+MOV14XX,1,12,33,,score,enterFrame,,,92,0x61b30,27
+MOV14XX,1,12,33,,score,exitFrame,,,126,0x61b52,13
+MOV14XX,1,12,33,,score,hCheck,,vZ vY vX vCount,144,0x61b64,171
+MOV14XX,1,13,34,,score,enterFrame,,,92,0x61d82,27
+MOV14XX,1,13,34,,score,exitFrame,,,126,0x61da4,13
+MOV14XX,1,13,34,,score,hCheck,,vZ vY vX vCount,144,0x61db6,171
+MOV14XX,1,14,35,,score,enterFrame,,,92,0x61fd2,27
+MOV14XX,1,14,35,,score,exitFrame,,,126,0x61ff4,13
+MOV14XX,1,14,35,,score,hCheck,,vZ vY vA vX vCount,144,0x62006,198
+MOV14XX,1,15,36,,score,enterFrame,,,92,0x62240,27
+MOV14XX,1,15,36,,score,exitFrame,,,126,0x62262,13
+MOV14XX,1,15,36,,score,hCheck,,vZ vY vA vX vCount,144,0x62274,198
+MOV14XX,1,16,37,,score,enterFrame,,,92,0x624ae,27
+MOV14XX,1,16,37,,score,exitFrame,,,126,0x624d0,13
+MOV14XX,1,16,37,,score,hCheck,,vZ vY vA vX vCount,144,0x624e2,198
+MOV14XX,1,17,38,,score,enterFrame,,,92,0x6271c,27
+MOV14XX,1,17,38,,score,exitFrame,,,126,0x6273e,13
+MOV14XX,1,17,38,,score,hCheck,,vZ vY vA vX vCount,144,0x62750,198
+MOV14XX,1,18,40,,score,exitFrame,,vX,92,0x6298a,153
+MOV14XX,1,19,48,,,mouseUp,,,92,0x62b12,118
+MOV14XX,1,20,41,,score,exitFrame,,,92,0x62c6e,9
+MOV14XX,1,21,46,,score,exitFrame,,,92,0x62d3a,25
+MOV15XX,1,1,5,,movie,doit,firstcast lastcast,n,92,0x23d6a,39
+MOV15XX,1,2,55,,score,mouseUp,,vIndex vLast vTemp,92,0x23e2e,117
+MOV15XX,1,3,56,,score,exitFrame,,,92,0x23f54,78
+MOV15XX,1,3,56,,score,hGet1,,,190,0x23fb6,77
+MOV15XX,1,3,56,,score,hGet2,,,280,0x24010,77
+MOV15XX,1,3,56,,score,hGet3,,,370,0x2406a,77
+MOV15XX,1,4,58,,movie,startMovie,,,92,0x241f0,41
+MOV15XX,1,4,58,,movie,hSetUp,,,142,0x24222,19
+MOV15XX,1,4,58,,movie,hPuppetsOff,,vX,176,0x24244,29
+MOV15XX,1,4,58,,movie,wait,n,endtime,212,0x24268,22
+MOV15XX,1,5,59,,score,exitFrame,,,92,0x243c2,9
+MOV15XX,1,6,60,Game Lists,movie,hGame1,,,92,0x2448e,60
+MOV15XX,1,6,60,Game Lists,movie,hGame2,,,160,0x244d2,78
+MOV15XX,1,6,60,Game Lists,movie,hGame3,,,246,0x24528,85
+MOV15XX,1,6,60,Game Lists,movie,hGame4,,,340,0x24586,85
+MOV15XX,1,6,60,Game Lists,movie,hGame5,,,434,0x245e4,85
+MOV15XX,1,6,60,Game Lists,movie,hGame6,,,528,0x24642,85
+MOV15XX,1,6,60,Game Lists,movie,hGame7,,,622,0x246a0,85
+MOV15XX,1,6,60,Game Lists,movie,hGame8,,,716,0x246fe,85
+MOV15XX,1,6,60,Game Lists,movie,hGame9,,,810,0x2475c,85
+MOV15XX,1,6,60,Game Lists,movie,hGame10,,,904,0x247ba,85
+MOV15XX,1,6,60,Game Lists,movie,hGame11,,,998,0x24818,85
+MOV15XX,1,6,60,Game Lists,movie,hGame12,,,1092,0x24876,88
+MOV15XX,1,6,60,Game Lists,movie,hGame13,,,1190,0x248d8,85
+MOV15XX,1,6,60,Game Lists,movie,hGame14,,,1284,0x24936,92
+MOV15XX,1,6,60,Game Lists,movie,hGame15,,,1386,0x2499c,85
+MOV15XX,1,7,61,,score,exitFrame,,x vX,92,0x261ac,119
+MOV15XX,1,8,62,,score,exitFrame,,,92,0x262fe,168
+MOV15XX,1,9,63,LastNumDuck,score,mouseUp,,vIndex vLast vTemp,92,0x264c6,127
+MOV15XX,1,9,63,LastNumDuck,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26574,252
+MOV15XX,1,10,64,LastNumPig,score,mouseUp,,vIndex vLast vTemp,92,0x267be,127
+MOV15XX,1,10,64,LastNumPig,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x2686c,252
+MOV15XX,1,11,65,LastNumCat,score,mouseUp,,vIndex vLast vTemp,92,0x26ab2,127
+MOV15XX,1,11,65,LastNumCat,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26b60,252
+MOV15XX,1,12,66,LastNumSheep,score,mouseUp,,vIndex vLast vTemp,92,0x26da6,127
+MOV15XX,1,12,66,LastNumSheep,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26e54,252
+MOV15XX,1,13,67,LastNumMouse,score,mouseUp,,vIndex vLast vTemp,92,0x2709e,127
+MOV15XX,1,13,67,LastNumMouse,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x2714c,252
+MOV15XX,1,14,82,,score,exitFrame,,,92,0x27398,32
+MOV15XX,1,15,83,,score,exitFrame,,,92,0x274a0,25
+MOV15XX,1,18,86,,,mouseUp,,,92,0x2759c,124
+MOV15XX,1,19,105,pigrroll,score,enterFrame,,,92,0x2770e,78
+MOV15XX,1,19,105,pigrroll,score,exitFrame,,,188,0x2776e,940
+MOV15XX,1,19,105,pigrroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x27b50,282
+MOV15XX,1,20,107,mouseup script,score,mouseUp,,vIndex vLast vTemp x,92,0x27dc4,194
+MOV15XX,1,20,107,mouseup script,score,hTotal,,vCount vX v1 v2,350,0x27ec6,98
+MOV15XX,1,21,135,catroll,score,enterFrame,,,92,0x2802a,78
+MOV15XX,1,21,135,catroll,score,exitFrame,,,188,0x2808a,940
+MOV15XX,1,21,135,catroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1196,0x2847a,285
+MOV15XX,1,22,136,sheeproll,score,enterFrame,,,92,0x286f0,78
+MOV15XX,1,22,136,sheeproll,score,exitFrame,,,188,0x28750,940
+MOV15XX,1,22,136,sheeproll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x28b32,284
+MOV15XX,1,23,162,mouseroll,score,enterFrame,,,92,0x28da8,78
+MOV15XX,1,23,162,mouseroll,score,exitFrame,,,188,0x28e08,940
+MOV15XX,1,23,162,mouseroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x291ea,286
+MOV15XX,1,24,163,,score,exitFrame,,,92,0x29462,763
+MOV15XX,1,24,163,,score,hShowVal,,vRoll vPosL vValue,1012,0x297fa,101
+MOV15XX,1,25,164,,score,exitFrame,,x vX,92,0x29950,112
+MOV15XX,1,26,165,,score,exitFrame,,x vX,92,0x29a9a,112
+MOV15XX,1,27,166,,score,exitFrame,,x vX,92,0x29be6,112
+MOV15XX,1,28,167,,score,exitFrame,,x vX,92,0x29d34,109
+MOV15XX,1,29,168,duckroll,score,enterFrame,,,92,0x29e7e,78
+MOV15XX,1,29,168,duckroll,score,exitFrame,,,188,0x29ede,976
+MOV15XX,1,29,168,duckroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1218,0x2a2e4,283
+MOV16XX,1,1,23,,score,exitFrame,,,92,0xb120c,9
+MOV16XX,1,2,9,,score,exitFrame,,,92,0xb12d8,32
+MOV16XX,1,3,11,startmovie,movie,startMovie,,a traps s,92,0xb13e0,235
+MOV16XX,1,3,11,startmovie,movie,hPuppetsOff,,vX,386,0xb1506,29
+MOV16XX,1,4,13,,score,mouseUp,,a,92,0xb15fa,87
+MOV16XX,1,5,14,,score,exitFrame,,,92,0xb1708,9
+MOV16XX,1,6,15,,score,mouseDown,,,92,0xb17c2,1
+MOV16XX,1,6,15,,score,mouseUp,,a pt,100,0xb17ca,132
+MOV16XX,1,7,16,,score,exitFrame,,a,92,0xb1940,34
+MOV16XX,1,8,21,,movie,doit,firstcast lastcast,n,92,0xb1a1a,39
+MOV16XX,1,9,2,,score,mouseUp,,current vTmph vTmpv a traps xind,92,0xb1ade,591
+MOV16XX,1,9,2,,score,countTime,,,808,0xb1daa,21
+MOV16XX,1,9,2,,score,hJup,,vlocv vX vY,834,0xb1dc4,93
+MOV16XX,1,9,2,,score,hRight,,vloch vX vY,950,0xb1e38,93
+MOV16XX,1,9,2,,score,hLeft,,vloch vX vY,1066,0xb1eac,93
+MOV16XX,1,9,2,,score,hDown,,vlocv vX vY,1182,0xb1f20,93
+MOV16XX,1,9,2,,score,hTrap,,vX vY,1298,0xb1f94,78
+MOV16XX,1,10,24,,score,exitFrame,,,92,0xb2220,9
+MOV16XX,1,11,25,,,mouseUp,,,92,0xb22f6,118
+MOV16XX,1,12,26,,score,exitFrame,,,92,0xb2452,72
+MOV16XX,1,13,27,,score,exitFrame,,,92,0xb257c,11
+MOV16XX,1,14,29,,score,enterFrame,,a,92,0xb264c,73
+MOV16XX,1,15,30,,score,mouseDown,,,92,0xb2754,17
+MOV16XX,1,15,30,,score,mouseUp,,a pt,120,0xb2770,133
+MOV17XX,2,1,3,,score,exitFrame,,a,92,0x25488,264
+MOV17XX,2,2,4,,score,enterFrame,,step spr hdiff vdiff vstep hstep n,92,0x25680,115
+MOV17XX,2,2,4,,score,exitFrame,,,244,0x25718,5
+MOV17XX,2,2,4,,score,idle,,,252,0x25720,165
+MOV17XX,2,3,5,,score,mouseDown,,,92,0x258e8,13
+MOV17XX,2,3,5,,score,mouseUp,,ver hor point,114,0x258fe,404
+MOV17XX,2,3,5,,score,markrose,,,626,0x25afe,301
+MOV17XX,2,4,6,,movie,vertline,,h v box t arrind c b newc,92,0x25d52,740
+MOV17XX,2,5,7,,movie,horizline,,h v box t arrind c b newc,92,0x261f2,726
+MOV17XX,2,6,9,,movie,dobing,,,92,0x26684,144
+MOV17XX,2,7,11,,score,exitFrame,,a x,92,0x267ea,223
+MOV17XX,2,8,12,,score,enterFrame,,,92,0x269c6,26
+MOV17XX,2,9,13,,score,enterFrame,,,92,0x26a94,12
+MOV17XX,2,10,14,,score,exitFrame,,,92,0x26b5c,26
+MOV17XX,2,11,15,,score,exitFrame,,,92,0x26c2e,12
+MOV17XX,2,12,16,,score,exitFrame,,h v l,92,0x26cf8,131
+MOV17XX,2,13,17,,score,exitFrame,,,92,0x26e5e,166
+MOV17XX,2,15,18,,movie,score,arrind,incnum,92,0x26ff4,148
+MOV17XX,2,15,18,,movie,checkthescore,,,278,0x270ae,117
+MOV17XX,2,18,25,findmove,movie,findmove,,square a x x2 linechecked h v y y2 source list,92,0x27264,865
+MOV17XX,2,18,25,findmove,movie,rerun,,x,1134,0x27676,224
+MOV17XX,2,19,26,case1,movie,case1,,,92,0x27896,59
+MOV17XX,2,20,27,case2,movie,case2,,,92,0x27974,59
+MOV17XX,2,21,28,case3,movie,case3,,,92,0x27a52,59
+MOV17XX,2,22,29,case4,movie,case4,,,92,0x27b30,59
+MOV17XX,2,23,30,,movie,compbox,a,incnum c b newc,92,0x27c0e,1178
+MOV17XX,2,24,31,,movie,movebag,p q,h v l,92,0x281ec,188
+MOV17XX,2,25,32,,score,exitFrame,,step spr hdiff vdiff vstep hstep n,92,0x2837c,129
+MOV17XX,2,26,35,new cases,movie,left,r,c y y2 linechecked h v b newc,92,0x284e4,329
+MOV17XX,2,27,36,,movie,right,r,c y y2 linechecked h v b newc,92,0x28734,342
+MOV17XX,2,28,37,,movie,lower,r,c x x2 linechecked h v b newc,92,0x28994,409
+MOV17XX,2,29,38,,movie,upper,r,c x x2 linechecked h v b newc,92,0x28c34,396
+MOV17XX,2,29,38,,movie,addnum,,x scr tens units,568,0x28e10,129
+MOV17XX,2,30,39,,movie,case0,,list a zeros,92,0x28f88,173
+MOV17XX,2,31,40,,movie,anywhere,,a arrind l b xind yind m x2 linechecked c newc y2,92,0x290ec,1209
+MOV17XX,2,32,41,,movie,shuffle,source,list a b c,92,0x296f6,85
+MOV17XX,2,33,42,,score,enterFrame,,a,92,0x297ee,49
+MOV17XX,2,35,44,,movie,squelch,,,92,0x298ec,25
+MOV17XX,2,36,45,,score,enterFrame,,i j grid,92,0x299ae,122
+MOV17XX,2,39,48,,score,enterFrame,,,92,0x29b16,33
+MOV17XX,2,40,49,,score,enterFrame,,,92,0x29bfe,33
+MOV17XX,2,48,98,,score,enterFrame,,i n,92,0x29ce4,97
+MOV17XX,2,49,101,,score,exitFrame,,,92,0x29e0a,9
+MOV17XX,2,54,118,,score,exitFrame,,,92,0x29ed6,7
+MOV17XX,2,55,119,,score,exitFrame,,,92,0x29fa4,37
+MOV17XX,2,56,120,,score,exitFrame,,,92,0x2a09a,30
+MOV17XX,2,57,121,,score,exitFrame,,,92,0x2a18a,25
+MOV17XX,2,59,128,,,mouseUp,,,92,0x2a286,118
+MOV17XX,2,60,129,,score,enterFrame,,,92,0x2a3e2,84
+MOV17XX,2,60,129,,score,exitFrame,,oldplaylist oldlevel x,190,0x2a444,103
+MOV17XX,2,61,130,,score,mouseUp,,,92,0x2a5e6,14
+MOV17XX,2,64,165,,movie,startMovie,,,92,0x2a6a0,35
+MOV17XX,2,64,165,,movie,hPuppetsOff,,vX,148,0x2a6d8,29
+MOV17XX,2,65,166,,score,exitFrame,,,92,0x2a7cc,26
+MOV17XX,2,66,167,,movie,makevisable,,i,92,0x2a8ac,30
+MOV17XX,2,73,187,,score,enterFrame,,,92,0x2a960,147
+MOV17XX,2,74,188,,score,exitFrame,,,92,0x2ab04,7
+MOV17XX,2,75,189,,score,mouseUp,,i,92,0x2abd2,85
+MOV17XX,2,76,191,,score,enterFrame,,n,92,0x2acee,37
+MOV17XX,2,78,193,,score,enterFrame,,n,92,0x2adc6,44
+MOV17XX,2,79,194,,score,enterFrame,,i n,92,0x2aeaa,108
+MOV17XX,2,80,195,,score,mouseUp,,,92,0x2afda,29
+MOV17XX,2,81,196,,movie,alreadythereh,x x1 y y1,w pos1 line1 index,92,0x2b0a4,102
+MOV17XX,2,81,196,,movie,alreadytherev,x x1 y y1,w pos1 line1 index,232,0x2b130,102
+MOV17XX,2,82,197,,score,mouseUp,,,92,0x2b276,1
+MOV17XX,2,83,198,,score,enterFrame,,x,92,0x2b30c,193
+MOV17XX,2,83,198,,score,exitFrame,,,326,0x2b3f6,9
+MOV17XX,2,84,202,,score,exitFrame,,,92,0x2b528,7
+MOV17XX,2,85,205,,score,enterFrame,,n,92,0x2b5e4,59
+MOV17XX,2,86,206,,score,enterFrame,,n,92,0x2b6d8,48
+MOV17XX,2,86,206,,score,exitFrame,,,152,0x2b714,16
+MOV18XX,1,1,8,,score,enterFrame,,a,92,0x66aa,154
+MOV18XX,1,2,9,idle,score,exitFrame,,,92,0x683e,5
+MOV18XX,1,2,9,idle,score,idle,,xmouse ymouse a rx ry r2 ball disp r0 dx dy,100,0x6846,357
+MOV18XX,1,3,13,moveball,movie,moveball,ball a dx dy,xloc yloc b nextball next2 xlocx ylocy,92,0x6b28,872
+MOV18XX,1,4,14,movenext,movie,movenext,ball nextball xloc yloc,bx by interb xmove ymove,92,0x70b4,410
+MOV18XX,1,5,36,,score,exitFrame,,,92,0x732c,151
+MOV18XX,1,8,2,startmovie,movie,startMovie,,,92,0x74e4,11
+MOV18XX,1,8,2,startmovie,movie,hCountTime,x,,114,0x74fa,24
+MOV18XX,1,8,2,startmovie,movie,hPuppetsOff,,vX,144,0x7518,29
+MOV18XX,1,9,7,,,mouseUp,,,92,0x7648,118
+MOV18XX,1,10,3,,score,exitFrame,,,92,0x77a4,9
+MOV18XX,1,11,10,,score,exitFrame,,,92,0x7870,25
+MOV18XX,1,12,23,,movie,timecheck,,total mytime,92,0x796c,122
+MOV19XX,1,1,10,,score,exitFrame,,,92,0xf164,32
+MOV19XX,1,2,12,,score,exitFrame,,mylist a,92,0xf26c,164
+MOV19XX,1,3,13,,score,exitFrame,,,92,0xf40a,107
+MOV19XX,1,6,16,,score,mouseDown,,,92,0x1321e,243
+MOV19XX,1,6,16,,score,mouseUp,,myname,370,0x13334,400
+MOV19XX,1,10,20,setup,score,exitFrame,,vTmp,92,0xf570,213
+MOV19XX,1,11,21,Startmovie,movie,startMovie,,x,92,0x1387a,29
+MOV19XX,1,11,21,Startmovie,movie,hPuppetsOff,,vX,128,0x1389e,29
+MOV19XX,1,12,22,,score,exitFrame,,,92,0x13992,9
+MOV19XX,1,13,23,,score,exitFrame,,,92,0x13a5e,25
+MOV19XX,1,14,33,,,mouseUp,,,92,0x13612,118

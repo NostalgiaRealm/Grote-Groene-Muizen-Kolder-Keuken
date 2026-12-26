@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"game14">
+  [  2] pusharglistnoret 1 ...................... <"game14">
+  [  4] extcall 3 ............................... go("game14")
+  [  6] ret
+end

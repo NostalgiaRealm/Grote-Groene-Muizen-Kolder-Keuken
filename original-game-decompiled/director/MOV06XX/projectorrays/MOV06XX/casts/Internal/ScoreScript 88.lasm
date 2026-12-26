@@ -1,0 +1,11 @@
+on mouseDown
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 46 .............................. dontPassEvent()
+  [  4] ret
+end
+
+on mouseUp
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 46 .............................. dontPassEvent()
+  [  4] ret
+end

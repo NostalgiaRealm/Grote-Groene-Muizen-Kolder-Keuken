@@ -1,0 +1,11 @@
+index,fourcc,length,file_offset_hex
+0,RIFX,888,0x0
+1,imap,24,0xc
+2,mmap,424,0x2c
+3,KEY*,252,0x1dc
+4,VWCF,80,0x2e0
+5,free,0,0x0
+6,free,0,0x0
+7,free,0,0x0
+8,Cinf,63,0x338
+9,free,0,0x0

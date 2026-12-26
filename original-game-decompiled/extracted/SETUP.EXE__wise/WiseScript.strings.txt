@@ -1,0 +1,156 @@
+; strings (>=3 chars) of extracted/SETUP.EXE__wise/WiseScript.bin, 4774 bytes; offset<TAB>text. Opcode structure not decoded.
+0x00013	%MAINDIR%\INSTALL.LOG
+0x00029	MS Sans Serif
+0x00045	Nederlands
+0x00051	The file '%s' could not be opened. Please check that your disk is not full and that you have access to the destination directory.
+0x000d3	Installatie is nie voltooid
+0x000ef	Could not write file, your disk may be full!
+0x0011c	Copying 
+0x00125	file
+0x0012a	Could not execute the external program %s.
+0x00155	Could not load the DLL library %s.
+0x00178	Corrupt installation file!
+0x00193	Select Pathname for the 
+0x001ac	 Directory:
+0x001b8	Manual Installation
+0x001cc	This software requires an additional %ld K bytes free on the %c: drive to install.  Please remove any unnecessary files and try again.
+0x00253	The directory %s already exists, would you like to install into that directory anyway?
+0x002aa	Downloading 
+0x002b7	Skipping 
+0x002c1	Could not communicate to the network server, error %d.
+0x002f8	Weet je zeker dat je de installatie  wilt beeindigen?
+0x0032e	Error
+0x00334	Install
+0x0033c	Please select the files from the list below to extract.  Press the OK button to extract the files.  Press the Cancel button to exit.
+0x003c1	A file with that name already exists.
+0x003e7	Invalid directory name specified.
+0x00409	The file %s is in use and cannot be installed.  Please exit all other applications and retry.  Press ignore to not install the file and abort to cancel the installation.
+0x004b3	This system must be restarted to complete the installation. Press the OK button to restart this computer. Press Cancel to return to Windows without restarting.
+0x00553	Disk Space Required:
+0x00568	Free Space Remaining:
+0x0057e	The file %s could not be opened.
+0x005a2	Annuleer
+0x005ab	Installing
+0x005b6	Dri&ves
+0x005be	Weet je zeker dat je de installatie wilt beëindigen?
+0x005f3	Password
+0x005fe	This installation is password protected. Please enter the installation password into the field below.
+0x00664	You have entered an incorrect password. Please reenter the correct password or press Cancel to abort the installation.
+0x006de	Nee
+0x006e2	An I/O error occurred while installing a file. This is normally caused by bad installation media or a corrupt installation file.
+0x00763	Abort
+0x00769	Retry
+0x0076f	Ignore
+0x00776	The file %s is not a valid previous version and could not be upgraded.
+0x007bd	Upgrading 
+0x007c8	A newer version of this installation is on the server. Please re-download this installation.
+0x00825	You do not have access to make the required system configuration modifications. Please rerun this installation from an administrators account.
+0x008b5	W32INST_PATH_
+0x008ea	·}q_%TEMP%\%W32INST_PATH_%
+0x00920	%INST%\install.wav
+0x00949	f16
+0x0094f	APPTITLE
+0x00958	Kolderkeuken
+0x00968	f16
+0x0096e	GROUP
+0x00974	Bombilla
+0x0097f	%CDPATH%
+0x0098c	f16
+0x00992	CDPATH
+0x00999	%CDPATH%
+0x009a5	f16
+0x009ab	MAINDIR
+0x009b3	C:\GGMKK
+0x009bf	f31
+0x009c5	DIRECTION
+0x009cf	DISPLAY
+0x009db	8421440
+0x009e3	75301
+0x009e9	3461
+0x009ee	38124
+0x009f4	Welcome
+0x009fc	Select Destination Directory
+0x00a19	Select Program Manager Group	EXPLORER	1	0
+0x00a43	Start Installation
+0x00a63	DISPLAY
+0x00a6b	Welcome
+0x00a80	DISPLAY
+0x00a88	Select Destination Directory
+0x00ab2	DISPLAY
+0x00aba	Select Program Manager Group
+0x00ae4	DISPLAY
+0x00aec	Start Installation
+0x00b07	f12
+0x00b0b	186
+0x00b3b	%MAINDIR%\ggmkk.exe
+0x00b51	%inst%\mmaths95.exe
+0x00b90	%MAINDIR%\smackx32.x32
+0x00ba9	%inst%\smackx32.x32
+0x00be8	%MAINDIR%\uninstal.exe
+0x00c01	%inst%\uninst32.exe
+0x00c41	%MAINDIR%\ggmkk.exe
+0x00c57	%inst%\mmaths16.exe
+0x00c96	%MAINDIR%\smackx24.x24
+0x00caf	%inst%\smackx24.x24
+0x00cee	%MAINDIR%\smackx16.x16
+0x00d07	%inst%\smackx16.x16
+0x00d46	%MAINDIR%\uninstal.exe
+0x00d5f	%inst%\uninstal.exe
+0x00da0	%MAINDIR%\lingo.ini
+0x00db6	%inst%\lingo.ini
+0x00df2	%MAINDIR%\saves.cst
+0x00e08	%inst%\saves.cst
+0x00e1c	f16
+0x00e23	MAINDIR
+0x00e2b	%MAINDIR%
+0x00e38	f12
+0x00e3c	187
+0x00e44	f12
+0x00e48	185
+0x00e55	GROUPDIR
+0x00e5e	Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+0x00e9f	%WIN%\Start Menu\Programs
+0x00eb9	Programs
+0x00ecb	GROUPDIR
+0x00ed4	Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+0x00f15	%WIN%\profiles\all users\start menu\programs
+0x00f42	Programs
+0x00f50	f16
+0x00f56	GROUP
+0x00f5c	%GROUPDIR%\%GROUP%
+0x00f70	%GROUP%\Kolderkeuken.lnk
+0x00f8b	%TEMP%\%W32INST_PATH_%
+0x00fa2	ShellLink
+0x00fae	%MAINDIR%\ggmkk.exe
+0x00fc2	%GROUP%\Kolderkeuken.lnk
+0x00fdc	%MAINDIR%
+0x00fe9	1536
+0x00fef	%GROUP%\Kolderkeuken Dé-installatie.lnk
+0x01019	%TEMP%\%W32INST_PATH_%
+0x01030	ShellLink
+0x0103c	%MAINDIR%\uninstal.exe
+0x01053	%GROUP%\Kolderkeuken Dé-installatie.lnk
+0x0107c	%MAINDIR%
+0x01089	1536
+0x01092	[CreateGroup(%GROUP%
+0x010a9	[ReplaceItem(Kolderkeuken)]
+0x010c7	[AddItem(%MAINDIR%\ggmkk.exe,Kolderkeuken,,0,-1,-1,%MAINDIR%)]
+0x01108	[CreateGroup(%GROUP%
+0x0111f	[ReplaceItem(Kolderkeuken Dé-installatie)]
+0x0114c	[AddItem(%MAINDIR%\uninstal.exe %MAINDIR%\install.log,Kolderkeuken Dé-installatie,,0,-1,-1,%MAINDIR%)]
+0x011b9	f31
+0x011bf	DIRECTION
+0x011c9	DISPLAY
+0x011d5	8421440
+0x011dd	80283
+0x011e3	3461
+0x011e8	38124
+0x011ee	Finished
+0x011fa	f25
+0x01200	%MAINDIR%\Lingo.ini
+0x01214	append the searchpath, "%MAINDIR%\"
+0x0123f	f25
+0x01245	%MAINDIR%\Lingo.ini
+0x01259	append the searchpath, "%CDPATH%\Files\"
+0x01293	DISPLAY
+0x0129b	Finished

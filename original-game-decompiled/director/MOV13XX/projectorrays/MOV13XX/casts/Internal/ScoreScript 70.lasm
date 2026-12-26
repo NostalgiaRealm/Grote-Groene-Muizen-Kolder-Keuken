@@ -1,0 +1,24 @@
+on exitFrame
+  [  0] pushsymb 33 ............................. <#playFile>
+  [  2] pushint8 2 .............................. <2>
+  [  4] pushcons 0 .............................. <"sounds\\G13L.aif">
+  [  6] pusharglistnoret 3 ...................... <2, "sounds\\G13L.aif">
+  [  8] extcall 34 .............................. sound playFile 2, "sounds\\G13L.aif"
+  [ 10] pushint8 2 .............................. <2>
+  [ 12] pusharglist 1 ........................... <2>
+  [ 14] extcall 45 .............................. <soundBusy(2)>
+  [ 16] jmpifz [ 21] ............................ repeat while soundBusy(2)
+  [ 19] endrepeat [ 10]
+  [ 21] pusharglistnoret 0 ...................... <>
+  [ 23] extcall 37 .............................. hPuppetsOff()
+  [ 25] pushcons 8 .............................. <"setup">
+  [ 27] pusharglistnoret 1 ...................... <"setup">
+  [ 29] extcall 8 ............................... go("setup")
+  [ 31] pusharglistnoret 0 ...................... <>
+  [ 33] extcall 9 ............................... updateStage()
+  [ 35] pusharglistnoret 0 ...................... <>
+  [ 37] extcall 36 .............................. startMovie()
+  [ 39] pushzero ................................ <0>
+  [ 40] setglobal 60 ............................ set wrong to 0
+  [ 42] ret
+end

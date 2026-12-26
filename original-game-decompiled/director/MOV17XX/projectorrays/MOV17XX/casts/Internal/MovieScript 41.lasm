@@ -1,0 +1,46 @@
+on shuffle source
+  [  0] pusharglist 0 ........................... <[]>
+  [  2] pushlist ................................ <[]>
+  [  3] setlocal 0 .............................. set list to []
+  [  5] getparam 0 .............................. <source>
+  [  7] pusharglist 1 ........................... <source>
+  [  9] extcall 108 ............................. <count(source)>
+  [ 11] setlocal 8
+  [ 13] getlocal 8
+  [ 15] pushint8 2 .............................. <2>
+  [ 17] gteq
+  [ 18] jmpifz [ 64] ............................ repeat with a = count(source) down to 2
+  [ 21] getlocal 8 .............................. <a>
+  [ 23] pusharglist 1 ........................... <a>
+  [ 25] extcall 104 ............................. <random(a)>
+  [ 27] setlocal 16 ............................. set b to random(a)
+  [ 29] getparam 0 .............................. <source>
+  [ 31] getlocal 16 ............................. <b>
+  [ 33] pusharglist 2 ........................... <source, b>
+  [ 35] extcall 45 .............................. <getAt(source, b)>
+  [ 37] setlocal 24 ............................. set c to getAt(source, b)
+  [ 39] getlocal 0 .............................. <list>
+  [ 41] getlocal 24 ............................. <c>
+  [ 43] pusharglistnoret 2 ...................... <list, c>
+  [ 45] extcall 8 ............................... append(list, c)
+  [ 47] getparam 0 .............................. <source>
+  [ 49] getlocal 16 ............................. <b>
+  [ 51] pusharglistnoret 2 ...................... <source, b>
+  [ 53] extcall 137 ............................. deleteAt(source, b)
+  [ 55] pushint8 -1
+  [ 57] getlocal 8
+  [ 59] add
+  [ 60] setlocal 8
+  [ 62] endrepeat [ 13]
+  [ 64] getlocal 0 .............................. <list>
+  [ 66] getparam 0 .............................. <source>
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 2 ........................... <source, 1>
+  [ 72] extcall 45 .............................. <getAt(source, 1)>
+  [ 74] pusharglistnoret 2 ...................... <list, getAt(source, 1)>
+  [ 76] extcall 8 ............................... append(list, getAt(source, 1))
+  [ 78] getlocal 0 .............................. <list>
+  [ 80] pusharglistnoret 1 ...................... <list>
+  [ 82] extcall 138 ............................. return list
+  [ 84] ret
+end

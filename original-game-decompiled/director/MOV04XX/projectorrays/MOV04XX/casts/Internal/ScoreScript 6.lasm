@@ -1,0 +1,9 @@
+on exitFrame
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 0 .............................. <"swirl.aif">
+  [  4] pusharglistnoret 2 ...................... <1, "swirl.aif">
+  [  6] extcall 51 .............................. puppetSound(1, "swirl.aif")
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 96 .............................. startgrid()
+  [ 12] ret
+end

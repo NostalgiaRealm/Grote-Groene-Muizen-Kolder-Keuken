@@ -1,0 +1,8 @@
+on exitFrame
+  [  0] getglobal 13 ............................ <gPlayedList>
+  [  2] pushcons 0 .............................. <"Mov07xx.dir">
+  [  4] pushint8 2 .............................. <2>
+  [  6] pusharglistnoret 3 ...................... <gPlayedList, "Mov07xx.dir", 2>
+  [  8] extcall 16 .............................. setaProp(gPlayedList, "Mov07xx.dir", 2)
+  [ 10] ret
+end

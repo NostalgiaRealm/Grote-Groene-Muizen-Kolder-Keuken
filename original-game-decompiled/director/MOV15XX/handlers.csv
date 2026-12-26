@@ -1,0 +1,65 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,5,,movie,doit,firstcast lastcast,n,92,0x23d6a,39
+1,2,55,,score,mouseUp,,vIndex vLast vTemp,92,0x23e2e,117
+1,3,56,,score,exitFrame,,,92,0x23f54,78
+1,3,56,,score,hGet1,,,190,0x23fb6,77
+1,3,56,,score,hGet2,,,280,0x24010,77
+1,3,56,,score,hGet3,,,370,0x2406a,77
+1,4,58,,movie,startMovie,,,92,0x241f0,41
+1,4,58,,movie,hSetUp,,,142,0x24222,19
+1,4,58,,movie,hPuppetsOff,,vX,176,0x24244,29
+1,4,58,,movie,wait,n,endtime,212,0x24268,22
+1,5,59,,score,exitFrame,,,92,0x243c2,9
+1,6,60,Game Lists,movie,hGame1,,,92,0x2448e,60
+1,6,60,Game Lists,movie,hGame2,,,160,0x244d2,78
+1,6,60,Game Lists,movie,hGame3,,,246,0x24528,85
+1,6,60,Game Lists,movie,hGame4,,,340,0x24586,85
+1,6,60,Game Lists,movie,hGame5,,,434,0x245e4,85
+1,6,60,Game Lists,movie,hGame6,,,528,0x24642,85
+1,6,60,Game Lists,movie,hGame7,,,622,0x246a0,85
+1,6,60,Game Lists,movie,hGame8,,,716,0x246fe,85
+1,6,60,Game Lists,movie,hGame9,,,810,0x2475c,85
+1,6,60,Game Lists,movie,hGame10,,,904,0x247ba,85
+1,6,60,Game Lists,movie,hGame11,,,998,0x24818,85
+1,6,60,Game Lists,movie,hGame12,,,1092,0x24876,88
+1,6,60,Game Lists,movie,hGame13,,,1190,0x248d8,85
+1,6,60,Game Lists,movie,hGame14,,,1284,0x24936,92
+1,6,60,Game Lists,movie,hGame15,,,1386,0x2499c,85
+1,7,61,,score,exitFrame,,x vX,92,0x261ac,119
+1,8,62,,score,exitFrame,,,92,0x262fe,168
+1,9,63,LastNumDuck,score,mouseUp,,vIndex vLast vTemp,92,0x264c6,127
+1,9,63,LastNumDuck,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26574,252
+1,10,64,LastNumPig,score,mouseUp,,vIndex vLast vTemp,92,0x267be,127
+1,10,64,LastNumPig,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x2686c,252
+1,11,65,LastNumCat,score,mouseUp,,vIndex vLast vTemp,92,0x26ab2,127
+1,11,65,LastNumCat,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26b60,252
+1,12,66,LastNumSheep,score,mouseUp,,vIndex vLast vTemp,92,0x26da6,127
+1,12,66,LastNumSheep,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x26e54,252
+1,13,67,LastNumMouse,score,mouseUp,,vIndex vLast vTemp,92,0x2709e,127
+1,13,67,LastNumMouse,score,hCount,,vCount vX v1 v2 vZ vTmp,266,0x2714c,252
+1,14,82,,score,exitFrame,,,92,0x27398,32
+1,15,83,,score,exitFrame,,,92,0x274a0,25
+1,18,86,,,mouseUp,,,92,0x2759c,124
+1,19,105,pigrroll,score,enterFrame,,,92,0x2770e,78
+1,19,105,pigrroll,score,exitFrame,,,188,0x2776e,940
+1,19,105,pigrroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x27b50,282
+1,20,107,mouseup script,score,mouseUp,,vIndex vLast vTemp x,92,0x27dc4,194
+1,20,107,mouseup script,score,hTotal,,vCount vX v1 v2,350,0x27ec6,98
+1,21,135,catroll,score,enterFrame,,,92,0x2802a,78
+1,21,135,catroll,score,exitFrame,,,188,0x2808a,940
+1,21,135,catroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1196,0x2847a,285
+1,22,136,sheeproll,score,enterFrame,,,92,0x286f0,78
+1,22,136,sheeproll,score,exitFrame,,,188,0x28750,940
+1,22,136,sheeproll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x28b32,284
+1,23,162,mouseroll,score,enterFrame,,,92,0x28da8,78
+1,23,162,mouseroll,score,exitFrame,,,188,0x28e08,940
+1,23,162,mouseroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1182,0x291ea,286
+1,24,163,,score,exitFrame,,,92,0x29462,763
+1,24,163,,score,hShowVal,,vRoll vPosL vValue,1012,0x297fa,101
+1,25,164,,score,exitFrame,,x vX,92,0x29950,112
+1,26,165,,score,exitFrame,,x vX,92,0x29a9a,112
+1,27,166,,score,exitFrame,,x vX,92,0x29be6,112
+1,28,167,,score,exitFrame,,x vX,92,0x29d34,109
+1,29,168,duckroll,score,enterFrame,,,92,0x29e7e,78
+1,29,168,duckroll,score,exitFrame,,,188,0x29ede,976
+1,29,168,duckroll,score,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,1218,0x2a2e4,283

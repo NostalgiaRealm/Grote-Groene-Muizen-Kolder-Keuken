@@ -1,0 +1,20 @@
+on exitFrame
+  [  0] pushint8 4 .............................. <4>
+  [  2] setglobal 42 ............................ set gClick to 4
+  [  4] pushint8 3 .............................. <3>
+  [  6] setlocal 0
+  [  8] getlocal 0
+  [ 10] pushint8 38 ............................. <38>
+  [ 12] lteq
+  [ 13] jmpifz [ 33] ............................ repeat with a = 3 to 38
+  [ 16] getlocal 0 .............................. <a>
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglistnoret 2 ...................... <a, 1>
+  [ 22] extcall 29 .............................. puppetSprite(a, 1)
+  [ 24] pushint8 1
+  [ 26] getlocal 0
+  [ 28] add
+  [ 29] setlocal 0
+  [ 31] endrepeat [  8]
+  [ 33] ret
+end

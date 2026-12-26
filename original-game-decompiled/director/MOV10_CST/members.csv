@@ -1,0 +1,6 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,RBGWOO~1.TIF,,0,651,488,279,178,8,2,10,0x4e4,BITD:11@0x6ba THUM:12@0x6de94
+1,2,palette,BG10a.PAL,,0,,,,,,,13,0x544,CLUT:14@0x4b5f0
+1,3,sound,select,,0,,,,,,,15,0x5b8,snd :16@0x4bbf8
+1,4,sound,Trumpet2,,0,,,,,,,17,0x5f6,snd :18@0x4dee8
+1,5,sound,Gong,,0,,,,,,,19,0x636,snd :20@0x5e742

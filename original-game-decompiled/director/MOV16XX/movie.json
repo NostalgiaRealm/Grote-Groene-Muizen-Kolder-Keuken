@@ -1,0 +1,63 @@
+{
+ "movie": "MOV16XX",
+ "file": "MOV16XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 2,
+  "maxMember": 248,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 20337,
+  "checksum": 1211085626
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 90,
+  "CAS*": 1,
+  "CASt": 123,
+  "CLUT": 8,
+  "Cinf": 1,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 2,
+  "Lscr": 29,
+  "MCsL": 1,
+  "RIFX": 1,
+  "STXT": 4,
+  "Sord": 1,
+  "THUM": 1,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "imap": 1,
+  "mmap": 1,
+  "snd ": 6
+ },
+ "members": 123,
+ "scripts": 15,
+ "handlers": 24
+}

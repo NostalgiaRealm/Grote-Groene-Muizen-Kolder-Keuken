@@ -1,0 +1,5 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"trom1">
+  [  2] setglobal 1 ............................. set instrument to "trom1"
+  [  4] ret
+end

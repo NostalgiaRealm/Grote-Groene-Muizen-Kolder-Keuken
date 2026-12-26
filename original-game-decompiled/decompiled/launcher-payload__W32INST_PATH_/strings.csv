@@ -1,0 +1,46 @@
+address,length,type,value,referenced_from_functions
+10002456,12,TerminatedCString,W32INST.DLL,1000241c
+10002462,10,TerminatedCString,DoService,10002444
+1000246c,8,TerminatedCString,IsAdmin,10002448
+10002474,10,TerminatedCString,ShellLink,1000244c
+10003000,18,string,"Backup Copy: %s
+",100001d4;10001008
+10003014,6,string,.%03d,10001008
+1000301c,10,string,BACKUPDIR,10001008
+10003028,17,string,"Shell Link: %s
+",10001008
+1000303c,8,string,RESTART,100014c5
+10003048,19,string,"%s%s Service: %s
+",100014c5
+1000305c,11,string,Could not ,100014c5
+10003068,7,string,Create,100014c5
+10003070,7,string,Update,100014c5
+1000414e,12,TerminatedCString,DeleteFileA,
+1000415c,10,TerminatedCString,WriteFile,
+10004168,9,TerminatedCString,lstrlenA,
+10004174,10,TerminatedCString,CopyFileA,
+10004180,19,TerminatedCString,GetFileAttributesA,
+10004196,9,TerminatedCString,lstrcatA,
+100041a2,20,TerminatedCString,MultiByteToWideChar,
+100041b8,12,TerminatedCString,CloseHandle,
+100041c6,9,TerminatedCString,ReadFile,
+100041d2,12,TerminatedCString,CreateFileA,
+100041e0,6,TerminatedCString,Sleep,
+100041e8,9,TerminatedCString,lstrcpyA,
+100041f4,9,TerminatedCString,lstrcmpA,
+100041fe,13,TerminatedCString,KERNEL32.dll,
+1000420e,10,TerminatedCString,wsprintfA,
+1000421a,12,TerminatedCString,MessageBoxA,
+10004226,11,TerminatedCString,USER32.dll,
+10004234,19,TerminatedCString,CloseServiceHandle,
+1000424a,22,TerminatedCString,UnlockServiceDatabase,
+10004262,21,TerminatedCString,ChangeServiceConfigA,
+1000427a,13,TerminatedCString,OpenServiceA,
+1000428a,20,TerminatedCString,LockServiceDatabase,
+100042a0,15,TerminatedCString,CreateServiceA,
+100042b2,15,TerminatedCString,OpenSCManagerA,
+100042c2,13,TerminatedCString,ADVAPI32.dll,
+100042d2,15,TerminatedCString,CoUninitialize,
+100042e4,17,TerminatedCString,CoCreateInstance,
+100042f8,13,TerminatedCString,CoInitialize,
+10004306,10,TerminatedCString,ole32.dll,

@@ -1,0 +1,38 @@
+address,length,type,value,referenced_from_functions
+1000:28ee,12,string,GLBSInstall,
+1000:28fa,10,string,WiseMain,
+1000:2904,13,string,UpdateScreen,
+1000:2912,16,string,DisplayGraphics,
+1000:2922,11,string,DiskPrompt,
+1000:292e,10,string,FileWrite,
+1000:2938,10,string,HandleFtp,
+1000:2942,8,string,Install,
+1000:294a,66,string,Demo installations only run on the computer they were created on.,
+1000:298c,32,string,System DLLs corrupt or missing.,
+1000:29bc,32,string,Corrupt installation detected.,
+1008:0170,14,string,_C_FILE_INFO=,1000:0448
+1008:0222,26,string,"R6000
+- stack overflow
+",1000:04fe
+1008:023e,31,string,"R6003
+- integer divide by 0
+",
+1008:025f,44,string,"R6009
+- not enough space for environment
+",
+1008:028d,33,string,"R6018
+- unexpected heap error
+",
+1008:02b0,37,string,"R6020
+- unexpected QuickWin error
+",
+1008:02d7,42,string,"R6008
+- not enough space for arguments
+",
+1008:0303,29,string,"R6021
+- no main procedure
+",
+1008:0327,16,string,run-time error ,
+1008:0339,45,string,"R6002
+- floating-point support not loaded
+",

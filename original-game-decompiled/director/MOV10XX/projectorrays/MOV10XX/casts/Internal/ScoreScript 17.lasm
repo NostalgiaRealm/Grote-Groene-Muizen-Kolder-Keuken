@@ -1,0 +1,70 @@
+on mouseDown
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 27 ........................... <the clickOn>
+  [  4] pushint8 33 ............................. <33>
+  [  6] get 6 ................................... <the loc of sprite the clickOn>
+  [  8] setglobal 28 ............................ set oldloc to the loc of sprite the clickOn
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] thebuiltin 27 ........................... <the clickOn>
+  [ 14] setglobal 46 ............................ set oldsprite to the clickOn
+  [ 16] pusharglist 0 ........................... <>
+  [ 18] thebuiltin 27 ........................... <the clickOn>
+  [ 20] pushint8 35 ............................. <35>
+  [ 22] get 6 ................................... <the memberNum of sprite the clickOn>
+  [ 24] setlocal 0 .............................. set mnum to the memberNum of sprite the clickOn
+  [ 26] pushint8 19 ............................. <19>
+  [ 28] getlocal 0 .............................. <mnum>
+  [ 30] pushint8 4 .............................. <4>
+  [ 32] set 6 ................................... set the castNum of sprite 19 to mnum
+  [ 34] pusharglistnoret 0 ...................... <>
+  [ 36] extcall 24 .............................. updateStage()
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pushint8 3 .............................. <3>
+  [ 42] pushzero ................................ <0>
+  [ 43] pushzero ................................ <0>
+  [ 44] pushzero ................................ <0>
+  [ 45] pushzero ................................ <0>
+  [ 46] pushzero ................................ <0>
+  [ 47] pushzero ................................ <0>
+  [ 48] getlocal 0 .............................. <mnum>
+  [ 50] pusharglist 1 ........................... <mnum>
+  [ 52] extcall 43 .............................. <cast mnum>
+  [ 54] getobjprop 41 ........................... <the name of cast mnum>
+  [ 56] getchunk ................................ <char 1 to 3 of (the name of cast mnum)>
+  [ 57] setlocal 8 .............................. set newcast to char 1 to 3 of (the name of cast mnum)
+  [ 59] pusharglist 0 ........................... <>
+  [ 61] thebuiltin 27 ........................... <the clickOn>
+  [ 63] getlocal 8 .............................. <newcast>
+  [ 65] pushzero ................................ <0>
+  [ 66] pushint8 10 ............................. <10>
+  [ 68] get 9 ................................... <the number of member newcast>
+  [ 70] pushint8 4 .............................. <4>
+  [ 72] set 6 ................................... set the castNum of sprite the clickOn to the number of member newcast
+  [ 74] pusharglist 0 ........................... <>
+  [ 76] thebuiltin 25 ........................... <the mouseDown>
+  [ 78] jmpifz [107] ............................ repeat while the mouseDown
+  [ 81] pushint8 19 ............................. <19>
+  [ 83] pusharglist 0 ........................... <>
+  [ 85] thebuiltin 29 ........................... <the mouseH>
+  [ 87] pushint8 13 ............................. <13>
+  [ 89] set 6 ................................... set the locH of sprite 19 to the mouseH
+  [ 91] pushint8 19 ............................. <19>
+  [ 93] pusharglist 0 ........................... <>
+  [ 95] thebuiltin 31 ........................... <the mouseV>
+  [ 97] pushint8 14 ............................. <14>
+  [ 99] set 6 ................................... set the locV of sprite 19 to the mouseV
+  [101] pusharglistnoret 0 ...................... <>
+  [103] extcall 24 .............................. updateStage()
+  [105] endrepeat [ 74]
+  [107] ret
+end
+
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 0 .............................. <"select">
+  [  4] pusharglistnoret 2 ...................... <1, "select">
+  [  6] extcall 66 .............................. puppetSound(1, "select")
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 33 .............................. snaptogrid()
+  [ 12] ret
+end

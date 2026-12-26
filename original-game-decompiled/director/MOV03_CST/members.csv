@@ -1,0 +1,12 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,RCOUNT~1.TIF,,0,651,488,157,198,8,2,10,0x240,BITD:11@0xb00 THUM:12@0x572
+1,2,palette,bg03aa.PAL,,0,,,,,,,13,0x2a0,CLUT:14@0x3e8c4
+1,3,sound,Alarm,,0,,,,,,,15,0x2f6,snd :16@0x3eecc
+1,4,sound,Boing,,0,,,,,,,17,0x334,snd :18@0x45e6e
+1,6,sound,Failure,,0,,,,,,,21,0x372,snd :22@0x4fa12
+1,7,sound,Metfru,,0,,,,,,,23,0x3b2,snd :24@0x6f068
+1,8,sound,Shake,,0,,,,,,,25,0x3f0,snd :26@0x74b3e
+1,9,sound,Success,,0,,,,,,,6,0x42e,snd :9@0x7f294
+1,10,sound,Swing,,0,,,,,,,29,0x46e,snd :30@0x944e2
+1,11,sound,Swing2,,0,,,,,,,31,0x4ac,snd :32@0x9d328
+1,14,sound,Selectf,,0,,,,,,,37,0x4ea,snd :38@0xb0e3e

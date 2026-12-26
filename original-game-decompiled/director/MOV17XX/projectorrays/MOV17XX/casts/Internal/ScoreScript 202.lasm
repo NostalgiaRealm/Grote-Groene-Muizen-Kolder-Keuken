@@ -1,0 +1,6 @@
+on exitFrame
+  [  0] getglobal 170 ........................... <greturn>
+  [  2] pusharglistnoret 1 ...................... <greturn>
+  [  4] extcall 69 .............................. go(greturn)
+  [  6] ret
+end

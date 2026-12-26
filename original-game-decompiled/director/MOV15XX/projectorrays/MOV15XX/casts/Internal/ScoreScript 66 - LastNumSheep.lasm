@@ -1,0 +1,195 @@
+on mouseUp
+  [  0] getglobal 55 ............................ <gClick>
+  [  2] setglobal 56 ............................ set gClickLast to gClick
+  [  4] pusharglist 0 ........................... <>
+  [  6] thebuiltin 9 ............................ <the clickOn>
+  [  8] setglobal 55 ............................ set gClick to the clickOn
+  [ 10] getglobal 55 ............................ <gClick>
+  [ 12] getglobal 56 ............................ <gClickLast>
+  [ 14] pusharglist 1 ........................... <gClickLast>
+  [ 16] extcall 63 .............................. <sprite(gClickLast)>
+  [ 18] ontospr ................................. <sprite gClick intersects sprite(gClickLast)>
+  [ 19] jmpifz [122] ............................ if sprite gClick intersects sprite(gClickLast) then / else
+  [ 22] getglobal 12 ............................ <lTrackroute>
+  [ 24] getglobal 55 ............................ <gClick>
+  [ 26] pusharglist 2 ........................... <lTrackroute, gClick>
+  [ 28] extcall 11 .............................. <getPos(lTrackroute, gClick)>
+  [ 30] setlocal 0 .............................. set vIndex to getPos(lTrackroute, gClick)
+  [ 32] getglobal 55 ............................ <gClick>
+  [ 34] pushint8 18 ............................. <18>
+  [ 36] get 6 ................................... <the puppet of sprite gClick>
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] eq ...................................... <the puppet of sprite gClick = 1>
+  [ 41] jmpifz [ 73] ............................ if the puppet of sprite gClick = 1 then / else
+  [ 44] getglobal 55 ............................ <gClick>
+  [ 46] pushzero ................................ <0>
+  [ 47] pusharglistnoret 2 ...................... <gClick, 0>
+  [ 49] extcall 10 .............................. puppetSprite(gClick, 0)
+  [ 51] getlocal 0 .............................. <vIndex>
+  [ 53] pushzero ................................ <0>
+  [ 54] eq ...................................... <vIndex = 0>
+  [ 55] jmpifz [ 70] ............................ if vIndex = 0 then
+  [ 58] getglobal 12 ............................ <lTrackroute>
+  [ 60] getglobal 55 ............................ <gClick>
+  [ 62] pusharglistnoret 2 ...................... <lTrackroute, gClick>
+  [ 64] extcall 14 .............................. add(lTrackroute, gClick)
+  [ 66] pusharglistnoret 0 ...................... <>
+  [ 68] localcall 1 ............................. hCount()
+  [ 70] jmp [115]
+  [ 73] getglobal 12 ............................ <lTrackroute>
+  [ 75] pusharglist 1 ........................... <lTrackroute>
+  [ 77] extcall 15 .............................. <getLast(lTrackroute)>
+  [ 79] setlocal 8 .............................. set vLast to getLast(lTrackroute)
+  [ 81] getglobal 12 ............................ <lTrackroute>
+  [ 83] getlocal 0 .............................. <vIndex>
+  [ 85] pusharglist 2 ........................... <lTrackroute, vIndex>
+  [ 87] extcall 16 .............................. <getAt(lTrackroute, vIndex)>
+  [ 89] setlocal 16 ............................. set vTemp to getAt(lTrackroute, vIndex)
+  [ 91] getlocal 8 .............................. <vLast>
+  [ 93] getlocal 16 ............................. <vTemp>
+  [ 95] eq ...................................... <vLast = vTemp>
+  [ 96] jmpifz [107] ............................ if vLast = vTemp then
+  [ 99] getglobal 12 ............................ <lTrackroute>
+  [101] getlocal 0 .............................. <vIndex>
+  [103] pusharglistnoret 2 ...................... <lTrackroute, vIndex>
+  [105] extcall 17 .............................. deleteAt(lTrackroute, vIndex)
+  [107] getglobal 55 ............................ <gClick>
+  [109] pushint8 1 .............................. <1>
+  [111] pusharglistnoret 2 ...................... <gClick, 1>
+  [113] extcall 10 .............................. puppetSprite(gClick, 1)
+  [115] pusharglistnoret 0 ...................... <>
+  [117] extcall 19 .............................. updateStage()
+  [119] jmp [126]
+  [122] getglobal 56 ............................ <gClickLast>
+  [124] setglobal 55 ............................ set gClick to gClickLast
+  [126] ret
+end
+
+on hCount
+  [  0] getglobal 12 ............................ <lTrackroute>
+  [  2] pusharglist 1 ........................... <lTrackroute>
+  [  4] extcall 64 .............................. <count(lTrackroute)>
+  [  6] setlocal 0 .............................. set vCount to count(lTrackroute)
+  [  8] getlocal 0 .............................. <vCount>
+  [ 10] pushint8 6 .............................. <6>
+  [ 12] gt ...................................... <vCount > 6>
+  [ 13] jmpifz [247] ............................ if vCount > 6 then / else
+  [ 16] getglobal 12 ............................ <lTrackroute>
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 2 ........................... <lTrackroute, 1>
+  [ 22] extcall 16 .............................. <getAt(lTrackroute, 1)>
+  [ 24] setglobal 48 ............................ set gTotal to getAt(lTrackroute, 1)
+  [ 26] pushint8 2 .............................. <2>
+  [ 28] setlocal 8
+  [ 30] getlocal 8
+  [ 32] getglobal 12 ............................ <lTrackroute>
+  [ 34] pusharglist 1 ........................... <lTrackroute>
+  [ 36] extcall 64 .............................. <count(lTrackroute)>
+  [ 38] lteq
+  [ 39] jmpifz [ 85] ............................ repeat with vX = 2 to count(lTrackroute)
+  [ 42] getglobal 12 ............................ <lTrackroute>
+  [ 44] getlocal 8 .............................. <vX>
+  [ 46] pusharglist 2 ........................... <lTrackroute, vX>
+  [ 48] extcall 16 .............................. <getAt(lTrackroute, vX)>
+  [ 50] setlocal 16 ............................. set v1 to getAt(lTrackroute, vX)
+  [ 52] getglobal 50 ............................ <lGame1>
+  [ 54] getlocal 16 ............................. <v1>
+  [ 56] pushint8 14 ............................. <14>
+  [ 58] sub ..................................... <v1 - 14>
+  [ 59] pusharglist 2 ........................... <lGame1, v1 - 14>
+  [ 61] extcall 16 .............................. <getAt(lGame1, v1 - 14)>
+  [ 63] pusharglist 1 ........................... <getAt(lGame1, v1 - 14)>
+  [ 65] extcall 65 .............................. <value(getAt(lGame1, v1 - 14))>
+  [ 67] setlocal 24 ............................. set v2 to value(getAt(lGame1, v1 - 14))
+  [ 69] getglobal 48 ............................ <gTotal>
+  [ 71] getlocal 24 ............................. <v2>
+  [ 73] add ..................................... <gTotal + v2>
+  [ 74] setglobal 48 ............................ set gTotal to gTotal + v2
+  [ 76] pushint8 1
+  [ 78] getlocal 8
+  [ 80] add
+  [ 81] setlocal 8
+  [ 83] endrepeat [ 30]
+  [ 85] pushint8 15 ............................. <15>
+  [ 87] setlocal 32
+  [ 89] getlocal 32
+  [ 91] pushint8 39 ............................. <39>
+  [ 93] lteq
+  [ 94] jmpifz [113] ............................ repeat with vZ = 15 to 39
+  [ 97] getlocal 32 ............................. <vZ>
+  [ 99] pushzero ................................ <0>
+  [100] pusharglistnoret 2 ...................... <vZ, 0>
+  [102] extcall 10 .............................. puppetSprite(vZ, 0)
+  [104] pushint8 1
+  [106] getlocal 32
+  [108] add
+  [109] setlocal 32
+  [111] endrepeat [ 89]
+  [113] getglobal 28 ............................ <gLevel>
+  [115] peek 0 .................................. case gLevel of
+  [117] pushint8 1 .............................. <1>
+  [119] eq
+  [120] jmpifz [136] ............................ (case) 1:
+  [123] getglobal 47 ............................ <lScoreList>
+  [125] pushint8 5 .............................. <5>
+  [127] pusharglist 2 ........................... <lScoreList, 5>
+  [129] extcall 16 .............................. <getAt(lScoreList, 5)>
+  [131] setlocal 40 ............................. set vTmp to getAt(lScoreList, 5)
+  [133] jmp [175]
+  [136] peek 0
+  [138] pushint8 2 .............................. <2>
+  [140] eq
+  [141] jmpifz [157] ............................ (case) 2:
+  [144] getglobal 47 ............................ <lScoreList>
+  [146] pushint8 6 .............................. <6>
+  [148] pusharglist 2 ........................... <lScoreList, 6>
+  [150] extcall 16 .............................. <getAt(lScoreList, 6)>
+  [152] setlocal 40 ............................. set vTmp to getAt(lScoreList, 6)
+  [154] jmp [175]
+  [157] peek 0
+  [159] pushint8 3 .............................. <3>
+  [161] eq
+  [162] jmpifz [175] ............................ (case) 3:
+  [165] getglobal 47 ............................ <lScoreList>
+  [167] pushint8 13 ............................. <13>
+  [169] pusharglist 2 ........................... <lScoreList, 13>
+  [171] extcall 16 .............................. <getAt(lScoreList, 13)>
+  [173] setlocal 40 ............................. set vTmp to getAt(lScoreList, 13)
+  [175] pop 1 ................................... end case
+  [177] getglobal 48 ............................ <gTotal>
+  [179] getlocal 40 ............................. <vTmp>
+  [181] eq ...................................... <gTotal = vTmp>
+  [182] jmpifz [198] ............................ if gTotal = vTmp then / else
+  [185] pusharglistnoret 0 ...................... <>
+  [187] extcall 46 .............................. hPuppetsOff()
+  [189] pushcons 0 .............................. <"sheeptalk">
+  [191] pusharglistnoret 1 ...................... <"sheeptalk">
+  [193] extcall 51 .............................. go("sheeptalk")
+  [195] jmp [244]
+  [198] pusharglistnoret 0 ...................... <>
+  [200] extcall 46 .............................. hPuppetsOff()
+  [202] pushint8 1 .............................. <1>
+  [204] pushcons 8 .............................. <"lose">
+  [206] pusharglistnoret 2 ...................... <1, "lose">
+  [208] extcall 66 .............................. puppetSound(1, "lose")
+  [210] pushint8 1 .............................. <1>
+  [212] getobjprop 74 ........................... <the soundBusy of 1>
+  [214] jmpifz [219] ............................ repeat while the soundBusy of 1
+  [217] endrepeat [210]
+  [219] pushsymb 72 ............................. <#playFile>
+  [221] pushint8 1 .............................. <1>
+  [223] pushcons 16 ............................. <"sounds\\G15L.aif">
+  [225] pusharglistnoret 3 ...................... <1, "sounds\\G15L.aif">
+  [227] extcall 73 .............................. sound playFile 1, "sounds\\G15L.aif"
+  [229] pushint8 1 .............................. <1>
+  [231] getobjprop 74 ........................... <the soundBusy of 1>
+  [233] jmpifz [238] ............................ repeat while the soundBusy of 1
+  [236] endrepeat [229]
+  [238] pushcons 24 ............................. <"sheep">
+  [240] pusharglistnoret 1 ...................... <"sheep">
+  [242] extcall 51 .............................. go("sheep")
+  [244] jmp [251]
+  [247] pusharglistnoret 0 ...................... <>
+  [249] extcall 18 .............................. nothing()
+  [251] ret
+end

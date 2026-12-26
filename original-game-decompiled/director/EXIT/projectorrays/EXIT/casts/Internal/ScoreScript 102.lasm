@@ -1,0 +1,5 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"trump1">
+  [  2] setglobal 1 ............................. set instrument to "trump1"
+  [  4] ret
+end

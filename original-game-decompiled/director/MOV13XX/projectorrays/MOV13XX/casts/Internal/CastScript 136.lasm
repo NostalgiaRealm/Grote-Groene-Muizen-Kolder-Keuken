@@ -1,0 +1,64 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 44 ........................... <the mouseH>
+  [  4] pushint8 40 ............................. <40>
+  [  6] lt ...................................... <the mouseH < 40>
+  [  7] jmpifz [ 56] ............................ if the mouseH < 40 then
+  [ 10] getglobal 30 ............................ <gPlayedList>
+  [ 12] pusharglist 1 ........................... <gPlayedList>
+  [ 14] extcall 29 .............................. <voidp(gPlayedList)>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] nteq .................................... <voidp(gPlayedList) <> 1>
+  [ 19] jmpifz [ 46] ............................ if voidp(gPlayedList) <> 1 then
+  [ 22] getglobal 30 ............................ <gPlayedList>
+  [ 24] getmovieprop 32 ......................... <the movieName>
+  [ 26] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 28] extcall 31 .............................. <getProp(gPlayedList, the movieName)>
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] nteq .................................... <getProp(gPlayedList, the movieName) <> 2>
+  [ 33] jmpifz [ 46] ............................ if getProp(gPlayedList, the movieName) <> 2 then
+  [ 36] getglobal 30 ............................ <gPlayedList>
+  [ 38] getmovieprop 32 ......................... <the movieName>
+  [ 40] pushint8 1 .............................. <1>
+  [ 42] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 44] extcall 35 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 46] pusharglistnoret 0 ...................... <>
+  [ 48] extcall 37 .............................. hPuppetsOff()
+  [ 50] pushcons 0 .............................. <"quittomenu">
+  [ 52] pusharglistnoret 1 ...................... <"quittomenu">
+  [ 54] extcall 8 ............................... go("quittomenu")
+  [ 56] pusharglist 0 ........................... <>
+  [ 58] thebuiltin 44 ........................... <the mouseH>
+  [ 60] pushint8 585 ............................ <585>
+  [ 63] gt ...................................... <the mouseH > 585>
+  [ 64] pushint8 2 .............................. <2>
+  [ 66] pusharglist 1 ........................... <2>
+  [ 68] extcall 45 .............................. <soundBusy(2)>
+  [ 70] pushint8 1 .............................. <1>
+  [ 72] nteq .................................... <soundBusy(2) <> 1>
+  [ 73] and ..................................... <(the mouseH > 585) and (soundBusy(2) <> 1)>
+  [ 74] jmpifz [121] ............................ if (the mouseH > 585) and (soundBusy(2) <> 1) then
+  [ 77] pushsymb 33 ............................. <#playFile>
+  [ 79] pushint8 2 .............................. <2>
+  [ 81] pushcons 8 .............................. <"sounds\\G13H.aif">
+  [ 83] pusharglistnoret 3 ...................... <2, "sounds\\G13H.aif">
+  [ 85] extcall 34 .............................. sound playFile 2, "sounds\\G13H.aif"
+  [ 87] pushint8 2 .............................. <2>
+  [ 89] pusharglist 1 ........................... <2>
+  [ 91] extcall 45 .............................. <soundBusy(2)>
+  [ 93] jmpifz [117] ............................ repeat while soundBusy(2)
+  [ 96] pusharglist 0 ........................... <>
+  [ 98] thebuiltin 46 ........................... <the mouseDown>
+  [100] jmpifz [115] ............................ if the mouseDown then
+  [103] pushint8 2 .............................. <2>
+  [105] pushzero ................................ <0>
+  [106] pusharglistnoret 2 ...................... <2, 0>
+  [108] extcall 47 .............................. puppetSound(2, 0)
+  [110] pusharglistnoret 0 ...................... <>
+  [112] extcall 48 .............................. dontPassEvent()
+  [114] ret ..................................... exit
+  [115] endrepeat [ 87]
+  [117] pusharglistnoret 0 ...................... <>
+  [119] extcall 9 ............................... updateStage()
+  [121] ret
+end

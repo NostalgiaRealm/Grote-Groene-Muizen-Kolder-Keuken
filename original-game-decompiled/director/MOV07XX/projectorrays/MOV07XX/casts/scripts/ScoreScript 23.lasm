@@ -1,0 +1,10 @@
+on exitFrame
+  [  0] getglobal 6 ............................. <gCircle>
+  [  2] pushint8 1 .............................. <1>
+  [  4] add ..................................... <gCircle + 1>
+  [  5] setglobal 6 ............................. set gCircle to gCircle + 1
+  [  7] pushcons 0 .............................. <"START">
+  [  9] pusharglistnoret 1 ...................... <"START">
+  [ 11] extcall 35 .............................. go("START")
+  [ 13] ret
+end

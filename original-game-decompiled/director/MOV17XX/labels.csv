@@ -1,0 +1,13 @@
+frame,label,comment
+4,puppetoff,
+8,wait,
+10,L3,
+15,movehor,
+27,movevert,
+42,restore,
+54,move bag,
+62,I win,
+67,You win,
+96,computer win,
+126,player win,
+163,quittomenu,

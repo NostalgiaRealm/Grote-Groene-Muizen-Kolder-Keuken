@@ -1,0 +1,38 @@
+on exitFrame
+  [  0] getglobal 63 ............................ <gPlayedList>
+  [  2] pusharglist 1 ........................... <gPlayedList>
+  [  4] extcall 62 .............................. <voidp(gPlayedList)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] nteq .................................... <voidp(gPlayedList) <> 1>
+  [  9] jmpifz [ 71] ............................ if voidp(gPlayedList) <> 1 then
+  [ 12] getglobal 63 ............................ <gPlayedList>
+  [ 14] getmovieprop 65 ......................... <the movieName>
+  [ 16] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 18] extcall 64 .............................. <getProp(gPlayedList, the movieName)>
+  [ 20] pushzero ................................ <0>
+  [ 21] eq ...................................... <getProp(gPlayedList, the movieName) = 0>
+  [ 22] jmpifz [ 71] ............................ if getProp(gPlayedList, the movieName) = 0 then
+  [ 25] pushsymb 68 ............................. <#playFile>
+  [ 27] pushint8 1 .............................. <1>
+  [ 29] pushcons 0 .............................. <"sounds\\G16.aif">
+  [ 31] pusharglistnoret 3 ...................... <1, "sounds\\G16.aif">
+  [ 33] extcall 69 .............................. sound playFile 1, "sounds\\G16.aif"
+  [ 35] getglobal 63 ............................ <gPlayedList>
+  [ 37] getmovieprop 65 ......................... <the movieName>
+  [ 39] pushint8 1 .............................. <1>
+  [ 41] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 43] extcall 66 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 45] pushint8 1 .............................. <1>
+  [ 47] pusharglist 1 ........................... <1>
+  [ 49] extcall 67 .............................. <soundBusy(1)>
+  [ 51] jmpifz [ 71] ............................ repeat while soundBusy(1)
+  [ 54] pusharglist 0 ........................... <>
+  [ 56] thebuiltin 59 ........................... <the mouseDown>
+  [ 58] jmpifz [ 69] ............................ if the mouseDown then
+  [ 61] pushsymb 86 ............................. <#stop>
+  [ 63] pushint8 1 .............................. <1>
+  [ 65] pusharglistnoret 2 ...................... <1>
+  [ 67] extcall 69 .............................. sound stop 1
+  [ 69] endrepeat [ 45]
+  [ 71] ret
+end

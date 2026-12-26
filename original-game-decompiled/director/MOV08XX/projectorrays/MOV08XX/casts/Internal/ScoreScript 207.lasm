@@ -1,0 +1,15 @@
+on exitFrame
+  [  0] pushsymb 81 ............................. <#playFile>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pushcons 0 .............................. <"sounds\\G8W.aif">
+  [  6] pusharglistnoret 3 ...................... <1, "sounds\\G8W.aif">
+  [  8] extcall 82 .............................. sound playFile 1, "sounds\\G8W.aif"
+  [ 10] pusharglistnoret 0 ...................... <>
+  [ 12] extcall 18 .............................. updateStage()
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] pusharglist 1 ........................... <1>
+  [ 18] extcall 63 .............................. <soundBusy(1)>
+  [ 20] jmpifz [ 25] ............................ repeat while soundBusy(1)
+  [ 23] endrepeat [ 14]
+  [ 25] ret
+end

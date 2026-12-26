@@ -1,0 +1,31 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 13 ........................... <the frame>
+  [  4] pushint8 8 .............................. <8>
+  [  6] lt ...................................... <the frame < 8>
+  [  7] jmpifz [ 54] ............................ if the frame < 8 then
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] thebuiltin 56 ........................... <the clickOn>
+  [ 14] pushint8 9 .............................. <9>
+  [ 16] sub ..................................... <the clickOn - 9>
+  [ 17] pushint8 4 .............................. <4>
+  [ 19] div ..................................... <(the clickOn - 9) / 4>
+  [ 20] setglobal 57 ............................ set myglass to (the clickOn - 9) / 4
+  [ 22] getglobal 99 ............................ <theglass>
+  [ 24] pusharglist 0 ........................... <>
+  [ 26] thebuiltin 56 ........................... <the clickOn>
+  [ 28] nteq .................................... <theglass <> the clickOn>
+  [ 29] jmpifz [ 43] ............................ if theglass <> the clickOn then / else
+  [ 32] pusharglist 0 ........................... <>
+  [ 34] thebuiltin 56 ........................... <the clickOn>
+  [ 36] pusharglistnoret 1 ...................... <the clickOn>
+  [ 38] extcall 58 .............................. moveg(the clickOn)
+  [ 40] jmp [ 54]
+  [ 43] pusharglist 0 ........................... <>
+  [ 45] thebuiltin 56 ........................... <the clickOn>
+  [ 47] pusharglistnoret 1 ...................... <the clickOn>
+  [ 49] extcall 61 .............................. moveoldg(the clickOn)
+  [ 51] pushzero ................................ <0>
+  [ 52] setglobal 63 ............................ set oldglass to 0
+  [ 54] ret
+end

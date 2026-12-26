@@ -1,0 +1,91 @@
+on mouseDown
+  [  0] pushzero ................................ <0>
+  [  1] setglobal 12 ............................ set gclickhandle to 0
+  [  3] pusharglist 0 ........................... <>
+  [  5] thebuiltin 97 ........................... <the clickOn>
+  [  7] pushint8 1 .............................. <1>
+  [  9] sub ..................................... <the clickOn - 1>
+  [ 10] setlocal 0 .............................. set mypan to the clickOn - 1
+  [ 12] getlocal 0 .............................. <mypan>
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] add ..................................... <mypan + 1>
+  [ 17] setglobal 22 ............................ set PuppetPan to mypan + 1
+  [ 19] getglobal 8 ............................. <PlacedPans>
+  [ 21] getlocal 0 .............................. <mypan>
+  [ 23] pusharglist 2 ........................... <PlacedPans, mypan>
+  [ 25] extcall 14 .............................. <getAt(PlacedPans, mypan)>
+  [ 27] pushzero ................................ <0>
+  [ 28] eq ...................................... <getAt(PlacedPans, mypan) = 0>
+  [ 29] jmpifz [122] ............................ if getAt(PlacedPans, mypan) = 0 then / else
+  [ 32] pushcons 0 .............................. <"select">
+  [ 34] pusharglistnoret 1 ...................... <"select">
+  [ 36] extcall 16 .............................. puppetSound("select")
+  [ 38] pusharglistnoret 0 ...................... <>
+  [ 40] extcall 18 .............................. updateStage()
+  [ 42] getlocal 0 .............................. <mypan>
+  [ 44] setglobal 19 ............................ set PlacedColours to mypan
+  [ 46] getlocal 0 .............................. <mypan>
+  [ 48] pushint8 1 .............................. <1>
+  [ 50] add ..................................... <mypan + 1>
+  [ 51] setglobal 22 ............................ set PuppetPan to mypan + 1
+  [ 53] pushint8 10 ............................. <10>
+  [ 55] pushint8 1 .............................. <1>
+  [ 57] pusharglistnoret 2 ...................... <10, 1>
+  [ 59] extcall 23 .............................. puppetSprite(10, 1)
+  [ 61] pushint8 10 ............................. <10>
+  [ 63] getglobal 22 ............................ <PuppetPan>
+  [ 65] pushint8 35 ............................. <35>
+  [ 67] get 6 ................................... <the memberNum of sprite PuppetPan>
+  [ 69] pushint8 35 ............................. <35>
+  [ 71] set 6 ................................... set the memberNum of sprite 10 to the memberNum of sprite PuppetPan
+  [ 73] pushint8 10 ............................. <10>
+  [ 75] getglobal 22 ............................ <PuppetPan>
+  [ 77] pushint8 13 ............................. <13>
+  [ 79] get 6 ................................... <the locH of sprite PuppetPan>
+  [ 81] pushint8 13 ............................. <13>
+  [ 83] set 6 ................................... set the locH of sprite 10 to the locH of sprite PuppetPan
+  [ 85] pushint8 10 ............................. <10>
+  [ 87] getglobal 22 ............................ <PuppetPan>
+  [ 89] pushint8 14 ............................. <14>
+  [ 91] get 6 ................................... <the locV of sprite PuppetPan>
+  [ 93] pushint8 14 ............................. <14>
+  [ 95] set 6 ................................... set the locV of sprite 10 to the locV of sprite PuppetPan
+  [ 97] pusharglistnoret 0 ...................... <>
+  [ 99] extcall 18 .............................. updateStage()
+  [101] getglobal 22 ............................ <PuppetPan>
+  [103] pushzero ................................ <0>
+  [104] pushint8 25 ............................. <25>
+  [106] set 6 ................................... set the visible of sprite PuppetPan to 0
+  [108] pusharglist 0 ........................... <>
+  [110] thebuiltin 10 ........................... <the frame>
+  [112] pushint8 1 .............................. <1>
+  [114] add ..................................... <the frame + 1>
+  [115] pusharglistnoret 1 ...................... <the frame + 1>
+  [117] extcall 9 ............................... go(the frame + 1)
+  [119] jmp [170]
+  [122] getglobal 8 ............................. <PlacedPans>
+  [124] getlocal 0 .............................. <mypan>
+  [126] pusharglist 2 ........................... <PlacedPans, mypan>
+  [128] extcall 14 .............................. <getAt(PlacedPans, mypan)>
+  [130] pushint8 1 .............................. <1>
+  [132] eq ...................................... <getAt(PlacedPans, mypan) = 1>
+  [133] jmpifz [170] ............................ if getAt(PlacedPans, mypan) = 1 then
+  [136] pushint8 1 .............................. <1>
+  [138] setglobal 12 ............................ set gclickhandle to 1
+  [140] getlocal 0 .............................. <mypan>
+  [142] pushint8 1 .............................. <1>
+  [144] add ..................................... <mypan + 1>
+  [145] setglobal 25 ............................ set gfalling to mypan + 1
+  [147] getglobal 32 ............................ <gLevel>
+  [149] pushint8 3 .............................. <3>
+  [151] eq ...................................... <gLevel = 3>
+  [152] jmpifz [164] ............................ if gLevel = 3 then / else
+  [155] pushcons 8 .............................. <"L3PlayFX">
+  [157] pusharglistnoret 1 ...................... <"L3PlayFX">
+  [159] extcall 9 ............................... go("L3PlayFX")
+  [161] jmp [170]
+  [164] pushcons 16 ............................. <"PlayFX">
+  [166] pusharglistnoret 1 ...................... <"PlayFX">
+  [168] extcall 9 ............................... go("PlayFX")
+  [170] ret
+end

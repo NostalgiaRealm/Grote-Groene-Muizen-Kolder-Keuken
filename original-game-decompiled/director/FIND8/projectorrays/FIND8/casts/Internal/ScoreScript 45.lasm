@@ -1,0 +1,17 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"lamp2">
+  [  2] pushcons 8 .............................. <"box2">
+  [  4] pushcons 16 ............................. <"box">
+  [  6] pushcons 24 ............................. <"lamp">
+  [  8] pushcons 32 ............................. <"cushion">
+  [ 10] pushcons 40 ............................. <"pot">
+  [ 12] pushcons 48 ............................. <"skirt">
+  [ 14] pushcons 56 ............................. <"curtain">
+  [ 16] pushcons 64 ............................. <"pedestal">
+  [ 18] pusharglist 9 ........................... <["lamp2", "box2", "box", "lamp", "cushion", "pot", "skirt", "curtain", "pedestal"]>
+  [ 20] pushlist ................................ <["lamp2", "box2", "box", "lamp", "cushion", "pot", "skirt", "curtain", "pedestal"]>
+  [ 21] setglobal 18 ............................ set stuff to ["lamp2", "box2", "box", "lamp", "cushion", "pot", "skirt", "curtain", "pedestal"]
+  [ 23] pushcons 72 ............................. <"ps">
+  [ 25] setglobal 20 ............................ set room to "ps"
+  [ 27] ret
+end

@@ -1,0 +1,94 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RBGWOO~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   -46,
+   -66,
+   605,
+   422
+  ],
+  "width": 651,
+  "height": 488,
+  "regY": 178,
+  "regX": 279,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffbeffd201a6025d0200000001f4029700b201170008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1252,
+  "children": [
+   "BITD:11@0x6ba",
+   "THUM:12@0x6de94"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "BG10a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1348,
+  "children": [
+   "CLUT:14@0x4b5f0"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "select",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1464,
+  "children": [
+   "snd :16@0x4bbf8"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Trumpet2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1526,
+  "children": [
+   "snd :18@0x4dee8"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Gong",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1590,
+  "children": [
+   "snd :20@0x5e742"
+  ]
+ }
+]

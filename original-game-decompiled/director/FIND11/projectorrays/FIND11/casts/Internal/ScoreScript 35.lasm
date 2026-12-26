@@ -1,0 +1,23 @@
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 1 ............................ <the machineType>
+  [  4] pushint8 256 ............................ <256>
+  [  7] eq ...................................... <the machineType = 256>
+  [  8] jmpifz [ 27] ............................ if the machineType = 256 then / else
+  [ 11] pushsymb 2 .............................. <#playFile>
+  [ 13] pushint8 1 .............................. <1>
+  [ 15] getglobal 4 ............................. <gsounddrive>
+  [ 17] pushcons 0 .............................. <"sounds\\car.aif">
+  [ 19] joinstr ................................. <gsounddrive & "sounds\\car.aif">
+  [ 20] pusharglistnoret 3 ...................... <1, gsounddrive & "sounds\\car.aif">
+  [ 22] extcall 3 ............................... sound playFile 1, gsounddrive & "sounds\\car.aif"
+  [ 24] jmp [ 40]
+  [ 27] pushsymb 2 .............................. <#playFile>
+  [ 29] pushint8 1 .............................. <1>
+  [ 31] getglobal 4 ............................. <gsounddrive>
+  [ 33] pushcons 8 .............................. <"sounds:car.aif">
+  [ 35] joinstr ................................. <gsounddrive & "sounds:car.aif">
+  [ 36] pusharglistnoret 3 ...................... <1, gsounddrive & "sounds:car.aif">
+  [ 38] extcall 3 ............................... sound playFile 1, gsounddrive & "sounds:car.aif"
+  [ 40] ret
+end

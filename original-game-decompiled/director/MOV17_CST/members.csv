@@ -1,0 +1,14 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,noshad2,,0,642,449,391,198,8,2,10,0xa24,BITD:11@0xea4 THUM:7@0xb811a
+1,2,palette,G17PAL.PAL,,0,,,,,,,13,0xa80,CLUT:14@0x2c356
+1,3,sound,cream2,,0,,,,,,,15,0xac2,snd :16@0x2c95e
+1,4,sound, Laugh.aif,,0,,,,,,,17,0xb00,snd :18@0x34fa8
+1,5,sound,Applause,,0,,,,,,,12,0xb42,snd :25@0x44360
+1,6,sound,Note1,,0,,,,,,,26,0xb82,snd :50@0x7f5ae
+1,7,sound,Note2,,0,,,,,,,51,0xbc0,snd :52@0x8306c
+1,10,bitmap,icegrig1,,0,496,315,391,198,8,51,30,0xbfe,BITD:31@0x877ea THUM:35@0xb8658
+1,11,bitmap,icegrig2,,0,496,315,391,198,8,51,33,0xc5a,BITD:34@0x90cd0 THUM:54@0xb8dde
+1,12,bitmap,icegrig,,0,496,315,391,198,8,51,36,0xcb6,BITD:37@0x9a1a8 THUM:38@0xb9564
+1,13,bitmap,icegrig,,0,496,315,391,198,8,51,39,0xd12,BITD:40@0xa368e THUM:41@0xb9a1e
+1,15,bitmap,noshad2,,0,504,308,391,198,8,51,45,0xd6e,BITD:46@0xacb66 THUM:27@0xb9ed8
+1,16,bitmap,noshad2,,0,504,308,433,198,8,51,48,0xdca,BITD:49@0xb224e THUM:28@0xba366

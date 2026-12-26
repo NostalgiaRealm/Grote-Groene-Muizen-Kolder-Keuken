@@ -1,0 +1,17 @@
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 11 ........................... <the mouseDown>
+  [  4] jmpifz [ 21] ............................ if the mouseDown then / else
+  [  7] pusharglist 0 ........................... <>
+  [  9] thebuiltin 10 ........................... <the frame>
+  [ 11] pushint8 1 .............................. <1>
+  [ 13] add ..................................... <the frame + 1>
+  [ 14] pusharglistnoret 1 ...................... <the frame + 1>
+  [ 16] extcall 9 ............................... go(the frame + 1)
+  [ 18] jmp [ 29]
+  [ 21] pusharglist 0 ........................... <>
+  [ 23] thebuiltin 10 ........................... <the frame>
+  [ 25] pusharglistnoret 1 ...................... <the frame>
+  [ 27] extcall 9 ............................... go(the frame)
+  [ 29] ret
+end

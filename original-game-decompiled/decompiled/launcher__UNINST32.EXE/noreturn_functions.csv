@@ -1,0 +1,2 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+0040b7a0,"_exit",18,false,true,2

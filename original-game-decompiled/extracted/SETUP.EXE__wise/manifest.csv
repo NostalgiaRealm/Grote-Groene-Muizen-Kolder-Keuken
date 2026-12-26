@@ -1,0 +1,16 @@
+index,overlay_offset,compressed,size,crc32,script_destination,all_script_destinations,written_to,name_source
+0,0x3821,1872,4774,24b37ac7,,,WiseScript.bin,installer script (largest early stream containing %MAINDIR%)
+1,0x3f75,58824,104688,d821855a,,,_unnamed/stream_001_00003f75.exe,no script record: installer-internal stream
+2,0x12541,3763,5607,2d0cba84,,,_unnamed/stream_002_00012541.exe,no script record: installer-internal stream
+3,0x133f8,648,3584,0d806022,,,_unnamed/stream_003_000133f8.exe,no script record: installer-internal stream
+4,0x13684,156,248,683399e9,,,_unnamed/stream_004_00013684.bin,no script record: installer-internal stream
+5,0x13724,2533,7168,5f717db7,%TEMP%\%W32INST_PATH_%,%TEMP%\%W32INST_PATH_%,TEMP/W32INST_PATH_,WiseScript record matched by CRC-32
+6,0x1410d,36378,308176,2d3f1f05,,,_unnamed/stream_006_0001410d.bin,no script record: installer-internal stream
+7,0x1cf2b,36378,308176,2d3f1f05,,,_unnamed/stream_007_0001cf2b.bin,no script record: installer-internal stream
+8,0x25d49,3457,38124,6e067f1a,,,_unnamed/stream_008_00025d49.bin,no script record: installer-internal stream
+9,0x26ace,315,484,7b1804b8,,,_unnamed/stream_009_00026ace.bin,no script record: installer-internal stream
+10,0x26c0d,510,1107,aac9ab76,,,_unnamed/stream_010_00026c0d.bin,no script record: installer-internal stream
+11,0x26e0f,337,523,06c31692,,,_unnamed/stream_011_00026e0f.bin,no script record: installer-internal stream
+12,0x26f64,343,538,72605dd2,,,_unnamed/stream_012_00026f64.bin,no script record: installer-internal stream
+13,0x270bf,3457,38124,6e067f1a,,,_unnamed/stream_013_000270bf.bin,no script record: installer-internal stream
+14,0x27e44,298,437,ae0935d1,,,_unnamed/stream_014_00027e44.bin,no script record: installer-internal stream

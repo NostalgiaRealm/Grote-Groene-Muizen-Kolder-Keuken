@@ -1,0 +1,5 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"congas">
+  [  2] setglobal 1 ............................. set instrument to "congas"
+  [  4] ret
+end

@@ -1,0 +1,539 @@
+address,length,type,value,referenced_from_functions
+0040e014,16,string,runtime error ,
+0040e024,16,string,"TLOSS error
+",
+0040e034,16,string,"SING error
+",
+0040e044,16,string,"DOMAIN error
+",
+0040e054,40,string,"R6028
+- unable to initialize heap
+",
+0040e07c,56,string,"R6027
+- not enough space for lowio initialization
+",
+0040e0b4,56,string,"R6026
+- not enough space for stdio initialization
+",
+0040e0ec,40,string,"R6025
+- pure virtual function call
+",
+0040e114,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+0040e14c,44,string,"R6019
+- unable to open console device
+",
+0040e178,36,string,"R6018
+- unexpected heap error
+",
+0040e19c,48,string,"R6017
+- unexpected multithread lock error
+",
+0040e1cc,44,string,"R6016
+- not enough space for thread data
+",
+0040e1f8,36,string,"
+abnormal program termination
+",
+0040e21c,44,string,"R6009
+- not enough space for environment
+",0040ce90;00410c5c
+0040e248,44,string,"R6008
+- not enough space for arguments
+",
+0040e274,40,string,"R6002
+- floating point not loaded
+",
+0040e29c,37,string,Microsoft Visual C++ Runtime Library,0040ce90
+0040e2c8,28,string,"Runtime Error!
+
+Program: ",0040ce90
+0040e2e4,24,string,<program name unknown>,0040ce90
+0040e2fc,19,string,GetLastActivePopup,0040d280
+0040e310,16,string,GetActiveWindow,0040d280
+0040e320,12,string,MessageBoxA,0040d280
+0040e32c,11,string,user32.dll,0040d280
+0040e386,13,TerminatedCString,UNWISE32.EXE,0040e34c
+0040e393,12,TerminatedCString,_ItemDlg@16,0040e374
+0040e39f,16,TerminatedCString,_MainWndProc@16,0040e378
+0040e3af,14,TerminatedCString,_SharedDlg@16,0040e37c
+0040f020,14,string,GLBSUninstall,0040218c;004021ee;0040f098
+0040f030,53,string,Software\Microsoft\Windows\CurrentVersion\SharedDLLs,004039fb;00407fed;0040f094
+0040f09c,12,string,%s /z %s %s,00401000
+0040f0a8,13,string,_MSRSTRT.EXE,00401000
+0040f0b8,13,string,_MSSETUP.EXE,00401000
+0040f0cc,12,string,install.log,00401000
+0040f0d8,19,string,Ctl3dSubclassDlgEx,00401000
+0040f0ec,18,string,Ctl3dAutoSubclass,00401000
+0040f100,16,string,Ctl3dUnregister,00401000
+0040f110,14,string,Ctl3dRegister,00401000
+0040f120,12,string,CTL3D32.DLL,00401000
+0040f12c,14,string,No Background,00401000
+0040f13c,9,string,End Blue,00401000
+0040f148,10,string,End Green,00401000
+0040f154,8,string,End Red,00401000
+0040f15c,11,string,Start Blue,00401000
+0040f168,12,string,Start Green,00401000
+0040f174,9,string,Settings,00401000;0040921a
+0040f180,10,string,Start Red,00401000
+0040f198,12,string,INSTALL.LOG,00401000
+0040f1b0,6,string,%s=%s,00402e31
+0040f1b8,21,string,%s Value Name: %s=%s,00402e31
+0040f1d0,18,string,%s Value Name: %s,00402e31
+0040f1e4,15,string,%s: [%s] %s=%s,00402e31
+0040f1f4,12,string,RegDB Old: ,004039fb
+0040f200,13,string,RegDB Type: ,004039fb
+0040f210,13,string,RegDB Name: ,004039fb
+0040f220,12,string,RegDB Val: ,004039fb
+0040f22c,12,string,RegDB Key: ,004039fb
+0040f238,13,string,RegDB Root: ,004039fb
+0040f248,13,string,RegDB Tree: ,004039fb
+0040f260,12,string,File Tree: ,004039fb
+0040f26c,11,string,Made Dir: ,004039fb
+0040f278,13,string,SubSystem: B,004039fb
+0040f288,11,string,Icon Cmd: ,004039fb
+0040f294,12,string,Icon Name: ,004039fb
+0040f2a0,13,string,Icon Group: ,004039fb
+0040f2b0,15,string,Execute Name: ,004039fb
+0040f2c0,18,string,Execute Program: ,004039fb
+0040f2d4,15,string,Execute Path: ,004039fb
+0040f2e4,10,string,INI Old: ,004039fb
+0040f2f0,10,string,INI Val: ,004039fb
+0040f2fc,11,string,INI Item: ,004039fb
+0040f308,11,string,INI Sect: ,004039fb
+0040f31c,11,string,INI File: ,004039fb
+0040f328,10,string,INI New: ,004039fb
+0040f334,16,string,Self-Register: ,004039fb
+0040f344,13,string,Add Device: ,004039fb
+0040f354,17,string,Create Service: ,004039fb
+0040f368,12,string,File Edit: ,004039fb
+0040f37c,14,string,Backup Copy: ,004039fb
+0040f38c,17,string,File Overwrite: ,004039fb
+0040f3a0,13,string,Shell Link: ,004039fb
+0040f3b0,12,string,File Copy: ,004039fb
+0040f3bc,28,string,Shared DLL counter ignored:,004039fb
+0040f3d8,17,string,Non-System File:,004039fb
+0040f3ec,19,string,User Rights: Admin,004039fb
+0040f400,16,string,Serial Number: ,004039fb
+0040f410,17,string,Version Number: ,004039fb
+0040f424,10,string,Product: ,004039fb
+0040f430,15,string,Manufacturer: ,004039fb
+0040f440,16,string,Uninstall MIF: ,004039fb
+0040f450,6,string,%s %s,004039fb
+0040f458,9,string, INSTALL,004039fb
+0040f464,14,string, INSTALLATION,004039fb
+0040f474,7,string,Title:,004039fb
+0040f484,8,string,\WIN32S,004039fb
+0040f49c,7,string,"
+
+%s",004076e3
+0040f4a4,7,string,GROUPS,00407a0c
+0040f4ac,8,string,PROGMAN,00407a0c
+0040f4b4,18,string,[DeleteGroup(%s)],00407bf1
+0040f4c8,8,string,STARTUP,00407bf1
+0040f4d0,17,string,[DeleteItem(%s)],00407bf1
+0040f4e4,18,string,"[ShowGroup(%s,1)]",00407bf1
+0040f4f8,18,string,"[ShowGroup(%s,2)]",00407bf1
+0040f528,16,string,OleUninitialize,004083d4
+0040f538,20,string,DllUnregisterServer,004083d4
+0040f54c,18,string,DllRegisterServer,004083d4
+0040f560,14,string,OleInitialize,004083d4
+0040f570,10,string,OLE32.DLL,004083d4
+0040f57c,16,string,%s /UNREGSERVER,004083d4
+0040f590,17,string,Software\Borland,00408579
+0040f5a4,23,string,Software\Borland\BLW32,00408579
+0040f5bc,10,string,IB_Server,00408579
+0040f5c8,9,string,UseCount,00408579
+0040f5d4,33,string,Software\Borland\Database Engine,00408579
+0040f5fc,9,string,Language,00408e52;004093f3
+0040f60c,6,string,Msg%d,00408e52
+0040f614,9,string,[386Enh],00408f50
+0040f620,8,string,device=,00408f50
+0040f628,13,string,~GLBS383.TMP,00408f50
+0040f638,12,string,\SYSTEM.INI,00408f50
+0040f644,19,string,Font Character Set,0040921a
+0040f658,11,string,Title Font,0040921a
+0040f664,16,string,Times New Roman,0040921a
+0040f674,17,string,Canceled by user,004093f3
+0040f688,8,string,Success,004093f3
+0040f690,7,string,Failed,004093f3
+0040f698,10,string,Uninstall,004093f3
+0040f6a4,9,string,Rollback,004093f3
+0040f6b0,1512,string,"START COMPONENT
+  NAME = ""WORKSTATION""
+  START GROUP
+    NAME = ""ComponentID""
+    ID = 1
+    CLASS = ""DMTF|ComponentID|1.0""
+    START ATTRIBUTE
+      NAME = ""Manufacturer""
+      ID = 1
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%1%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Product""
+      ID = 2
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%2%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Version""
+      ID = 3
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%3%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Serial Number""
+      ID = 4
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%4%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""%5%""
+      ID = 5
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%6%""
+    END ATTRIBUTE
+  END GROUP
+  START GROUP
+    NAME = ""%5%Status""
+    ID = 2
+    CLASS = ""MICROSOFT|JOBSTATUS|1.0""
+    START ATTRIBUTE
+      NAME = ""Status""
+      ID = 1
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%7%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Description""
+      ID = 2
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%8%""
+    END ATTRIBUTE
+  END GROUP
+END COMPONENT
+",004093f3
+0040fc98,8,string,Msg1000,004093f3
+0040fca0,23,string,%02d/%02d/%02d %d:%02d,00409629
+0040fcb8,13,string,_MSSETUP.BAT,00409692
+0040fcc8,23,string,"del %s
+rename %s %s
+",00409692
+0040fce0,7,string,rename,00409692
+0040fce8,12,string,WININIT.INI,00409692;004098dd
+0040fcf4,13,string,~GLU%04x.TMP,00409871
+0040fd04,19,string,"[rename]
+NUL=%s
+",004098dd
+0040fd18,9,string,"NUL=%s
+",004098dd
+0041266a,8,TerminatedCString,WinExec,
+00412674,12,TerminatedCString,DeleteFileA,
+00412682,19,TerminatedCString,GetModuleFileNameA,
+00412698,9,TerminatedCString,OpenFile,
+004126a4,9,TerminatedCString,lstrcpyA,
+004126b0,9,TerminatedCString,lstrlenA,
+004126bc,13,TerminatedCString,FreeResource,
+004126cc,8,TerminatedCString,_lclose,
+004126d6,8,TerminatedCString,_lwrite,
+004126e0,8,TerminatedCString,_lcreat,
+004126ea,9,TerminatedCString,lstrcatA,
+004126f6,21,TerminatedCString,GetWindowsDirectoryA,
+0041270e,13,TerminatedCString,LockResource,
+0041271e,13,TerminatedCString,LoadResource,
+0041272e,15,TerminatedCString,SizeofResource,
+00412740,14,TerminatedCString,FindResourceA,
+00412750,12,TerminatedCString,FreeLibrary,
+0041275e,15,TerminatedCString,GetProcAddress,
+00412770,13,TerminatedCString,LoadLibraryA,
+00412780,13,TerminatedCString,SetErrorMode,
+00412790,22,TerminatedCString,GetPrivateProfileIntA,
+004127a8,10,TerminatedCString,CopyFileA,
+004127b4,17,TerminatedCString,GetTempFileNameA,
+004127c8,13,TerminatedCString,GetTempPathA,
+004127d8,10,TerminatedCString,lstrcmpiA,
+004127e4,9,TerminatedCString,lstrcmpA,
+004127f0,25,TerminatedCString,GetPrivateProfileStringA,
+0041280c,7,TerminatedCString,_lopen,
+00412816,20,TerminatedCString,GetSystemDirectoryA,
+0041282c,14,TerminatedCString,GetDriveTypeA,
+0041283c,7,TerminatedCString,_lread,
+00412846,27,TerminatedCString,WritePrivateProfileStringA,
+00412864,20,TerminatedCString,WaitForSingleObject,
+0041287a,15,TerminatedCString,CreateProcessA,
+0041288c,14,TerminatedCString,GetVersionExA,
+0041289c,17,TerminatedCString,RemoveDirectoryA,
+004128b0,19,TerminatedCString,SetFileAttributesA,
+004128c6,15,TerminatedCString,FindFirstFileA,
+004128d8,14,TerminatedCString,FindNextFileA,
+004128e8,10,TerminatedCString,FindClose,
+004128f4,19,TerminatedCString,GetFileAttributesA,
+0041290a,8,TerminatedCString,_llseek,
+00412914,11,TerminatedCString,GlobalFree,
+00412922,13,TerminatedCString,GlobalHandle,
+00412932,11,TerminatedCString,GlobalLock,
+00412940,12,TerminatedCString,GlobalAlloc,
+0041294e,7,TerminatedCString,MulDiv,
+00412958,13,TerminatedCString,GetLocalTime,
+00412968,12,TerminatedCString,MoveFileExA,
+00412974,13,TerminatedCString,KERNEL32.dll,
+00412984,14,TerminatedCString,ExitWindowsEx,
+00412994,10,TerminatedCString,wsprintfA,
+004129a0,12,TerminatedCString,GetMessageA,
+004129ae,17,TerminatedCString,DispatchMessageA,
+004129c2,17,TerminatedCString,TranslateMessage,
+004129d6,14,TerminatedCString,DestroyWindow,
+004129e6,12,TerminatedCString,MessageBoxA,
+004129f4,13,TerminatedCString,SendMessageA,
+00412a04,13,TerminatedCString,PeekMessageA,
+00412a14,17,TerminatedCString,IsDialogMessageA,
+00412a28,19,TerminatedCString,CreateDialogParamA,
+00412a3e,13,TerminatedCString,EnableWindow,
+00412a4e,10,TerminatedCString,SetCursor,
+00412a5a,12,TerminatedCString,LoadCursorA,
+00412a68,12,TerminatedCString,GetSysColor,
+00412a76,10,TerminatedCString,KillTimer,
+00412a82,9,TerminatedCString,SetTimer,
+00412a8e,12,TerminatedCString,LoadBitmapA,
+00412a9c,15,TerminatedCString,RegisterClassA,
+00412aae,10,TerminatedCString,LoadIconA,
+00412aba,13,TerminatedCString,UpdateWindow,
+00412aca,11,TerminatedCString,ShowWindow,
+00412ad8,15,TerminatedCString,SetWindowTextA,
+00412aea,16,TerminatedCString,CreateWindowExA,
+00412afc,10,TerminatedCString,ReleaseDC,
+00412b08,15,TerminatedCString,InvalidateRect,
+00412b1a,6,TerminatedCString,GetDC,
+00412b22,15,TerminatedCString,DefWindowProcA,
+00412b34,9,TerminatedCString,EndPaint,
+00412b40,14,TerminatedCString,GetClientRect,
+00412b50,11,TerminatedCString,BeginPaint,
+00412b5e,16,TerminatedCString,PostQuitMessage,
+00412b70,10,TerminatedCString,EndDialog,
+00412b7c,11,TerminatedCString,MoveWindow,
+00412b8a,14,TerminatedCString,GetWindowRect,
+00412b9a,16,TerminatedCString,SetDlgItemTextA,
+00412bac,20,TerminatedCString,SendDlgItemMessageA,
+00412bc2,15,TerminatedCString,ScreenToClient,
+00412bd4,11,TerminatedCString,GetDlgItem,
+00412be2,15,TerminatedCString,GetWindowTextA,
+00412bf4,10,TerminatedCString,FrameRect,
+00412c00,9,TerminatedCString,SetFocus,
+00412c0c,11,TerminatedCString,OemToCharA,
+00412c1a,16,TerminatedCString,DdeUninitialize,
+00412c2c,14,TerminatedCString,DdeDisconnect,
+00412c3c,18,TerminatedCString,DdeFreeDataHandle,
+00412c50,11,TerminatedCString,DdeGetData,
+00412c5e,21,TerminatedCString,DdeClientTransaction,
+00412c76,23,TerminatedCString,DdeCreateStringHandleA,
+00412c90,11,TerminatedCString,DdeConnect,
+00412c9e,15,TerminatedCString,DdeInitializeA,
+00412cb0,20,TerminatedCString,DdeCreateDataHandle,
+00412cc6,16,TerminatedCString,DialogBoxParamA,
+00412cd8,12,TerminatedCString,FindWindowA,
+00412ce6,17,TerminatedCString,EnumChildWindows,
+00412cfa,10,TerminatedCString,GetParent,
+00412d06,12,TerminatedCString,LoadStringA,
+00412d12,11,TerminatedCString,USER32.dll,
+00412d20,13,TerminatedCString,DeleteObject,
+00412d30,15,TerminatedCString,GetStockObject,
+00412d42,15,TerminatedCString,RealizePalette,
+00412d54,14,TerminatedCString,SelectPalette,
+00412d64,13,TerminatedCString,SelectObject,
+00412d74,7,TerminatedCString,PatBlt,
+00412d7e,17,TerminatedCString,CreateSolidBrush,
+00412d92,12,TerminatedCString,ExtTextOutA,
+00412da0,11,TerminatedCString,SetBkColor,
+00412dae,9,TerminatedCString,DeleteDC,
+00412dba,7,TerminatedCString,BitBlt,
+00412dc4,19,TerminatedCString,CreateCompatibleDC,
+00412dda,20,TerminatedCString,GetTextExtentPointA,
+00412df0,20,TerminatedCString,CreateFontIndirectA,
+00412e06,11,TerminatedCString,GetObjectA,
+00412e14,14,TerminatedCString,CreatePalette,
+00412e24,12,TerminatedCString,CreateFontA,
+00412e32,14,TerminatedCString,GetDeviceCaps,
+00412e40,10,TerminatedCString,GDI32.dll,
+00412e4c,17,TerminatedCString,GetOpenFileNameA,
+00412e5e,13,TerminatedCString,comdlg32.dll,
+00412e6e,12,TerminatedCString,RegCloseKey,
+00412e7c,17,TerminatedCString,RegQueryValueExA,
+00412e90,14,TerminatedCString,RegOpenKeyExA,
+00412ea0,19,TerminatedCString,CloseServiceHandle,
+00412eb6,15,TerminatedCString,OpenSCManagerA,
+00412ec8,14,TerminatedCString,RegDeleteKeyA,
+00412ed8,14,TerminatedCString,RegEnumKeyExA,
+00412ee8,14,TerminatedCString,RegEnumValueA,
+00412ef8,16,TerminatedCString,RegDeleteValueA,
+00412f0a,13,TerminatedCString,RegSetValueA,
+00412f1a,15,TerminatedCString,RegSetValueExA,
+00412f2c,12,TerminatedCString,RegEnumKeyA,
+00412f3a,12,TerminatedCString,RegOpenKeyA,
+00412f48,14,TerminatedCString,DeleteService,
+00412f58,15,TerminatedCString,ControlService,
+00412f6a,13,TerminatedCString,OpenServiceA,
+00412f78,13,TerminatedCString,ADVAPI32.dll,
+00412f88,9,TerminatedCString,HeapFree,
+00412f94,13,TerminatedCString,GetLastError,
+00412fa4,24,TerminatedCString,SetEnvironmentVariableA,
+00412fbe,21,TerminatedCString,GetCurrentDirectoryA,
+00412fd6,21,TerminatedCString,SetCurrentDirectoryA,
+00412fee,10,TerminatedCString,HeapAlloc,
+00412ffa,12,TerminatedCString,CloseHandle,
+00413008,13,TerminatedCString,SetEndOfFile,
+00413018,12,TerminatedCString,GetFileType,
+00413026,12,TerminatedCString,CreateFileA,
+00413034,17,TerminatedCString,GetFullPathNameA,
+00413048,10,TerminatedCString,MoveFileA,
+00413054,17,TerminatedCString,GetModuleHandleA,
+00413068,16,TerminatedCString,GetStartupInfoA,
+0041307a,16,TerminatedCString,GetCommandLineA,
+0041308c,11,TerminatedCString,GetVersion,
+0041309a,12,TerminatedCString,HeapDestroy,
+004130a8,11,TerminatedCString,HeapCreate,
+004130b6,12,TerminatedCString,VirtualFree,
+004130c4,13,TerminatedCString,VirtualAlloc,
+004130d4,20,TerminatedCString,MultiByteToWideChar,
+004130ea,13,TerminatedCString,LCMapStringA,
+004130fa,20,TerminatedCString,WideCharToMultiByte,
+00413110,13,TerminatedCString,LCMapStringW,
+00413120,15,TerminatedCString,GetStringTypeA,
+00413132,15,TerminatedCString,GetStringTypeW,
+00413144,12,TerminatedCString,ExitProcess,
+00413152,17,TerminatedCString,TerminateProcess,
+00413166,18,TerminatedCString,GetCurrentProcess,
+0041317a,13,TerminatedCString,SetStdHandle,
+0041318a,15,TerminatedCString,SetHandleCount,
+0041319c,13,TerminatedCString,GetStdHandle,
+004131ac,15,TerminatedCString,SetFilePointer,
+004131be,10,TerminatedCString,WriteFile,
+004131ca,9,TerminatedCString,ReadFile,
+004131d6,10,TerminatedCString,RtlUnwind,
+004131e2,25,TerminatedCString,UnhandledExceptionFilter,
+004131fe,24,TerminatedCString,FreeEnvironmentStringsA,
+00413218,22,TerminatedCString,GetEnvironmentStrings,
+00413230,24,TerminatedCString,FreeEnvironmentStringsW,
+0041324a,23,TerminatedCString,GetEnvironmentStringsW,
+00413264,10,TerminatedCString,GetCPInfo,
+00413270,7,TerminatedCString,GetACP,
+0041327a,9,TerminatedCString,GetOEMCP,
+0041adf8,2,PascalUnicode,,
+0041adfa,36,PascalUnicode,Installation Logs,00401000
+0041ae1e,30,PascalUnicode,Wise Uninstall,
+0041ae3c,66,PascalUnicode,Could not open INSTALL.LOG file.,
+0041ae7e,52,PascalUnicode,Invalid INSTALL.LOG file.,
+0041aeb2,62,PascalUnicode,Select Private Files to Remove,00402e31
+0041aef0,352,PascalUnicode,The following files should be deleted to remove the software from your system.  Press the Select All button to remove all of the listed files or select the files individually.,00402e31
+0041b050,308,PascalUnicode,"Welcome to the %s uninstall program.
+
+You can choose to automatically uninstall this software or to choose exactly which changes are made to your system.",00402e31
+0041b184,60,PascalUnicode,Select System Files to Remove,00402e31
+0041b1c0,340,PascalUnicode,"The following files were copied to your Windows/System directories during the installation.  Use caution when removing these files, they may be in use by other programs.",00402e31
+0041b314,380,PascalUnicode,Select the Custom button to select which modifications are to be made during the uninstall. Select the Automatic button for the default uninstall options. Press the Next button to continue.,00402e31
+0041b490,58,PascalUnicode,Select Directories to Remove,00402e31
+0041b4ca,324,PascalUnicode,The following directories were created during the installation.  Selecting a directory will remove it and all files and directories that are contained within it.,00402e31
+0041b60e,112,PascalUnicode,You are now ready to uninstall the %s from your system.,00402e31
+0041b67e,54,PascalUnicode,Select INI Files to Remove,00402e31
+0041b6b4,222,PascalUnicode,The following INI files were created during the installation.  Select those INI files that you want to remove.,00402e31
+0041b794,48,PascalUnicode,Select Uninstall Method,00402e31
+0041b7c4,50,PascalUnicode,Select INI Items to Edit,00402e31
+0041b7f6,240,PascalUnicode,The following INI entries were changed during the installation.  Select those INI entries that you want to change back.,00402e31
+0041b8e6,36,PascalUnicode,Perform Uninstall,00402e31
+0041b90a,62,PascalUnicode,Select Registry Keys to Remove,00402e31
+0041b948,246,PascalUnicode,The following Registration Database Keys were created during the installation.  Select those keys that you want to remove.,00402e31
+0041ba3e,318,PascalUnicode,Press the Finish button to perform the uninstall. Press the Back button to change any of the uninstall options. Press the Cancel button to exit the uninstall.,00402e31
+0041bb7c,58,PascalUnicode,Select Registry Keys to Edit,00402e31
+0041bbb6,256,PascalUnicode,The following Registration Database Keys were changed during the installation.  Select those keys that you want to change back.,00402e31
+0041bcb6,20,PascalUnicode,Uninstall,00401000;00402606;00408579
+0041bcca,46,PascalUnicode,Select Icons to Remove,00402e31
+0041bcf8,248,PascalUnicode,The following icons were added to the Program Manager during the installation.  Select those icons that you want to remove.,00402e31
+0041bdf0,278,PascalUnicode,The local interbase server must be stopped before BDE can be uninstalled. Please shutdown the interbase server and press the Retry button.,00408579
+0041bf06,34,PascalUnicode,"Removing File:
+",
+0041bf28,48,PascalUnicode,"Removing System File:
+",
+0041bf58,44,PascalUnicode,"Removing Directory:
+",
+0041bf84,60,PascalUnicode,"Removing Empty Directories:
+",
+0041bfc0,42,PascalUnicode,"Removing INI File:
+",
+0041bfea,40,PascalUnicode,"Editing INI File:
+",
+0041c012,76,PascalUnicode,"Removing Registration Database Key:
+",
+0041c05e,74,PascalUnicode,"Editing Registration Database Key:
+",
+0041c0a8,34,PascalUnicode,"Removing Icon:
+",
+0041c0ca,410,PascalUnicode,"The system indicates that the following shared file is no longer used by any programs and may be deleted.
+
+%s
+
+If any programs are still using this file and it is removed those programs may not function. ",00407fed
+0041c264,312,PascalUnicode,"Leaving this file will not harm your system. If you are not sure what to do, you should select the No to All button. Do you want to remove the shared file?",00407fed
+0041c39c,54,PascalUnicode,"Self-Unregistering file:
+",
+0041c3d2,238,PascalUnicode,The following sub-systems were configured during the installation.  Select those sub-systems that you want to removed.,00402e31
+0041c4c0,58,PascalUnicode,Select Sub-Systems to Remove,00402e31
+0041c4fa,198,PascalUnicode,"Press the Continue button to remove the selected sub-systems.
+Press Cancel to abort the uninstall.",
+0041c5c0,46,PascalUnicode,"Removing Sub-System:
+",
+0041c5ee,228,PascalUnicode,"Performing uninstall of the %s...
+
+Press the Cancel button to cancel the uninstall process and exit this program.",004062d7
+0041c6d2,16,PascalUnicode,&Next >,00402e31
+0041c6e2,16,PascalUnicode,< &Back,00402606
+0041c6f4,14,PascalUnicode,Cancel,00402606
+0041c702,24,PascalUnicode,Select &All,00402606
+0041c71a,26,PascalUnicode,&Select None,00402606
+0041c734,10,PascalUnicode,&Yes,004024c8;00402e31
+0041c73e,8,PascalUnicode,&No,004024c8;00402e31
+0041c746,22,PascalUnicode,No to &All,004024c8
+0041c75c,64,PascalUnicode,Select Registry Trees to Remove,00402e31
+0041c79c,296,PascalUnicode,"The following registry trees were added during the installation. Select those registry keys that you want removed, including all of their sub-keys.",00402e31
+0041c8c4,94,PascalUnicode,"Removing Registration Database Key Sub-Tree:
+",
+0041c922,60,PascalUnicode,"Executing External Program:
+",
+0041c95e,40,PascalUnicode,"Deleting Service:
+",
+0041c986,94,PascalUnicode,Are you sure you want to cancel the uninstall?,00402606
+0041c9e4,22,PascalUnicode,&Automatic,00402e31
+0041c9fa,16,PascalUnicode,&Custom,00402e31
+0041ca0a,48,PascalUnicode,Remove Shared Component,004024c8
+0041ca3a,16,PascalUnicode,&Finish,00402e31
+0041ca4c,34,PascalUnicode,Perform Rollback,00402e31
+0041ca6e,462,PascalUnicode,You selected to backup files that were replaced during the installation. Selecting a rollback will return your computer to the state it was before the last installation or upgrade of this software by restoring any backed up files.,00402e31
+0041cc3c,424,PascalUnicode,You should only perform a rollback if no other applications have been installed after the installation for this software. Only the last installation or upgrade will be removed. Do you want to perform a rollback?,00402e31
+0041cde4,314,PascalUnicode,This software was installed under an account with administrator rights. You should log onto an account with administrator rights to uninstall this software.,
+0041cf1e,242,PascalUnicode,This uninstall must reboot your computer to replace files that were in-use. Press the OK button to reboot your computer.,00401000
+0041d010,2,PascalUnicode,,
+0041d012,2,PascalUnicode,,
+0041d014,2,PascalUnicode,,
+0041d016,2,PascalUnicode,,
+0041d018,2,PascalUnicode,,
+0041d01a,2,PascalUnicode,,
+0041d01c,2,PascalUnicode,,
+0041d01e,2,PascalUnicode,,
+0041d020,2,PascalUnicode,,
+0041d022,2,PascalUnicode,,
+0041d024,2,PascalUnicode,,

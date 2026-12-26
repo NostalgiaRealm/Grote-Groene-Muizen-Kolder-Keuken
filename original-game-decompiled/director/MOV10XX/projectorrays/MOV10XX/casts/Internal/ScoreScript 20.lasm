@@ -1,0 +1,56 @@
+on mouseDown
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 27 ........................... <the clickOn>
+  [  4] pushint8 33 ............................. <33>
+  [  6] get 6 ................................... <the loc of sprite the clickOn>
+  [  8] setglobal 28 ............................ set oldloc to the loc of sprite the clickOn
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] thebuiltin 27 ........................... <the clickOn>
+  [ 14] setglobal 46 ............................ set oldsprite to the clickOn
+  [ 16] pusharglist 0 ........................... <>
+  [ 18] thebuiltin 27 ........................... <the clickOn>
+  [ 20] pushint8 35 ............................. <35>
+  [ 22] get 6 ................................... <the memberNum of sprite the clickOn>
+  [ 24] setlocal 0 .............................. set mnum to the memberNum of sprite the clickOn
+  [ 26] pushint8 41 ............................. <41>
+  [ 28] getlocal 0 .............................. <mnum>
+  [ 30] pushint8 4 .............................. <4>
+  [ 32] set 6 ................................... set the castNum of sprite 41 to mnum
+  [ 34] pusharglistnoret 0 ...................... <>
+  [ 36] extcall 24 .............................. updateStage()
+  [ 38] pusharglist 0 ........................... <>
+  [ 40] thebuiltin 27 ........................... <the clickOn>
+  [ 42] pushcons 0 .............................. <"blip">
+  [ 44] pushzero ................................ <0>
+  [ 45] pushint8 10 ............................. <10>
+  [ 47] get 9 ................................... <the number of member "blip">
+  [ 49] pushint8 4 .............................. <4>
+  [ 51] set 6 ................................... set the castNum of sprite the clickOn to the number of member "blip"
+  [ 53] pusharglist 0 ........................... <>
+  [ 55] thebuiltin 25 ........................... <the mouseDown>
+  [ 57] jmpifz [ 86] ............................ repeat while the mouseDown
+  [ 60] pushint8 41 ............................. <41>
+  [ 62] pusharglist 0 ........................... <>
+  [ 64] thebuiltin 29 ........................... <the mouseH>
+  [ 66] pushint8 13 ............................. <13>
+  [ 68] set 6 ................................... set the locH of sprite 41 to the mouseH
+  [ 70] pushint8 41 ............................. <41>
+  [ 72] pusharglist 0 ........................... <>
+  [ 74] thebuiltin 31 ........................... <the mouseV>
+  [ 76] pushint8 14 ............................. <14>
+  [ 78] set 6 ................................... set the locV of sprite 41 to the mouseV
+  [ 80] pusharglistnoret 0 ...................... <>
+  [ 82] extcall 24 .............................. updateStage()
+  [ 84] endrepeat [ 53]
+  [ 86] ret
+end
+
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushcons 8 .............................. <"select">
+  [  4] pusharglistnoret 2 ...................... <1, "select">
+  [  6] extcall 66 .............................. puppetSound(1, "select")
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 86 .............................. snaptogrid2()
+  [ 12] ret
+end

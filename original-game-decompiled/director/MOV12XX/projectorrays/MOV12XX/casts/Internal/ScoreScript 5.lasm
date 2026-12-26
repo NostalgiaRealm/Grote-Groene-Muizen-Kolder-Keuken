@@ -1,0 +1,13 @@
+on exitFrame
+  [  0] getglobal 63 ............................ <gLevel>
+  [  2] pushint8 1 .............................. <1>
+  [  4] nteq .................................... <gLevel <> 1>
+  [  5] jmpifz [ 12] ............................ if gLevel <> 1 then
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 74 .............................. timecheck()
+  [ 12] pusharglist 0 ........................... <>
+  [ 14] thebuiltin 12 ........................... <the frame>
+  [ 16] pusharglistnoret 1 ...................... <the frame>
+  [ 18] extcall 13 .............................. go(the frame)
+  [ 20] ret
+end

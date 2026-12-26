@@ -1,0 +1,77 @@
+[
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Click",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 10,
+  "castOffset": 852,
+  "children": [
+   "snd :11@0x4cc"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Gong",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 12,
+  "castOffset": 914,
+  "children": [
+   "snd :13@0x44a2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Lose",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 14,
+  "castOffset": 974,
+  "children": [
+   "snd :15@0x13bf4"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Rotate3",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 16,
+  "castOffset": 1034,
+  "children": [
+   "snd :17@0x2974a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Up",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 18,
+  "castOffset": 1098,
+  "children": [
+   "snd :19@0x39a20"
+  ]
+ }
+]

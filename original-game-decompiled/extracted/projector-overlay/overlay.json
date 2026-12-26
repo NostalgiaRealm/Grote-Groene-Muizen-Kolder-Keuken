@@ -1,0 +1,107 @@
+{
+ "source_sha256": "18f6a6992f62e288f62904e6f8bdc70f9faa37264697861e2a2326e9731143fc",
+ "overlay_offset": 1215488,
+ "appl_offset": 1382773,
+ "stage": [
+  640,
+  480
+ ],
+ "fields": [
+  18,
+  20,
+  0,
+  2
+ ],
+ "table": [
+  {
+   "offset": 1218100,
+   "name": "asifont",
+   "ext": "map"
+  },
+  {
+   "offset": 1218648,
+   "name": "asiport",
+   "ext": "rsr"
+  },
+  {
+   "offset": 1230245,
+   "name": "projectr",
+   "ext": "rsr"
+  },
+  {
+   "offset": 1295733,
+   "name": "xobglu16",
+   "ext": "dll"
+  },
+  {
+   "offset": 1359221,
+   "name": "xobglu32",
+   "ext": "dll"
+  }
+ ],
+ "parts": [
+  {
+   "file": "MMATHS95_pe_image.exe",
+   "size": 1215488,
+   "sha256": "ab01b852e7eb98c3875abfe51ea2e0aabce0a0d2210e6b572bb675cf3a6e38f2",
+   "file_offset": 0,
+   "note": "PE image without overlay, what the loader maps"
+  },
+  {
+   "file": "pj95_header.bin",
+   "size": 2612,
+   "sha256": "fefbaace3656756ad636acd77855a32fee96a05f44f8b9326e50fa75304ea5e2",
+   "file_offset": 1215488,
+   "note": "header and embedded-file table"
+  },
+  {
+   "file": "asifont.map",
+   "size": 548,
+   "sha256": "c7d15cdb999f81d2fbe6599ef33b695928b607009749a02825b2d3732f07779b",
+   "file_offset": 1218100,
+   "note": "embedded file"
+  },
+  {
+   "file": "asiport.rsr",
+   "size": 11597,
+   "sha256": "5f970e1a23c3334de1b31176f09f9049f2e78015a1d31cdfd4ad63845390f5a4",
+   "file_offset": 1218648,
+   "note": "embedded file"
+  },
+  {
+   "file": "projectr.rsr",
+   "size": 65488,
+   "sha256": "f5495240b441ccd19ac6f82301d4ee1e253880d78d3ce2caa60712d8fbcc878b",
+   "file_offset": 1230245,
+   "note": "embedded file"
+  },
+  {
+   "file": "xobglu16.dll",
+   "size": 63488,
+   "sha256": "894919a6b437c29f31938cf85e6b5442930f2182d99dc134dd303959599a52cd",
+   "file_offset": 1295733,
+   "note": "embedded file"
+  },
+  {
+   "file": "xobglu32.dll",
+   "size": 23552,
+   "sha256": "42d6b465ba221beaf0b950ed3558c72488a77687622242ae80d8ff40a86e7115",
+   "file_offset": 1359221,
+   "note": "embedded file"
+  },
+  {
+   "file": "appl_container.bin",
+   "size": 11218,
+   "sha256": "69eba99b17c9b7da6b3cc873eb42b73433fad2c68ea24c9cef22a6a2cd8deff8",
+   "file_offset": 1382773,
+   "note": "APPL container to end of file"
+  },
+  {
+   "file": "mmstart.dir",
+   "size": 10884,
+   "sha256": "0abe2bbe381a2148c71aebd94c77523caa8f1155ceddea4836172f5f142866ed",
+   "file_offset": 1383107,
+   "note": "DERIVED: embedded movie with map offsets rebased to 0"
+  }
+ ]
+}

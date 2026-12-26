@@ -1,0 +1,3 @@
+on enterFrame
+  [  0] ret
+end

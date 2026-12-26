@@ -1,0 +1,6 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"puppetoff">
+  [  2] pusharglistnoret 1 ...................... <"puppetoff">
+  [  4] extcall 69 .............................. go("puppetoff")
+  [  6] ret
+end

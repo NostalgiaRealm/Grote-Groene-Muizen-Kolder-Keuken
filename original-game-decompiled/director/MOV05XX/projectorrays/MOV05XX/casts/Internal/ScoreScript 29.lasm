@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"endfill">
+  [  2] pusharglistnoret 1 ...................... <"endfill">
+  [  4] extcall 11 .............................. go("endfill")
+  [  6] ret
+end

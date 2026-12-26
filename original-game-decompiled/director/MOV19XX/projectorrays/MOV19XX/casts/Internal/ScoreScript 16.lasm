@@ -1,0 +1,354 @@
+on mouseDown
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 33 ........................... <the mouseH>
+  [  4] setglobal 65 ............................ set myloch to the mouseH
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 34 ........................... <the mouseV>
+  [ 10] setglobal 66 ............................ set mylocv to the mouseV
+  [ 12] pusharglist 0 ........................... <>
+  [ 14] thebuiltin 20 ........................... <the clickOn>
+  [ 16] pushint8 500 ............................ <500>
+  [ 19] inv ..................................... <-500>
+  [ 20] pushint8 13 ............................. <13>
+  [ 22] set 6 ................................... set the locH of sprite the clickOn to -500
+  [ 24] pushint8 22 ............................. <22>
+  [ 26] pusharglist 0 ........................... <>
+  [ 28] thebuiltin 20 ........................... <the clickOn>
+  [ 30] pushint8 37 ............................. <37>
+  [ 32] get 6 ................................... <the member of sprite the clickOn>
+  [ 34] pushint8 37 ............................. <37>
+  [ 36] set 6 ................................... set the member of sprite 22 to the member of sprite the clickOn
+  [ 38] pusharglistnoret 0 ...................... <>
+  [ 40] extcall 10 .............................. updateStage()
+  [ 42] pusharglist 0 ........................... <>
+  [ 44] thebuiltin 24 ........................... <the mouseDown>
+  [ 46] jmpifz [238] ............................ repeat while the mouseDown
+  [ 49] pushint8 22 ............................. <22>
+  [ 51] pusharglist 0 ........................... <>
+  [ 53] thebuiltin 33 ........................... <the mouseH>
+  [ 55] pushint8 13 ............................. <13>
+  [ 57] set 6 ................................... set the locH of sprite 22 to the mouseH
+  [ 59] pushint8 22 ............................. <22>
+  [ 61] pusharglist 0 ........................... <>
+  [ 63] thebuiltin 34 ........................... <the mouseV>
+  [ 65] pushint8 14 ............................. <14>
+  [ 67] set 6 ................................... set the locV of sprite 22 to the mouseV
+  [ 69] pusharglistnoret 0 ...................... <>
+  [ 71] extcall 10 .............................. updateStage()
+  [ 73] pusharglist 0 ........................... <>
+  [ 75] thebuiltin 33 ........................... <the mouseH>
+  [ 77] pusharglist 0 ........................... <>
+  [ 79] thebuiltin 20 ........................... <the clickOn>
+  [ 81] pushint8 8 .............................. <8>
+  [ 83] add ..................................... <the clickOn + 8>
+  [ 84] pushint8 13 ............................. <13>
+  [ 86] get 6 ................................... <the locH of sprite (the clickOn + 8)>
+  [ 88] sub ..................................... <the mouseH - the locH of sprite (the clickOn + 8)>
+  [ 89] pusharglist 1 ........................... <the mouseH - the locH of sprite (the clickOn + 8)>
+  [ 91] extcall 42 .............................. <abs(the mouseH - the locH of sprite (the clickOn + 8))>
+  [ 93] pushint8 5 .............................. <5>
+  [ 95] lt ...................................... <abs(the mouseH - the locH of sprite (the clickOn + 8)) < 5>
+  [ 96] pusharglist 0 ........................... <>
+  [ 98] thebuiltin 34 ........................... <the mouseV>
+  [100] pusharglist 0 ........................... <>
+  [102] thebuiltin 20 ........................... <the clickOn>
+  [104] pushint8 8 .............................. <8>
+  [106] add ..................................... <the clickOn + 8>
+  [107] pushint8 14 ............................. <14>
+  [109] get 6 ................................... <the locV of sprite (the clickOn + 8)>
+  [111] sub ..................................... <the mouseV - the locV of sprite (the clickOn + 8)>
+  [112] pusharglist 1 ........................... <the mouseV - the locV of sprite (the clickOn + 8)>
+  [114] extcall 42 .............................. <abs(the mouseV - the locV of sprite (the clickOn + 8))>
+  [116] pushint8 5 .............................. <5>
+  [118] lt ...................................... <abs(the mouseV - the locV of sprite (the clickOn + 8)) < 5>
+  [119] and ..................................... <(abs(the mouseH - the locH of sprite (the clickOn + 8)) < 5) and (abs(the mouseV - the locV of sprite (the clickOn + 8)) < 5)>
+  [120] pusharglist 0 ........................... <>
+  [122] thebuiltin 20 ........................... <the clickOn>
+  [124] pushint8 4 .............................. <4>
+  [126] get 6 ................................... <the castNum of sprite the clickOn>
+  [128] pusharglist 0 ........................... <>
+  [130] thebuiltin 20 ........................... <the clickOn>
+  [132] pushint8 8 .............................. <8>
+  [134] add ..................................... <the clickOn + 8>
+  [135] pushint8 4 .............................. <4>
+  [137] get 6 ................................... <the castNum of sprite (the clickOn + 8)>
+  [139] eq ...................................... <the castNum of sprite the clickOn = the castNum of sprite (the clickOn + 8)>
+  [140] and ..................................... <(abs(the mouseH - the locH of sprite (the clickOn + 8)) < 5) and (abs(the mouseV - the locV of sprite (the clickOn + 8)) < 5) and (the castNum of sprite the clickOn = the castNum of sprite (the clickOn + 8))>
+  [141] jmpifz [236] ............................ if (abs(the mouseH - the locH of sprite (the clickOn + 8)) < 5) and (abs(the mouseV - the locV of sprite (the clickOn + 8)) < 5) and (the castNum of sprite the clickOn = the castNum of sprite (the clickOn + 8)) then
+  [144] pushint8 22 ............................. <22>
+  [146] pushint8 500 ............................ <500>
+  [149] inv ..................................... <-500>
+  [150] pushint8 13 ............................. <13>
+  [152] set 6 ................................... set the locH of sprite 22 to -500
+  [154] pusharglist 0 ........................... <>
+  [156] thebuiltin 20 ........................... <the clickOn>
+  [158] pusharglist 0 ........................... <>
+  [160] thebuiltin 20 ........................... <the clickOn>
+  [162] pushint8 8 .............................. <8>
+  [164] add ..................................... <the clickOn + 8>
+  [165] pushint8 13 ............................. <13>
+  [167] get 6 ................................... <the locH of sprite (the clickOn + 8)>
+  [169] pushint8 13 ............................. <13>
+  [171] set 6 ................................... set the locH of sprite the clickOn to the locH of sprite (the clickOn + 8)
+  [173] pusharglist 0 ........................... <>
+  [175] thebuiltin 20 ........................... <the clickOn>
+  [177] pusharglist 0 ........................... <>
+  [179] thebuiltin 20 ........................... <the clickOn>
+  [181] pushint8 8 .............................. <8>
+  [183] add ..................................... <the clickOn + 8>
+  [184] pushint8 14 ............................. <14>
+  [186] get 6 ................................... <the locV of sprite (the clickOn + 8)>
+  [188] pushint8 14 ............................. <14>
+  [190] set 6 ................................... set the locV of sprite the clickOn to the locV of sprite (the clickOn + 8)
+  [192] pushcons 0 .............................. <"plce">
+  [194] pusharglistnoret 1 ...................... <"plce">
+  [196] extcall 19 .............................. puppetSound("plce")
+  [198] getglobal 67 ............................ <myset>
+  [200] pushint8 1 .............................. <1>
+  [202] add ..................................... <myset + 1>
+  [203] setglobal 67 ............................ set myset to myset + 1
+  [205] pusharglist 0 ........................... <>
+  [207] thebuiltin 20 ........................... <the clickOn>
+  [209] pushzero ................................ <0>
+  [210] pushint8 29 ............................. <29>
+  [212] set 6 ................................... set the scriptNum of sprite the clickOn to 0
+  [214] pusharglistnoret 0 ...................... <>
+  [216] extcall 10 .............................. updateStage()
+  [218] getglobal 67 ............................ <myset>
+  [220] pushint8 7 .............................. <7>
+  [222] eq ...................................... <myset = 7>
+  [223] jmpifz [235] ............................ if myset = 7 then
+  [226] pushcons 8 .............................. <"done">
+  [228] getglobal 41 ............................ <gGame>
+  [230] joinstr ................................. <"done" & gGame>
+  [231] pusharglistnoret 1 ...................... <"done" & gGame>
+  [233] extcall 5 ............................... go("done" & gGame)
+  [235] ret ..................................... exit
+  [236] endrepeat [ 42]
+  [238] pusharglistnoret 0 ...................... <>
+  [240] extcall 10 .............................. updateStage()
+  [242] ret
+end
+
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 33 ........................... <the mouseH>
+  [  4] getglobal 65 ............................ <myloch>
+  [  6] sub ..................................... <the mouseH - myloch>
+  [  7] pusharglist 1 ........................... <the mouseH - myloch>
+  [  9] extcall 42 .............................. <abs(the mouseH - myloch)>
+  [ 11] pushint8 2 .............................. <2>
+  [ 13] lt ...................................... <abs(the mouseH - myloch) < 2>
+  [ 14] pusharglist 0 ........................... <>
+  [ 16] thebuiltin 34 ........................... <the mouseV>
+  [ 18] getglobal 66 ............................ <mylocv>
+  [ 20] sub ..................................... <the mouseV - mylocv>
+  [ 21] pusharglist 1 ........................... <the mouseV - mylocv>
+  [ 23] extcall 42 .............................. <abs(the mouseV - mylocv)>
+  [ 25] pushint8 2 .............................. <2>
+  [ 27] lt ...................................... <abs(the mouseV - mylocv) < 2>
+  [ 28] and ..................................... <(abs(the mouseH - myloch) < 2) and (abs(the mouseV - mylocv) < 2)>
+  [ 29] jmpifz [261] ............................ if (abs(the mouseH - myloch) < 2) and (abs(the mouseV - mylocv) < 2) then / else
+  [ 32] pusharglist 0 ........................... <>
+  [ 34] thebuiltin 20 ........................... <the clickOn>
+  [ 36] pushint8 35 ............................. <35>
+  [ 38] get 6 ................................... <the memberNum of sprite the clickOn>
+  [ 40] pusharglist 1 ........................... <the memberNum of sprite the clickOn>
+  [ 42] extcall 54 .............................. <cast the memberNum of sprite the clickOn>
+  [ 44] getobjprop 55 ........................... <the name of cast the memberNum of sprite the clickOn>
+  [ 46] setlocal 0 .............................. set myname to the name of cast the memberNum of sprite the clickOn
+  [ 48] pushint8 2 .............................. <2>
+  [ 50] pushzero ................................ <0>
+  [ 51] pushzero ................................ <0>
+  [ 52] pushzero ................................ <0>
+  [ 53] pushzero ................................ <0>
+  [ 54] pushzero ................................ <0>
+  [ 55] pushzero ................................ <0>
+  [ 56] pushzero ................................ <0>
+  [ 57] getlocal 0 .............................. <myname>
+  [ 59] getchunk ................................ <char 2 of myname>
+  [ 60] pushint8 6 .............................. <6>
+  [ 62] nteq .................................... <char 2 of myname <> 6>
+  [ 63] jmpifz [135] ............................ if char 2 of myname <> 6 then / else
+  [ 66] getlocal 0 .............................. <myname>
+  [ 68] pushint8 12 ............................. <12>
+  [ 70] get 0 ................................... <the last char in myname>
+  [ 72] pushcons 16 ............................. <"1">
+  [ 74] eq ...................................... <the last char in myname = "1">
+  [ 75] jmpifz [ 99] ............................ if the last char in myname = "1" then / else
+  [ 78] pushint8 1 .............................. <1>
+  [ 80] pushint8 2 .............................. <2>
+  [ 82] pushzero ................................ <0>
+  [ 83] pushzero ................................ <0>
+  [ 84] pushzero ................................ <0>
+  [ 85] pushzero ................................ <0>
+  [ 86] pushzero ................................ <0>
+  [ 87] pushzero ................................ <0>
+  [ 88] getlocal 0 .............................. <myname>
+  [ 90] getchunk ................................ <char 1 to 2 of myname>
+  [ 91] pushcons 24 ............................. <"4">
+  [ 93] joinstr ................................. <char 1 to 2 of myname & "4">
+  [ 94] setlocal 0 .............................. set myname to char 1 to 2 of myname & "4"
+  [ 96] jmp [132]
+  [ 99] pushint8 1 .............................. <1>
+  [101] pushint8 2 .............................. <2>
+  [103] pushzero ................................ <0>
+  [104] pushzero ................................ <0>
+  [105] pushzero ................................ <0>
+  [106] pushzero ................................ <0>
+  [107] pushzero ................................ <0>
+  [108] pushzero ................................ <0>
+  [109] getlocal 0 .............................. <myname>
+  [111] getchunk ................................ <char 1 to 2 of myname>
+  [112] getlocal 0 .............................. <myname>
+  [114] pushint8 12 ............................. <12>
+  [116] get 0 ................................... <the last char in myname>
+  [118] pusharglist 1 ........................... <the last char in myname>
+  [120] extcall 62 .............................. <value(the last char in myname)>
+  [122] pushint8 1 .............................. <1>
+  [124] sub ..................................... <value(the last char in myname) - 1>
+  [125] pusharglist 1 ........................... <value(the last char in myname) - 1>
+  [127] extcall 61 .............................. <string(value(the last char in myname) - 1)>
+  [129] joinstr ................................. <char 1 to 2 of myname & string(value(the last char in myname) - 1)>
+  [130] setlocal 0 .............................. set myname to char 1 to 2 of myname & string(value(the last char in myname) - 1)
+  [132] jmp [201]
+  [135] getlocal 0 .............................. <myname>
+  [137] pushint8 12 ............................. <12>
+  [139] get 0 ................................... <the last char in myname>
+  [141] pushcons 32 ............................. <"2">
+  [143] eq ...................................... <the last char in myname = "2">
+  [144] jmpifz [168] ............................ if the last char in myname = "2" then / else
+  [147] pushint8 1 .............................. <1>
+  [149] pushint8 2 .............................. <2>
+  [151] pushzero ................................ <0>
+  [152] pushzero ................................ <0>
+  [153] pushzero ................................ <0>
+  [154] pushzero ................................ <0>
+  [155] pushzero ................................ <0>
+  [156] pushzero ................................ <0>
+  [157] getlocal 0 .............................. <myname>
+  [159] getchunk ................................ <char 1 to 2 of myname>
+  [160] pushcons 40 ............................. <"1">
+  [162] joinstr ................................. <char 1 to 2 of myname & "1">
+  [163] setlocal 0 .............................. set myname to char 1 to 2 of myname & "1"
+  [165] jmp [201]
+  [168] pushint8 1 .............................. <1>
+  [170] pushint8 2 .............................. <2>
+  [172] pushzero ................................ <0>
+  [173] pushzero ................................ <0>
+  [174] pushzero ................................ <0>
+  [175] pushzero ................................ <0>
+  [176] pushzero ................................ <0>
+  [177] pushzero ................................ <0>
+  [178] getlocal 0 .............................. <myname>
+  [180] getchunk ................................ <char 1 to 2 of myname>
+  [181] getlocal 0 .............................. <myname>
+  [183] pushint8 12 ............................. <12>
+  [185] get 0 ................................... <the last char in myname>
+  [187] pusharglist 1 ........................... <the last char in myname>
+  [189] extcall 62 .............................. <value(the last char in myname)>
+  [191] pushint8 1 .............................. <1>
+  [193] add ..................................... <value(the last char in myname) + 1>
+  [194] pusharglist 1 ........................... <value(the last char in myname) + 1>
+  [196] extcall 61 .............................. <string(value(the last char in myname) + 1)>
+  [198] joinstr ................................. <char 1 to 2 of myname & string(value(the last char in myname) + 1)>
+  [199] setlocal 0 .............................. set myname to char 1 to 2 of myname & string(value(the last char in myname) + 1)
+  [201] pusharglist 0 ........................... <>
+  [203] thebuiltin 20 ........................... <the clickOn>
+  [205] getlocal 0 .............................. <myname>
+  [207] pushzero ................................ <0>
+  [208] pushint8 10 ............................. <10>
+  [210] get 9 ................................... <the number of member myname>
+  [212] pushint8 4 .............................. <4>
+  [214] set 6 ................................... set the castNum of sprite the clickOn to the number of member myname
+  [216] pusharglist 0 ........................... <>
+  [218] thebuiltin 20 ........................... <the clickOn>
+  [220] getglobal 65 ............................ <myloch>
+  [222] pushint8 13 ............................. <13>
+  [224] set 6 ................................... set the locH of sprite the clickOn to myloch
+  [226] pusharglist 0 ........................... <>
+  [228] thebuiltin 20 ........................... <the clickOn>
+  [230] getglobal 66 ............................ <mylocv>
+  [232] pushint8 14 ............................. <14>
+  [234] set 6 ................................... set the locV of sprite the clickOn to mylocv
+  [236] pushint8 22 ............................. <22>
+  [238] pushint8 500 ............................ <500>
+  [241] inv ..................................... <-500>
+  [242] pushint8 13 ............................. <13>
+  [244] set 6 ................................... set the locH of sprite 22 to -500
+  [246] pushint8 1 .............................. <1>
+  [248] pushcons 48 ............................. <"turn">
+  [250] pusharglistnoret 2 ...................... <1, "turn">
+  [252] extcall 19 .............................. puppetSound(1, "turn")
+  [254] pusharglistnoret 0 ...................... <>
+  [256] extcall 10 .............................. updateStage()
+  [258] jmp [399]
+  [261] pushint8 22 ............................. <22>
+  [263] pushint8 500 ............................ <500>
+  [266] inv ..................................... <-500>
+  [267] pushint8 13 ............................. <13>
+  [269] set 6 ................................... set the locH of sprite 22 to -500
+  [271] pusharglist 0 ........................... <>
+  [273] thebuiltin 20 ........................... <the clickOn>
+  [275] pusharglist 0 ........................... <>
+  [277] thebuiltin 33 ........................... <the mouseH>
+  [279] pushint8 13 ............................. <13>
+  [281] set 6 ................................... set the locH of sprite the clickOn to the mouseH
+  [283] pusharglist 0 ........................... <>
+  [285] thebuiltin 20 ........................... <the clickOn>
+  [287] pusharglist 0 ........................... <>
+  [289] thebuiltin 34 ........................... <the mouseV>
+  [291] pushint8 14 ............................. <14>
+  [293] set 6 ................................... set the locV of sprite the clickOn to the mouseV
+  [295] pusharglist 0 ........................... <>
+  [297] thebuiltin 20 ........................... <the clickOn>
+  [299] pushint8 13 ............................. <13>
+  [301] get 6 ................................... <the locH of sprite the clickOn>
+  [303] pushint8 1 .............................. <1>
+  [305] lt ...................................... <the locH of sprite the clickOn < 1>
+  [306] jmpifz [319] ............................ if the locH of sprite the clickOn < 1 then
+  [309] pusharglist 0 ........................... <>
+  [311] thebuiltin 20 ........................... <the clickOn>
+  [313] pushint8 20 ............................. <20>
+  [315] pushint8 13 ............................. <13>
+  [317] set 6 ................................... set the locH of sprite the clickOn to 20
+  [319] pusharglist 0 ........................... <>
+  [321] thebuiltin 20 ........................... <the clickOn>
+  [323] pushint8 13 ............................. <13>
+  [325] get 6 ................................... <the locH of sprite the clickOn>
+  [327] pushint8 640 ............................ <640>
+  [330] gt ...................................... <the locH of sprite the clickOn > 640>
+  [331] jmpifz [345] ............................ if the locH of sprite the clickOn > 640 then
+  [334] pusharglist 0 ........................... <>
+  [336] thebuiltin 20 ........................... <the clickOn>
+  [338] pushint8 620 ............................ <620>
+  [341] pushint8 13 ............................. <13>
+  [343] set 6 ................................... set the locH of sprite the clickOn to 620
+  [345] pusharglist 0 ........................... <>
+  [347] thebuiltin 20 ........................... <the clickOn>
+  [349] pushint8 14 ............................. <14>
+  [351] get 6 ................................... <the locV of sprite the clickOn>
+  [353] pushint8 1 .............................. <1>
+  [355] lt ...................................... <the locV of sprite the clickOn < 1>
+  [356] jmpifz [369] ............................ if the locV of sprite the clickOn < 1 then
+  [359] pusharglist 0 ........................... <>
+  [361] thebuiltin 20 ........................... <the clickOn>
+  [363] pushint8 20 ............................. <20>
+  [365] pushint8 14 ............................. <14>
+  [367] set 6 ................................... set the locV of sprite the clickOn to 20
+  [369] pusharglist 0 ........................... <>
+  [371] thebuiltin 20 ........................... <the clickOn>
+  [373] pushint8 14 ............................. <14>
+  [375] get 6 ................................... <the locV of sprite the clickOn>
+  [377] pushint8 440 ............................ <440>
+  [380] gt ...................................... <the locV of sprite the clickOn > 440>
+  [381] jmpifz [395] ............................ if the locV of sprite the clickOn > 440 then
+  [384] pusharglist 0 ........................... <>
+  [386] thebuiltin 20 ........................... <the clickOn>
+  [388] pushint8 420 ............................ <420>
+  [391] pushint8 14 ............................. <14>
+  [393] set 6 ................................... set the locV of sprite the clickOn to 420
+  [395] pusharglistnoret 0 ...................... <>
+  [397] extcall 10 .............................. updateStage()
+  [399] ret
+end

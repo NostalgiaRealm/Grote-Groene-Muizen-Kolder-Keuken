@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"chair">
+  [  2] pusharglistnoret 1 ...................... <"chair">
+  [  4] extcall 2 ............................... go("chair")
+  [  6] ret
+end

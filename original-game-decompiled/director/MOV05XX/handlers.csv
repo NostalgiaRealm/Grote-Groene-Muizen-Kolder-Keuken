@@ -1,0 +1,27 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,37,32,,score,exitFrame,,,92,0xf548,9
+1,38,5,,score,exitFrame,,,92,0xf614,25
+1,39,107,,,mouseUp,,,92,0x7f12,118
+1,40,30,,score,exitFrame,,,92,0x806e,37
+1,41,29,,score,mouseUp,,,92,0xf954,7
+1,42,10,,score,exitFrame,,,92,0xfa04,5
+1,43,9,,score,exitFrame,,,92,0xfaba,5
+1,44,8,,score,exitFrame,,,92,0xfb70,7
+1,45,7,,score,mouseUp,,,92,0xfc3c,14
+1,46,3,,score,mouseUp,,,92,0x8160,55
+1,47,1,,movie,startMovie,,z,92,0x823c,204
+1,47,1,,movie,setlevel,,x y tlist mynum bigtarget unit z,334,0x832e,354
+1,47,1,,movie,checklevels,,x notready,754,0x84d2,74
+1,47,1,,movie,fillbigone,,totfill x fillunits q,858,0x853a,119
+1,47,1,,movie,checklevel3,,z tottarget totfill,1012,0x85d4,84
+1,47,1,,movie,dowinthing,,x,1122,0x8642,75
+1,47,1,,movie,dolosething,,,1212,0x869c,47
+1,47,1,,movie,settlecontents,,tol x theg z,1270,0x86d6,229
+1,47,1,,movie,moveg,x,posH posV,1542,0x87e6,82
+1,47,1,,movie,slide,x,stepH stepV q z diffH diffV,1652,0x8854,337
+1,47,1,,movie,moveoldg,,posH posV,2054,0x89e6,48
+1,47,1,,movie,bottomg,,theg,2126,0x8a2e,27
+1,47,1,,movie,fillit,,fill theg,2166,0x8a56,142
+1,47,1,,movie,wait,n,endtime,2336,0x8b00,22
+1,47,1,,movie,hPuppetsOff,,x,2366,0x8b1e,33
+1,48,2,,score,exitFrame,,,92,0x10a1a,9

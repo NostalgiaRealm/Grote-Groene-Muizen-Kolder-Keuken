@@ -1,0 +1,109 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RCOUNT~1.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   42,
+   -34,
+   693,
+   454
+  ],
+  "width": 651,
+  "height": 488,
+  "regY": 210,
+  "regX": 367,
+  "pitch": 652,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "828cffde002a01c602b50200000001f4029700d2016f0008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1256,
+  "children": [
+   "BITD:11@0x6da",
+   "THUM:12@0x961f6"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "backa.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1352,
+  "children": [
+   "CLUT:14@0x4238c"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Back",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1438,
+  "children": [
+   "snd :16@0x42994"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Fail",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1498,
+  "children": [
+   "snd :18@0x452e2"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Pop",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1558,
+  "children": [
+   "snd :20@0x5ab30"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "applause",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 23,
+  "castOffset": 1618,
+  "children": [
+   "snd :24@0x5afa8"
+  ]
+ }
+]

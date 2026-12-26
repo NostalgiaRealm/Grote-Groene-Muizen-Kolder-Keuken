@@ -1,0 +1,8 @@
+on exitFrame
+  [  0] pushsymb 42 ............................. <#playFile>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pushcons 0 .............................. <"sounds\\G6W.aif">
+  [  6] pusharglistnoret 3 ...................... <1, "sounds\\G6W.aif">
+  [  8] extcall 43 .............................. sound playFile 1, "sounds\\G6W.aif"
+  [ 10] ret
+end

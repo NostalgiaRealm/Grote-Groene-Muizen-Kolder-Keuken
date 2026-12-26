@@ -1,0 +1,19 @@
+on exitFrame
+  [  0] pushsymb 64 ............................. <#playFile>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pusharglist 0 ........................... <>
+  [  6] thebuiltin 11 ........................... <the pathName>
+  [  8] pushcons 0 .............................. <"sounds\\g">
+  [ 10] joinstr ................................. <the pathName & "sounds\\g">
+  [ 11] getglobal 77 ............................ <mygame>
+  [ 13] joinstr ................................. <the pathName & "sounds\\g" & mygame>
+  [ 14] pushcons 8 .............................. <".wav">
+  [ 16] joinstr ................................. <the pathName & "sounds\\g" & mygame & ".wav">
+  [ 17] pusharglistnoret 3 ...................... <1, the pathName & "sounds\\g" & mygame & ".wav">
+  [ 19] extcall 65 .............................. sound playFile 1, the pathName & "sounds\\g" & mygame & ".wav"
+  [ 21] pushint8 48 ............................. <48>
+  [ 23] pushint8 600 ............................ <600>
+  [ 26] pushint8 14 ............................. <14>
+  [ 28] set 6 ................................... set the locV of sprite 48 to 600
+  [ 30] ret
+end

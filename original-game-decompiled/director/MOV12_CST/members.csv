@@ -1,0 +1,7 @@
+castLib,number,type,name,scriptType,scriptId,width,height,regX,regY,depth,palette,section,castOffset,children
+1,1,bitmap,mov12xx0006,,0,640,447,465,336,8,98,27,0x678,BITD:30@0x8a6 THUM:32@0x9b786
+1,2,palette,bg12a.PAL,,0,,,,,,,13,0x6d8,CLUT:14@0x2eeb2
+1,3,sound,alarm,,0,,,,,,,15,0x72c,snd :17@0x2f4ba
+1,4,sound,tick,,0,,,,,,,29,0x76a,snd :25@0x575b0
+1,5,sound,applause,,0,,,,,,,12,0x7a6,snd :16@0x57ea2
+1,6,sound,upanddown,,0,,,,,,,21,0x7e6,snd :22@0x930f0

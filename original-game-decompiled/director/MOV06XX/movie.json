@@ -1,0 +1,99 @@
+{
+ "movie": "MOV06XX",
+ "file": "MOV06XX.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 60,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 17379,
+  "checksum": 2520529258
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "cherries",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "walnuts",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "buttons",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "cherries2",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "walnuts2",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "buttons2",
+   "filePath": "",
+   "preload": 0
+  },
+  {
+   "name": "mov06",
+   "filePath": "C:\\MMaths\\files\\mov06.cst",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 281,
+  "CAS*": 9,
+  "CASt": 308,
+  "CLUT": 7,
+  "Cinf": 9,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 21,
+  "MCsL": 1,
+  "RIFX": 1,
+  "SCRF": 1,
+  "STXT": 1,
+  "Sord": 1,
+  "THUM": 119,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "ccl ": 4,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 308,
+ "scripts": 21,
+ "handlers": 22
+}

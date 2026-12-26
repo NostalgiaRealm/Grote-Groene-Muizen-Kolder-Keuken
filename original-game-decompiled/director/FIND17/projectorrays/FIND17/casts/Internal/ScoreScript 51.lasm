@@ -1,0 +1,17 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"pots">
+  [  2] pushcons 8 .............................. <"drawer">
+  [  4] pushcons 16 ............................. <"case">
+  [  6] pushcons 24 ............................. <"drawer2">
+  [  8] pushcons 32 ............................. <"chest">
+  [ 10] pushcons 40 ............................. <"sheets">
+  [ 12] pushcons 48 ............................. <"lamp">
+  [ 14] pushcons 56 ............................. <"pumpkin">
+  [ 16] pushcons 64 ............................. <"skull">
+  [ 18] pusharglist 9 ........................... <["pots", "drawer", "case", "drawer2", "chest", "sheets", "lamp", "pumpkin", "skull"]>
+  [ 20] pushlist ................................ <["pots", "drawer", "case", "drawer2", "chest", "sheets", "lamp", "pumpkin", "skull"]>
+  [ 21] setglobal 16 ............................ set stuff to ["pots", "drawer", "case", "drawer2", "chest", "sheets", "lamp", "pumpkin", "skull"]
+  [ 23] pushcons 72 ............................. <"wb">
+  [ 25] setglobal 17 ............................ set room to "wb"
+  [ 27] ret
+end

@@ -1,0 +1,65 @@
+on exitFrame
+  [  0] getglobal 1 ............................. <gLevel>
+  [  2] pusharglist 1 ........................... <gLevel>
+  [  4] extcall 42 .............................. <voidp(gLevel)>
+  [  6] getglobal 1 ............................. <gLevel>
+  [  8] pushzero ................................ <0>
+  [  9] eq ...................................... <gLevel = 0>
+  [ 10] or ...................................... <voidp(gLevel) or (gLevel = 0)>
+  [ 11] jmpifz [ 90] ............................ if voidp(gLevel) or (gLevel = 0) then / else
+  [ 14] pushcons 0 .............................. <"Mov01xx.dir">
+  [ 16] pushzero ................................ <0>
+  [ 17] pushcons 8 .............................. <"Mov02xx.dir">
+  [ 19] pushzero ................................ <0>
+  [ 20] pushcons 16 ............................. <"Mov03xx.dir">
+  [ 22] pushzero ................................ <0>
+  [ 23] pushcons 24 ............................. <"Mov04xx.dir">
+  [ 25] pushzero ................................ <0>
+  [ 26] pushcons 32 ............................. <"Mov05xx.dir">
+  [ 28] pushzero ................................ <0>
+  [ 29] pushcons 40 ............................. <"Mov06xx.dir">
+  [ 31] pushzero ................................ <0>
+  [ 32] pushcons 48 ............................. <"Mov07xx.dir">
+  [ 34] pushzero ................................ <0>
+  [ 35] pushcons 56 ............................. <"Mov08xx.dir">
+  [ 37] pushzero ................................ <0>
+  [ 38] pushcons 64 ............................. <"Mov09xx.dir">
+  [ 40] pushzero ................................ <0>
+  [ 41] pushcons 72 ............................. <"Mov10xx.dir">
+  [ 43] pushzero ................................ <0>
+  [ 44] pushcons 80 ............................. <"Mov11xx.dir">
+  [ 46] pushzero ................................ <0>
+  [ 47] pushcons 88 ............................. <"Mov12xx.dir">
+  [ 49] pushzero ................................ <0>
+  [ 50] pushcons 96 ............................. <"Mov13xx.dir">
+  [ 52] pushzero ................................ <0>
+  [ 53] pushcons 104 ............................ <"Mov14xx.dir">
+  [ 55] pushzero ................................ <0>
+  [ 56] pushcons 112 ............................ <"Mov15xx.dir">
+  [ 58] pushzero ................................ <0>
+  [ 59] pushcons 120 ............................ <"Mov16xx.dir">
+  [ 61] pushzero ................................ <0>
+  [ 62] pushcons 128 ............................ <"Mov17xx.dir">
+  [ 64] pushzero ................................ <0>
+  [ 65] pushcons 136 ............................ <"Mov18xx.dir">
+  [ 67] pushzero ................................ <0>
+  [ 68] pushcons 144 ............................ <"Mov19xx.dir">
+  [ 70] pushzero ................................ <0>
+  [ 71] pusharglist 38 .......................... <["Mov01xx.dir": 0, "Mov02xx.dir": 0, "Mov03xx.dir": 0, "Mov04xx.dir": 0, "Mov05xx.dir": 0, "Mov06xx.dir": 0, "Mov07xx.dir": 0, "Mov08xx.dir": 0, "Mov09xx.dir": 0, "Mov10xx.dir": 0, "Mov11xx.dir": 0, "Mov12xx.dir": 0, "Mov13xx.dir": 0, "Mov14xx.dir": 0, "Mov15xx.dir": 0, "Mov16xx.dir": 0, "Mov17xx.dir": 0, "Mov18xx.dir": 0, "Mov19xx.dir": 0]>
+  [ 73] pushproplist ............................ <["Mov01xx.dir": 0, "Mov02xx.dir": 0, "Mov03xx.dir": 0, "Mov04xx.dir": 0, "Mov05xx.dir": 0, "Mov06xx.dir": 0, "Mov07xx.dir": 0, "Mov08xx.dir": 0, "Mov09xx.dir": 0, "Mov10xx.dir": 0, "Mov11xx.dir": 0, "Mov12xx.dir": 0, "Mov13xx.dir": 0, "Mov14xx.dir": 0, "Mov15xx.dir": 0, "Mov16xx.dir": 0, "Mov17xx.dir": 0, "Mov18xx.dir": 0, "Mov19xx.dir": 0]>
+  [ 74] setglobal 38 ............................ set gPlayedList to ["Mov01xx.dir": 0, "Mov02xx.dir": 0, "Mov03xx.dir": 0, "Mov04xx.dir": 0, "Mov05xx.dir": 0, "Mov06xx.dir": 0, "Mov07xx.dir": 0, "Mov08xx.dir": 0, "Mov09xx.dir": 0, "Mov10xx.dir": 0, "Mov11xx.dir": 0, "Mov12xx.dir": 0, "Mov13xx.dir": 0, "Mov14xx.dir": 0, "Mov15xx.dir": 0, "Mov16xx.dir": 0, "Mov17xx.dir": 0, "Mov18xx.dir": 0, "Mov19xx.dir": 0]
+  [ 76] pusharglist 0 ........................... <>
+  [ 78] thebuiltin 2 ............................ <the frame>
+  [ 80] pushint8 1 .............................. <1>
+  [ 82] add ..................................... <the frame + 1>
+  [ 83] pusharglistnoret 1 ...................... <the frame + 1>
+  [ 85] extcall 3 ............................... go(the frame + 1)
+  [ 87] jmp [101]
+  [ 90] pusharglist 0 ........................... <>
+  [ 92] thebuiltin 2 ............................ <the frame>
+  [ 94] pushint8 2 .............................. <2>
+  [ 96] add ..................................... <the frame + 2>
+  [ 97] pusharglistnoret 1 ...................... <the frame + 2>
+  [ 99] extcall 3 ............................... go(the frame + 2)
+  [101] ret
+end

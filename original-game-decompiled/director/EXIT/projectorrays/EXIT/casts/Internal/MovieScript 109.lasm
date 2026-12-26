@@ -1,0 +1,368 @@
+on startexit
+  [  0] pushint8 1 .............................. <1>
+  [  2] inv ..................................... <-1>
+  [  3] pusharglistnoret 1 ...................... <-1>
+  [  5] extcall 10 .............................. cursor(-1)
+  [  7] pushint8 10 ............................. <10>
+  [  9] setlocal 0
+  [ 11] getlocal 0
+  [ 13] pushint8 12 ............................. <12>
+  [ 15] lteq
+  [ 16] jmpifz [ 35] ............................ repeat with x = 10 to 12
+  [ 19] getlocal 0 .............................. <x>
+  [ 21] pushzero ................................ <0>
+  [ 22] pushint8 25 ............................. <25>
+  [ 24] set 6 ................................... set the visible of sprite x to 0
+  [ 26] pushint8 1
+  [ 28] getlocal 0
+  [ 30] add
+  [ 31] setlocal 0
+  [ 33] endrepeat [ 11]
+  [ 35] pushcons 0 .............................. <"markerlist">
+  [ 37] pushzero ................................ <0>
+  [ 38] getfield ................................ <field "markerlist">
+  [ 39] setglobal 11 ............................ set mymarkers to field "markerlist"
+  [ 41] getglobal 11 ............................ <mymarkers>
+  [ 43] pushint8 4 .............................. <4>
+  [ 45] get 1 ................................... <the number of lines in mymarkers>
+  [ 47] pusharglist 1 ........................... <the number of lines in mymarkers>
+  [ 49] extcall 12 .............................. <random(the number of lines in mymarkers)>
+  [ 51] setlocal 8 .............................. set gomarker to random(the number of lines in mymarkers)
+  [ 53] pushzero ................................ <0>
+  [ 54] pushzero ................................ <0>
+  [ 55] pushzero ................................ <0>
+  [ 56] pushzero ................................ <0>
+  [ 57] pushzero ................................ <0>
+  [ 58] pushzero ................................ <0>
+  [ 59] getlocal 8 .............................. <gomarker>
+  [ 61] pushzero ................................ <0>
+  [ 62] getglobal 11 ............................ <mymarkers>
+  [ 64] getchunk ................................ <line gomarker of mymarkers>
+  [ 65] setlocal 16 ............................. set mymarker to line gomarker of mymarkers
+  [ 67] pushzero ................................ <0>
+  [ 68] pushzero ................................ <0>
+  [ 69] pushzero ................................ <0>
+  [ 70] pushzero ................................ <0>
+  [ 71] pushzero ................................ <0>
+  [ 72] pushzero ................................ <0>
+  [ 73] getlocal 8 .............................. <gomarker>
+  [ 75] pushzero ................................ <0>
+  [ 76] pushvarref 11 ........................... <mymarkers>
+  [ 78] deletechunk 2 ........................... delete line gomarker of mymarkers
+  [ 80] getlocal 16 ............................. <mymarker>
+  [ 82] pusharglistnoret 1 ...................... <mymarker>
+  [ 84] extcall 13 .............................. go(mymarker)
+  [ 86] pushcons 8 .............................. <EMPTY>
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] set 0 ................................... set the mouseDownScript to EMPTY
+  [ 92] pushzero ................................ <0>
+  [ 93] pushint8 8 .............................. <8>
+  [ 95] set 7 ................................... set the exitLock to 0
+  [ 97] ret
+end
+
+on nosave
+  [  0] pushcons 16 ............................. <"endit">
+  [  2] pusharglistnoret 1 ...................... <"endit">
+  [  4] extcall 13 .............................. go("endit")
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 17 .............................. play done
+  [ 10] ret
+end
+
+on saveit
+  [  0] pushint8 14 ............................. <14>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 16 ............................. <16>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with x = 14 to 16
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] pushzero ................................ <0>
+  [ 15] pushint8 25 ............................. <25>
+  [ 17] set 6 ................................... set the visible of sprite x to 0
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] pushint8 10 ............................. <10>
+  [ 30] setlocal 0
+  [ 32] getlocal 0
+  [ 34] pushint8 12 ............................. <12>
+  [ 36] lteq
+  [ 37] jmpifz [ 57] ............................ repeat with x = 10 to 12
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] pushint8 1 .............................. <1>
+  [ 44] pushint8 25 ............................. <25>
+  [ 46] set 6 ................................... set the visible of sprite x to 1
+  [ 48] pushint8 1
+  [ 50] getlocal 0
+  [ 52] add
+  [ 53] setlocal 0
+  [ 55] endrepeat [ 32]
+  [ 57] pushcons 24 ............................. <EMPTY>
+  [ 59] pushcons 32 ............................. <"username">
+  [ 61] pushzero ................................ <0>
+  [ 62] put 22 .................................. put EMPTY into field "username"
+  [ 64] pushint8 11 ............................. <11>
+  [ 66] pushint8 1 .............................. <1>
+  [ 68] pushint8 31 ............................. <31>
+  [ 70] set 6 ................................... set the editableText of sprite 11 to 1
+  [ 72] pushcons 40 ............................. <"if the keycode = 36  then entered">
+  [ 74] pushint8 3 .............................. <3>
+  [ 76] set 0 ................................... set the keyDownScript to "if the keycode = 36  then entered"
+  [ 78] ret
+end
+
+on selectnext
+  [  0] getglobal 11 ............................ <mymarkers>
+  [  2] pushint8 4 .............................. <4>
+  [  4] get 1 ................................... <the number of lines in mymarkers>
+  [  6] pushint8 1 .............................. <1>
+  [  8] eq ...................................... <the number of lines in mymarkers = 1>
+  [  9] jmpifz [ 18] ............................ if the number of lines in mymarkers = 1 then
+  [ 12] pushcons 48 ............................. <"markerlist">
+  [ 14] pushzero ................................ <0>
+  [ 15] getfield ................................ <field "markerlist">
+  [ 16] setglobal 11 ............................ set mymarkers to field "markerlist"
+  [ 18] getglobal 11 ............................ <mymarkers>
+  [ 20] pushint8 4 .............................. <4>
+  [ 22] get 1 ................................... <the number of lines in mymarkers>
+  [ 24] pusharglist 1 ........................... <the number of lines in mymarkers>
+  [ 26] extcall 12 .............................. <random(the number of lines in mymarkers)>
+  [ 28] setlocal 0 .............................. set gomarker to random(the number of lines in mymarkers)
+  [ 30] pushzero ................................ <0>
+  [ 31] pushzero ................................ <0>
+  [ 32] pushzero ................................ <0>
+  [ 33] pushzero ................................ <0>
+  [ 34] pushzero ................................ <0>
+  [ 35] pushzero ................................ <0>
+  [ 36] getlocal 0 .............................. <gomarker>
+  [ 38] pushzero ................................ <0>
+  [ 39] getglobal 11 ............................ <mymarkers>
+  [ 41] getchunk ................................ <line gomarker of mymarkers>
+  [ 42] setlocal 8 .............................. set mymarker to line gomarker of mymarkers
+  [ 44] pushzero ................................ <0>
+  [ 45] pushzero ................................ <0>
+  [ 46] pushzero ................................ <0>
+  [ 47] pushzero ................................ <0>
+  [ 48] pushzero ................................ <0>
+  [ 49] pushzero ................................ <0>
+  [ 50] getlocal 0 .............................. <gomarker>
+  [ 52] pushzero ................................ <0>
+  [ 53] pushvarref 11 ........................... <mymarkers>
+  [ 55] deletechunk 2 ........................... delete line gomarker of mymarkers
+  [ 57] getlocal 8 .............................. <mymarker>
+  [ 59] pusharglistnoret 1 ...................... <mymarker>
+  [ 61] extcall 13 .............................. go(mymarker)
+  [ 63] ret
+end
+
+on entered
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] localcall 5 ............................. saveinfo()
+  [  4] pushint8 14 ............................. <14>
+  [  6] setlocal 0
+  [  8] getlocal 0
+  [ 10] pushint8 16 ............................. <16>
+  [ 12] lteq
+  [ 13] jmpifz [ 33] ............................ repeat with x = 14 to 16
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pushint8 25 ............................. <25>
+  [ 22] set 6 ................................... set the visible of sprite x to 1
+  [ 24] pushint8 1
+  [ 26] getlocal 0
+  [ 28] add
+  [ 29] setlocal 0
+  [ 31] endrepeat [  8]
+  [ 33] pushint8 10 ............................. <10>
+  [ 35] setlocal 0
+  [ 37] getlocal 0
+  [ 39] pushint8 12 ............................. <12>
+  [ 41] lteq
+  [ 42] jmpifz [ 62] ............................ repeat with x = 10 to 12
+  [ 45] getlocal 0 .............................. <x>
+  [ 47] pushint8 1 .............................. <1>
+  [ 49] pushint8 25 ............................. <25>
+  [ 51] set 6 ................................... set the visible of sprite x to 1
+  [ 53] pushint8 1
+  [ 55] getlocal 0
+  [ 57] add
+  [ 58] setlocal 0
+  [ 60] endrepeat [ 37]
+  [ 62] pusharglistnoret 0 ...................... <>
+  [ 64] extcall 17 .............................. play done
+  [ 66] ret
+end
+
+on saveinfo
+  [  0] pushcons 56 ............................. <"username">
+  [  2] pushzero ................................ <0>
+  [  3] pushint8 2 .............................. <2>
+  [  5] get 11 .................................. <the text of field "username">
+  [  7] setglobal 18 ............................ set gname to the text of field "username"
+  [  9] pusharglist 0 ........................... <[]>
+  [ 11] pushlist ................................ <[]>
+  [ 12] setlocal 0 .............................. set tmpcastlist to []
+  [ 14] getglobal 18 ............................ <gname>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] get 1 ................................... <the number of chars in gname>
+  [ 20] setlocal 8 .............................. set ch to the number of chars in gname
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] setlocal 16
+  [ 26] getlocal 16
+  [ 28] pushcons 64 ............................. <"temp">
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] get 8 ................................... <the number of castMembers of castLib "temp">
+  [ 34] lteq
+  [ 35] jmpifz [134] ............................ repeat with n = 1 to the number of castMembers of castLib "temp"
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] getlocal 8 .............................. <ch>
+  [ 42] pushzero ................................ <0>
+  [ 43] pushzero ................................ <0>
+  [ 44] pushzero ................................ <0>
+  [ 45] pushzero ................................ <0>
+  [ 46] pushzero ................................ <0>
+  [ 47] pushzero ................................ <0>
+  [ 48] getlocal 16 ............................. <n>
+  [ 50] pushcons 72 ............................. <"temp">
+  [ 52] pusharglist 2 ........................... <n, "temp">
+  [ 54] extcall 19 .............................. <member n of castLib "temp">
+  [ 56] getobjprop 20 ........................... <the name of member n of castLib "temp">
+  [ 58] getchunk ................................ <char 1 to ch of (the name of member n of castLib "temp")>
+  [ 59] setlocal 24 ............................. set nm to char 1 to ch of (the name of member n of castLib "temp")
+  [ 61] pushint8 1 .............................. <1>
+  [ 63] getlocal 8 .............................. <ch>
+  [ 65] pushint8 3 .............................. <3>
+  [ 67] add ..................................... <ch + 3>
+  [ 68] pushzero ................................ <0>
+  [ 69] pushzero ................................ <0>
+  [ 70] pushzero ................................ <0>
+  [ 71] pushzero ................................ <0>
+  [ 72] pushzero ................................ <0>
+  [ 73] pushzero ................................ <0>
+  [ 74] getlocal 16 ............................. <n>
+  [ 76] pushcons 80 ............................. <"temp">
+  [ 78] pusharglist 2 ........................... <n, "temp">
+  [ 80] extcall 19 .............................. <member n of castLib "temp">
+  [ 82] getobjprop 20 ........................... <the name of member n of castLib "temp">
+  [ 84] getchunk ................................ <char 1 to (ch + 3) of (the name of member n of castLib "temp")>
+  [ 85] setlocal 32 ............................. set nm2 to char 1 to (ch + 3) of (the name of member n of castLib "temp")
+  [ 87] getlocal 32 ............................. <nm2>
+  [ 89] getglobal 18 ............................ <gname>
+  [ 91] pushcons 88 ............................. <" - ">
+  [ 93] joinstr ................................. <gname & " - ">
+  [ 94] eq ...................................... <nm2 = (gname & " - ")>
+  [ 95] jmpifz [109] ............................ if nm2 = (gname & " - ") then
+  [ 98] getlocal 0 .............................. <tmpcastlist>
+  [100] getlocal 16 ............................. <n>
+  [102] pusharglistnoret 2 ...................... <tmpcastlist, n>
+  [104] extcall 21 .............................. append(tmpcastlist, n)
+  [106] jmp [125] ............................... next repeat
+  [109] getlocal 24 ............................. <nm>
+  [111] getglobal 18 ............................ <gname>
+  [113] eq ...................................... <nm = gname>
+  [114] jmpifz [125] ............................ if nm = gname then
+  [117] getlocal 0 .............................. <tmpcastlist>
+  [119] getlocal 16 ............................. <n>
+  [121] pusharglistnoret 2 ...................... <tmpcastlist, n>
+  [123] extcall 21 .............................. append(tmpcastlist, n)
+  [125] pushint8 1
+  [127] getlocal 16
+  [129] add
+  [130] setlocal 16
+  [132] endrepeat [ 26]
+  [134] getlocal 0 .............................. <tmpcastlist>
+  [136] pusharglist 1 ........................... <tmpcastlist>
+  [138] extcall 22 .............................. <count(tmpcastlist)>
+  [140] setlocal 40 ............................. set x to count(tmpcastlist)
+  [142] getlocal 40 ............................. <x>
+  [144] pushzero ................................ <0>
+  [145] gt ...................................... <x > 0>
+  [146] jmpifz [166] ............................ if x > 0 then
+  [149] getlocal 40 ............................. <x>
+  [151] pushint8 1 .............................. <1>
+  [153] add ..................................... <x + 1>
+  [154] setlocal 40 ............................. set x to x + 1
+  [156] getglobal 18 ............................ <gname>
+  [158] pushcons 96 ............................. <" - ">
+  [160] joinstr ................................. <gname & " - ">
+  [161] getlocal 40 ............................. <x>
+  [163] joinstr ................................. <gname & " - " & x>
+  [164] setglobal 18 ............................ set gname to gname & " - " & x
+  [166] pushint8 1 .............................. <1>
+  [168] setlocal 16
+  [170] getlocal 16
+  [172] pushcons 104 ............................ <"temp">
+  [174] pushint8 2 .............................. <2>
+  [176] get 8 ................................... <the number of castMembers of castLib "temp">
+  [178] lteq
+  [179] jmpifz [214] ............................ repeat with n = 1 to the number of castMembers of castLib "temp"
+  [182] getlocal 16 ............................. <n>
+  [184] pushcons 112 ............................ <"temp">
+  [186] pusharglist 2 ........................... <n, "temp">
+  [188] extcall 19 .............................. <member n of castLib "temp">
+  [190] getobjprop 23 ........................... <the text of member n of castLib "temp">
+  [192] pushcons 120 ............................ <"blank">
+  [194] eq ...................................... <the text of member n of castLib "temp" = "blank">
+  [195] jmpifz [205] ............................ if the text of member n of castLib "temp" = "blank" then
+  [198] getlocal 16 ............................. <n>
+  [200] setlocal 48 ............................. set blank to n
+  [202] jmp [214] ............................... exit repeat
+  [205] pushint8 1
+  [207] getlocal 16
+  [209] add
+  [210] setlocal 16
+  [212] endrepeat [170]
+  [214] getglobal 18 ............................ <gname>
+  [216] pushcons 128 ............................ <EMPTY>
+  [218] eq ...................................... <gname = EMPTY>
+  [219] getglobal 18 ............................ <gname>
+  [221] pushcons 136 ............................ <" ">
+  [223] eq ...................................... <gname = " ">
+  [224] or ...................................... <(gname = EMPTY) or (gname = " ")>
+  [225] jmpifz [239] ............................ if (gname = EMPTY) or (gname = " ") then
+  [228] pushcons 144 ............................ <"game">
+  [230] getlocal 48 ............................. <blank>
+  [232] pusharglist 1 ........................... <blank>
+  [234] extcall 24 .............................. <string(blank)>
+  [236] joinstr ................................. <"game" & string(blank)>
+  [237] setglobal 18 ............................ set gname to "game" & string(blank)
+  [239] getlocal 48 ............................. <blank>
+  [241] pushcons 152 ............................ <"temp">
+  [243] pusharglist 2 ........................... <blank, "temp">
+  [245] extcall 19 .............................. <member blank of castLib "temp">
+  [247] getglobal 18 ............................ <gname>
+  [249] setobjprop 20 ........................... set the name of member blank of castLib "temp" to gname
+  [251] getglobal 25 ............................ <gLevel>
+  [253] pushcons 160 ............................ <RETURN>
+  [255] joinstr ................................. <gLevel & RETURN>
+  [256] getglobal 26 ............................ <gPlayedList>
+  [258] joinstr ................................. <gLevel & RETURN & gPlayedList>
+  [259] setlocal 56 ............................. set savetext to gLevel & RETURN & gPlayedList
+  [261] getlocal 56 ............................. <savetext>
+  [263] getglobal 18 ............................ <gname>
+  [265] pushzero ................................ <0>
+  [266] put 22 .................................. put savetext into field gname
+  [268] pushcons 168 ............................ <"temp">
+  [270] pusharglist 1 ........................... <"temp">
+  [272] extcall 28 .............................. <castLib "temp">
+  [274] pusharglistnoret 1 ...................... <castLib "temp">
+  [276] extcall 27 .............................. save(castLib "temp")
+  [278] ret
+end
+
+on playcredits
+  [  0] pushcons 176 ............................ <"endit">
+  [  2] pusharglistnoret 1 ...................... <"endit">
+  [  4] extcall 13 .............................. go("endit")
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 34 .............................. updateStage()
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pushcons 184 ............................ <"credits">
+  [ 14] pusharglistnoret 2 ...................... <1, "credits">
+  [ 16] extcall 13 .............................. go(1, "credits")
+  [ 18] ret
+end

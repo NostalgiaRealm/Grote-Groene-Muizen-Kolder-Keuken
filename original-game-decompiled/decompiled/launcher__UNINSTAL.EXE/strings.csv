@@ -1,0 +1,393 @@
+address,length,type,value,referenced_from_functions
+1000:aa9e,18,string,RemoveDirectoryA,
+1000:aab0,12,string,DeleteFileA,
+1000:aabc,20,string,SetFileAttributesA,
+1000:aad0,16,string,FindFirstFileA,
+1000:aae0,14,string,FindNextFileA,
+1000:aaee,10,string,FindClose,
+1000:aaf8,20,string,GetSystemDirectoryA,
+1000:ab0c,14,string,GetVersionExA,
+1000:ab1a,10,string,CopyFileA,
+1000:ab24,20,string,GetFileAttributesA,
+1000:ab38,12,string,MoveFileExA,
+1000:ab44,14,string,RegOpenKeyExA,
+1000:ab52,15,string,RegSetValueExA,
+1000:ab62,12,string,RegCloseKey,
+1000:ab6e,14,string,RegDeleteKeyA,
+1000:ab7c,14,string,RegEnumValueA,
+1000:ab8a,16,string,RegDeleteValueA,
+1000:ab9a,14,string,RegEnumKeyExA,
+1000:aba8,17,string,RegQueryValueExA,
+1000:abba,15,string,OpenSCManagerA,
+1000:abca,14,string,OpenServiceA,
+1000:abd8,16,string,ControlService,
+1000:abe8,14,string,DeleteService,
+1000:abf6,19,string,CloseServiceHandle,
+1000:ac0a,54,string,Software\Microsoft\Windows\CurrentVersion\SharedDLLs,
+1000:ac40,14,string,GLBSUninstall,
+1000:ac52,12,string,INSTALL.LOG,
+1000:ac70,10,string,Start Red,
+1000:ac7a,10,string,Settings,
+1000:ac84,12,string,Start Green,
+1000:ac90,12,string,Start Blue,
+1000:ac9c,8,string,End Red,
+1000:aca4,10,string,End Green,
+1000:acae,10,string,End Blue,
+1000:acb8,14,string,No Background,
+1000:acdc,14,string,Ctl3dRegister,
+1000:acea,16,string,Ctl3dUnregister,
+1000:acfa,18,string,Ctl3dAutoSubclass,
+1000:ad0c,20,string,Ctl3dSubclassDlgEx,
+1000:ad20,12,string,install.log,
+1000:ad2e,14,string,_MSSETUP.EXE,
+1000:ad3c,13,string,_MSRSTRT.EXE,
+1000:ad4a,12,string,%s /z %s %s,
+1000:ad5a,15,string,%s: [%s] %s=%s,
+1000:ad6a,18,string,%s Value Name: %s,
+1000:ad7c,21,string,%s Value Name: %s=%s,
+1000:ada6,7,string,Title:,
+1000:adae,14,string, INSTALLATION,
+1000:adbc,9,string, INSTALL,
+1000:adc6,6,string,%s %s,
+1000:adcc,16,string,Uninstall MIF: ,
+1000:addc,16,string,Manufacturer: ,
+1000:adec,10,string,Product: ,
+1000:adf6,18,string,Version Number: ,
+1000:ae08,16,string,Serial Number: ,
+1000:ae18,20,string,User Rights: Admin,
+1000:ae2c,17,string,Non-System File:,
+1000:ae3e,28,string,Shared DLL counter ignored:,
+1000:ae5a,12,string,File Copy: ,
+1000:ae66,14,string,Shell Link: ,
+1000:ae74,17,string,File Overwrite: ,
+1000:ae86,14,string,Backup Copy: ,
+1000:ae9c,12,string,File Edit: ,
+1000:aea8,17,string,Create Service: ,
+1000:aeba,14,string,Add Device: ,
+1000:aec8,16,string,Self-Register: ,
+1000:aed8,10,string,INI New: ,
+1000:aee2,11,string,INI File: ,
+1000:aef4,12,string,INI Sect: ,
+1000:af00,12,string,INI Item: ,
+1000:af0c,10,string,INI Val: ,
+1000:af16,10,string,INI Old: ,
+1000:af20,16,string,Execute Path: ,
+1000:af30,18,string,Execute Program: ,
+1000:af42,15,string,Execute Name: ,
+1000:af52,14,string,Icon Group: ,
+1000:af60,12,string,Icon Name: ,
+1000:af6c,12,string,Icon Cmd: ,
+1000:af78,13,string,SubSystem: B,
+1000:af86,11,string,Made Dir: ,
+1000:af92,12,string,File Tree: ,
+1000:afa4,13,string,RegDB Tree: ,
+1000:afb2,14,string,RegDB Root: ,
+1000:afc0,12,string,RegDB Key: ,
+1000:afcc,12,string,RegDB Val: ,
+1000:afd8,13,string,RegDB Name: ,
+1000:afe6,14,string,RegDB Type: ,
+1000:aff4,12,string,RegDB Old: ,
+1000:b004,10,string,Automatic,
+1000:b00e,7,string,Custom,
+1000:b022,8,string,PROGMAN,
+1000:b02a,7,string,GROUPS,
+1000:b032,18,string,"[ShowGroup(%s,2)]",
+1000:b044,18,string,"[ShowGroup(%s,1)]",
+1000:b056,18,string,[DeleteItem(%s)],
+1000:b068,8,string,STARTUP,
+1000:b070,18,string,[DeleteGroup(%s)],
+1000:b098,13,string,/UNREGSERVER,
+1000:b0a6,10,string,OLE32.DLL,
+1000:b0b0,14,string,OleInitialize,
+1000:b0be,18,string,DllRegisterServer,
+1000:b0d0,20,string,DllUnregisterServer,
+1000:b0e4,16,string,OleUninitialize,
+1000:b108,33,string,Software\Borland\Database Engine,
+1000:b12a,10,string,UseCount,
+1000:b134,10,string,IB_Server,
+1000:b13e,23,string,Software\Borland\BLW32,
+1000:b156,18,string,Software\Borland,
+1000:b16c,8,string,KERNEL,
+1000:b174,17,string,LoadLibraryEx32W,
+1000:b186,15,string,FreeLibrary32W,
+1000:b196,18,string,GetProcAddress32W,
+1000:b1a8,12,string,CallProc32W,
+1000:b1b4,13,string,KERNEL32.DLL,
+1000:b1c2,14,string,ADVAPI32.DLL,
+1000:b1d0,12,string,SHELL32.DLL,
+1000:b1dc,16,string,SHChangeNotify,
+1000:b1f4,9,string,Language,1000:b1ec
+1000:b202,12,string,\SYSTEM.INI,
+1000:b21c,8,string,device=,
+1000:b22e,16,string,Times New Roman,
+1000:b23e,11,string,Title Font,
+1000:b24a,19,string,Font Character Set,
+1000:b266,1511,string,"START COMPONENT
+  NAME = ""WORKSTATION""
+  START GROUP
+    NAME = ""ComponentID""
+    ID = 1
+    CLASS = ""DMTF|ComponentID|1.0""
+    START ATTRIBUTE
+      NAME = ""Manufacturer""
+      ID = 1
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%1%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Product""
+      ID = 2
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%2%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Version""
+      ID = 3
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%3%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Serial Number""
+      ID = 4
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%4%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""%5%""
+      ID = 5
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%6%""
+    END ATTRIBUTE
+  END GROUP
+  START GROUP
+    NAME = ""%5%Status""
+    ID = 2
+    CLASS = ""MICROSOFT|JOBSTATUS|1.0""
+    START ATTRIBUTE
+      NAME = ""Status""
+      ID = 1
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%7%""
+    END ATTRIBUTE
+    START ATTRIBUTE
+      NAME = ""Description""
+      ID = 2
+      ACCESS = READ-ONLY
+      STORAGE = SPECIFIC
+      TYPE = STRING(255)
+      VALUE = ""%8%""
+    END ATTRIBUTE
+  END GROUP
+END COMPONENT
+",
+1000:b84e,10,string,Rollback,
+1000:b858,10,string,Uninstall,
+1000:b862,7,string,Failed,
+1000:b86a,8,string,Success,
+1000:b872,18,string,Canceled by user,
+1000:b884,24,string,%02d/%02d/%02d %d:%02d,
+1000:b89c,12,string,WININIT.INI,
+1000:b8a8,8,string,rename,
+1000:b8b0,24,string,"del %s
+rename %s %s
+",
+1000:b8c8,13,string,_MSSETUP.BAT,
+1008:00b4,14,string,_C_FILE_INFO=,1000:04a0
+1008:026e,26,string,"R6000
+- stack overflow
+",1000:0556
+1008:028a,31,string,"R6003
+- integer divide by 0
+",
+1008:02ab,44,string,"R6009
+- not enough space for environment
+",
+1008:02d9,33,string,"R6018
+- unexpected heap error
+",
+1008:02fc,37,string,"R6020
+- unexpected QuickWin error
+",
+1008:0323,42,string,"R6008
+- not enough space for arguments
+",
+1008:034f,29,string,"R6021
+- no main procedure
+",
+1008:0373,16,string,run-time error ,
+1008:0385,45,string,"R6002
+- floating-point support not loaded
+",
+1018:0068,64,string,wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww,
+1018:1568,34,string,xffffffffffffffffffffffffffffffff,
+1018:15a8,33,string,xfffffffffffffffffffffffffffffff,
+1018:15e8,32,string,xffffffffffffffffffffffffffffff,
+1018:1628,31,string,xfffffffffffffffffffffffffffff,
+1018:1668,30,string,xffffffffffffffffffffffffffff,
+1018:16a8,29,string,xfffffffffffffffffffffffffff,
+1018:16e8,28,string,xffffffffffffffffffffffffff,
+1018:1768,19,string,xfffffffffffffffff,
+1018:17a8,18,string,xffffffffffffffff,
+1018:17e8,17,string,xfffffffffffffff,
+1018:1828,16,string,xffffffffffffff,
+1018:1868,15,string,xfffffffffffff,
+1018:18a8,14,string,xffffffffffff,
+1018:18e8,13,string,xfffffffffff,
+1018:1a80,14,string,fffffffffffff,
+1018:1aa8,15,string,xfffffffffffff,
+1018:1ac1,12,string,fffffffffff,
+1018:1ae8,14,string,xffffffffffff,
+1018:1f7e,18,string,ffffffffffffffff`,
+1018:22f4,14,string,Hffffffffffff,
+1018:2328,25,string,xffffffffaHHffffffffffff,
+1018:2373,13,string,ffffffffffff,
+1018:23a8,23,string,xfffffffffffffffffffff,
+1018:23e8,22,string,xffffffffffffffffffff,
+1018:2428,21,string,xfffffffffffffffffff,
+1018:2468,20,string,xffffffffffffffffff,
+1018:29e8,26,string,xffffffffffffffffffffffff,
+1018:2a28,25,string,xfffffffffffffffffffffff,
+1018:41a8,64,string,wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww,
+1020:0012,14,string,MS Sans Serif,
+1028:0012,14,string,MS Sans Serif,
+1030:0002,17,string,Installation Logs,
+1030:0014,14,string,Wise Uninstall,
+1030:0023,32,string,Could not open INSTALL.LOG file.,
+1030:0044,25,string,Invalid INSTALL.LOG file.,
+1030:005e,30,string,Select Private Files to Remove,
+1030:007d,175,string,The following files should be deleted to remove the software from your system.  Press the Select All button to remove all of the listed files or select the files individually.,
+1030:012d,153,string,"Welcome to the %s uninstall program.
+
+You can choose to automatically uninstall this software or to choose exactly which changes are made to your system.",
+1030:01c7,29,string,Select System Files to Remove,
+1030:01e5,169,string,"The following files were copied to your Windows/System directories during the installation.  Use caution when removing these files, they may be in use by other programs.",
+1030:028f,189,string,Select the Custom button to select which modifications are to be made during the uninstall. Select the Automatic button for the default uninstall options. Press the Next button to continue.,
+1030:034d,28,string,Select Directories to Remove,
+1030:036a,161,string,The following directories were created during the installation.  Selecting a directory will remove it and all files and directories that are contained within it.,
+1030:040c,55,string,You are now ready to uninstall the %s from your system.,
+1030:0444,26,string,Select INI Files to Remove,
+1030:045f,110,string,The following INI files were created during the installation.  Select those INI files that you want to remove.,
+1038:0001,23,string,Select Uninstall Method,
+1038:0019,24,string,Select INI Items to Edit,
+1038:0032,119,string,The following INI entries were changed during the installation.  Select those INI entries that you want to change back.,
+1038:00aa,17,string,Perform Uninstall,
+1038:00bc,30,string,Select Registry Keys to Remove,
+1038:00db,122,string,The following Registration Database Keys were created during the installation.  Select those keys that you want to remove.,
+1038:0156,158,string,Press the Finish button to perform the uninstall. Press the Back button to change any of the uninstall options. Press the Cancel button to exit the uninstall.,
+1038:01f5,28,string,Select Registry Keys to Edit,
+1038:0212,127,string,The following Registration Database Keys were changed during the installation.  Select those keys that you want to change back.,
+1038:0292,9,string,Uninstall,
+1038:029c,22,string,Select Icons to Remove,
+1038:02b3,123,string,The following icons were added to the Program Manager during the installation.  Select those icons that you want to remove.,
+1038:032f,138,string,The local interbase server must be stopped before BDE can be uninstalled. Please shutdown the interbase server and press the Retry button.,
+1038:03ba,16,string,"Removing File:
+",
+1038:03cb,23,string,"Removing System File:
+",
+1038:03e3,21,string,"Removing Directory:
+",
+1040:0001,29,string,"Removing Empty Directories:
+",
+1040:001f,20,string,"Removing INI File:
+",
+1040:0034,19,string,"Editing INI File:
+",
+1040:0048,37,string,"Removing Registration Database Key:
+",
+1040:006e,36,string,"Editing Registration Database Key:
+",
+1040:0093,16,string,"Removing Icon:
+",
+1040:00a4,204,string,"The system indicates that the following shared file is no longer used by any programs and may be deleted.
+
+%s
+
+If any programs are still using this file and it is removed those programs may not function. ",
+1040:0171,155,string,"Leaving this file will not harm your system. If you are not sure what to do, you should select the No to All button. Do you want to remove the shared file?",
+1040:020d,26,string,"Self-Unregistering file:
+",
+1040:0228,118,string,The following sub-systems were configured during the installation.  Select those sub-systems that you want to removed.,
+1040:029f,28,string,Select Sub-Systems to Remove,
+1040:02bc,98,string,"Press the Continue button to remove the selected sub-systems.
+Press Cancel to abort the uninstall.",
+1040:031f,22,string,"Removing Sub-System:
+",
+1040:0336,113,string,"Performing uninstall of the %s...
+
+Press the Cancel button to cancel the uninstall process and exit this program.",
+1040:03a8,7,string,&Next >,
+1040:03b0,7,string,< &Back,
+1048:0001,6,string,Cancel,
+1048:0008,11,string,Select &All,
+1048:0014,12,string,&Select None,
+1048:0021,4,string,&Yes,
+1048:0026,3,string,&No,
+1048:002a,10,string,No to &All,
+1048:0035,31,string,Select Registry Trees to Remove,
+1048:0055,147,string,"The following registry trees were added during the installation. Select those registry keys that you want removed, including all of their sub-keys.",
+1048:00e9,46,string,"Removing Registration Database Key Sub-Tree:
+",
+1048:0118,29,string,"Executing External Program:
+",
+1048:0136,19,string,"Deleting Service:
+",
+1048:014a,46,string,Are you sure you want to cancel the uninstall?,
+1048:0179,10,string,&Automatic,
+1048:0184,7,string,&Custom,
+1048:018c,23,string,Remove Shared Component,
+1048:01a4,7,string,&Finish,
+1050:0001,16,string,Perform Rollback,
+1050:0012,230,string,You selected to backup files that were replaced during the installation. Selecting a rollback will return your computer to the state it was before the last installation or upgrade of this software by restoring any backed up files.,
+1050:00f9,211,string,You should only perform a rollback if no other applications have been installed after the installation for this software. Only the last installation or upgrade will be removed. Do you want to perform a rollback?,
+1050:01cd,156,string,This software was installed under an account with administrator rights. You should log onto an account with administrator rights to uninstall this software.,
+1050:026a,120,string,This uninstall must reboot your computer to replace files that were in-use. Press the OK button to reboot your computer.,
+1060:13f2,14,string,_C_FILE_INFO=,
+1060:149a,8,string,COMSPEC,
+1060:14c0,8,string,COMSPEC,
+1060:14cb,13,string,command.com,
+1060:14da,14,string,_MSSETUP.BAT,
+1060:1510,26,string,"R6000
+- stack overflow
+",
+1060:152c,31,string,"R6003
+- integer divide by 0
+",
+1060:154d,44,string,"R6009
+- not enough space for environment
+",
+1060:1580,16,string,run-time error ,
+1060:1592,45,string,"R6002
+- floating-point support not loaded
+",
+1060:15c1,35,string,"R6001
+- null pointer assignment
+",
+1068:004d,47,string,"!This program cannot be run in DOS mode.
+$",
+1068:019f,9,string,`.rdata,
+1068:01f0,8,string,.idata,
+1068:0218,8,string,.reloc,
+1068:0628,16,string,REBOOTNT.EXE,
+1068:0800,20,string,SeShutdownPrivilege,
+1068:0aa2,18,string,GetCurrentProcess,
+1068:0ab6,12,string,MoveFileExA,
+1068:0ac4,20,string,GetModuleFileNameA,
+1068:0ad8,13,string,KERNEL32.dll,
+1068:0ae8,14,string,ExitWindowsEx,
+1068:0af6,11,string,USER32.dll,
+1068:0b04,22,string,AdjustTokenPrivileges,
+1068:0b1c,22,string,LookupPrivilegeValueA,
+1068:0b34,17,string,OpenProcessToken,
+1068:0b46,14,string,ADVAPI32.dll,

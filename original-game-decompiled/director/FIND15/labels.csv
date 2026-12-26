@@ -1,0 +1,13 @@
+frame,label,comment
+2,start,
+4,screen,
+17,door,
+31,drawer,
+47,note,
+62,pot,
+78,books,
+93,photo,
+108,teapot,
+122,pencil,
+144,mouse,
+255,quittomenu,

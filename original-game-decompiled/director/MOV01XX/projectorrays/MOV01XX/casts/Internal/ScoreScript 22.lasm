@@ -1,0 +1,88 @@
+on mouseUp
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 18 ........................... <the clickOn>
+  [  4] pushint8 3 .............................. <3>
+  [  6] sub ..................................... <the clickOn - 3>
+  [  7] setglobal 17 ............................ set sqrclicked to the clickOn - 3
+  [  9] getglobal 17 ............................ <sqrclicked>
+  [ 11] getglobal 11 ............................ <lastsquare>
+  [ 13] eq ...................................... <sqrclicked = lastsquare>
+  [ 14] getglobal 13 ............................ <forward>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] eq ...................................... <forward = 1>
+  [ 19] and ..................................... <(sqrclicked = lastsquare) and (forward = 1)>
+  [ 20] jmpifz [ 62] ............................ if (sqrclicked = lastsquare) and (forward = 1) then / else
+  [ 23] pushint8 1 .............................. <1>
+  [ 25] pushcons 0 .............................. <"back">
+  [ 27] pusharglistnoret 2 ...................... <1, "back">
+  [ 29] extcall 29 .............................. puppetSound(1, "back")
+  [ 31] pusharglistnoret 0 ...................... <>
+  [ 33] extcall 19 .............................. moveback()
+  [ 35] getglobal 2 ............................. <gLevel>
+  [ 37] pushint8 3 .............................. <3>
+  [ 39] eq ...................................... <gLevel = 3>
+  [ 40] jmpifz [ 56] ............................ if gLevel = 3 then
+  [ 43] getglobal 56 ............................ <total>
+  [ 45] getglobal 8 ............................. <orangelist>
+  [ 47] getglobal 17 ............................ <sqrclicked>
+  [ 49] pusharglist 2 ........................... <orangelist, sqrclicked>
+  [ 51] extcall 7 ............................... <getAt(orangelist, sqrclicked)>
+  [ 53] sub ..................................... <total - getAt(orangelist, sqrclicked)>
+  [ 54] setglobal 56 ............................ set total to total - getAt(orangelist, sqrclicked)
+  [ 56] pushzero ................................ <0>
+  [ 57] setglobal 13 ............................ set forward to 0
+  [ 59] jmp [157]
+  [ 62] getglobal 17 ............................ <sqrclicked>
+  [ 64] getglobal 11 ............................ <lastsquare>
+  [ 66] sub ..................................... <sqrclicked - lastsquare>
+  [ 67] pusharglist 1 ........................... <sqrclicked - lastsquare>
+  [ 69] extcall 20 .............................. <abs(sqrclicked - lastsquare)>
+  [ 71] setlocal 0 .............................. set j to abs(sqrclicked - lastsquare)
+  [ 73] getlocal 0 .............................. <j>
+  [ 75] pushint8 1 .............................. <1>
+  [ 77] eq ...................................... <j = 1>
+  [ 78] getlocal 0 .............................. <j>
+  [ 80] pushint8 5 .............................. <5>
+  [ 82] eq ...................................... <j = 5>
+  [ 83] or ...................................... <(j = 1) or (j = 5)>
+  [ 84] getglobal 6 ............................. <routetaken>
+  [ 86] getglobal 17 ............................ <sqrclicked>
+  [ 88] pusharglist 2 ........................... <routetaken, sqrclicked>
+  [ 90] extcall 21 .............................. <getPos(routetaken, sqrclicked)>
+  [ 92] pushzero ................................ <0>
+  [ 93] eq ...................................... <getPos(routetaken, sqrclicked) = 0>
+  [ 94] and ..................................... <((j = 1) or (j = 5)) and (getPos(routetaken, sqrclicked) = 0)>
+  [ 95] jmpifz [157] ............................ if ((j = 1) or (j = 5)) and (getPos(routetaken, sqrclicked) = 0) then
+  [ 98] getglobal 8 ............................. <orangelist>
+  [100] getglobal 17 ............................ <sqrclicked>
+  [102] pusharglist 2 ........................... <orangelist, sqrclicked>
+  [104] extcall 7 ............................... <getAt(orangelist, sqrclicked)>
+  [106] pushzero ................................ <0>
+  [107] nteq .................................... <getAt(orangelist, sqrclicked) <> 0>
+  [108] getglobal 17 ............................ <sqrclicked>
+  [110] pushint8 25 ............................. <25>
+  [112] eq ...................................... <sqrclicked = 25>
+  [113] or ...................................... <(getAt(orangelist, sqrclicked) <> 0) or (sqrclicked = 25)>
+  [114] jmpifz [149] ............................ if (getAt(orangelist, sqrclicked) <> 0) or (sqrclicked = 25) then / else
+  [117] pusharglistnoret 0 ...................... <>
+  [119] extcall 22 .............................. moveone()
+  [121] pushint8 1 .............................. <1>
+  [123] setglobal 13 ............................ set forward to 1
+  [125] getglobal 2 ............................. <gLevel>
+  [127] pushint8 3 .............................. <3>
+  [129] eq ...................................... <gLevel = 3>
+  [130] jmpifz [146] ............................ if gLevel = 3 then
+  [133] getglobal 8 ............................. <orangelist>
+  [135] getglobal 17 ............................ <sqrclicked>
+  [137] pusharglist 2 ........................... <orangelist, sqrclicked>
+  [139] extcall 7 ............................... <getAt(orangelist, sqrclicked)>
+  [141] getglobal 56 ............................ <total>
+  [143] add ..................................... <getAt(orangelist, sqrclicked) + total>
+  [144] setglobal 56 ............................ set total to getAt(orangelist, sqrclicked) + total
+  [146] jmp [157]
+  [149] pushint8 1 .............................. <1>
+  [151] pushcons 8 .............................. <"back">
+  [153] pusharglistnoret 2 ...................... <1, "back">
+  [155] extcall 29 .............................. puppetSound(1, "back")
+  [157] ret
+end

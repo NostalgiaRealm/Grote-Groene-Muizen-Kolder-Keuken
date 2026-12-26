@@ -1,0 +1,47 @@
+index,fourcc,length,file_offset_hex
+0,RIFX,797472,0x0
+1,imap,24,0xc
+2,mmap,1224,0xc2658
+3,KEY*,252,0xbedfa
+4,VWCF,80,0xbeefe
+5,CAS*,44,0xbef56
+6,junk,824,0x2c
+7,junk,63,0x79c
+8,Cinf,63,0xbf26c
+9,junk,1358,0xbe8a4
+10,CASt,87,0xbef8a
+11,BITD,244549,0x7e4
+12,THUM,1358,0xc2102
+13,CASt,77,0xbefea
+14,CLUT,1536,0x3c332
+15,CASt,53,0xbf040
+16,snd ,6780,0x3c93a
+17,CASt,52,0xbf07e
+18,snd ,26306,0x3e3be
+19,CASt,52,0xbf0ba
+20,snd ,32462,0x44a88
+21,CASt,52,0xbf0f6
+22,snd ,70862,0x4c95e
+23,CASt,54,0xbf132
+24,snd ,39090,0x5de34
+25,CASt,54,0xbf170
+26,snd ,75522,0x676ee
+27,CASt,56,0xbf1ae
+28,snd ,266318,0x79df8
+29,CASt,56,0xbf1ee
+30,snd ,14926,0xbae4e
+31,CASt,53,0xbf22e
+32,snd ,11846,0xbf2b4
+33,junk,252,0x36c
+34,junk,80,0x470
+35,junk,40,0x4c8
+36,junk,87,0x4f8
+37,junk,77,0x558
+38,junk,53,0x5ae
+39,junk,52,0x5ec
+40,junk,52,0x628
+41,junk,52,0x664
+42,junk,54,0x6a0
+43,junk,54,0x6de
+44,junk,56,0x71c
+45,junk,56,0x75c

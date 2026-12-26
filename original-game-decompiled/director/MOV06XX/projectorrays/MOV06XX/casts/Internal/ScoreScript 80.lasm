@@ -1,0 +1,26 @@
+on exitFrame
+  [  0] pushint8 2 .............................. <2>
+  [  2] pusharglist 1 ........................... <2>
+  [  4] extcall 30 .............................. <soundBusy(2)>
+  [  6] jmpifz [ 20] ............................ if soundBusy(2) then / else
+  [  9] pusharglist 0 ........................... <>
+  [ 11] thebuiltin 52 ........................... <the frame>
+  [ 13] pusharglistnoret 1 ...................... <the frame>
+  [ 15] extcall 31 .............................. go(the frame)
+  [ 17] jmp [ 50]
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 30 .............................. <soundBusy(1)>
+  [ 26] jmpifz [ 40] ............................ if soundBusy(1) then / else
+  [ 29] pusharglist 0 ........................... <>
+  [ 31] thebuiltin 52 ........................... <the frame>
+  [ 33] pusharglistnoret 1 ...................... <the frame>
+  [ 35] extcall 31 .............................. go(the frame)
+  [ 37] jmp [ 50]
+  [ 40] pusharglistnoret 0 ...................... <>
+  [ 42] extcall 47 .............................. hPuppetsOff()
+  [ 44] pushcons 0 .............................. <"quittofind">
+  [ 46] pusharglistnoret 1 ...................... <"quittofind">
+  [ 48] extcall 31 .............................. go("quittofind")
+  [ 50] ret
+end

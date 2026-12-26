@@ -1,0 +1,13 @@
+address,length,type,value,referenced_from_functions
+00402028,13,TerminatedCString,REBOOTNT.EXE,0040200c;0040201c;00402020;00402024
+00403000,20,string,SeShutdownPrivilege,004001d4;00401000
+004040a2,18,TerminatedCString,GetCurrentProcess,
+004040b6,12,TerminatedCString,MoveFileExA,
+004040c4,19,TerminatedCString,GetModuleFileNameA,
+004040d8,13,TerminatedCString,KERNEL32.dll,
+004040e8,14,TerminatedCString,ExitWindowsEx,
+004040f6,11,TerminatedCString,USER32.dll,
+00404104,22,TerminatedCString,AdjustTokenPrivileges,
+0040411c,22,TerminatedCString,LookupPrivilegeValueA,
+00404134,17,TerminatedCString,OpenProcessToken,
+00404146,13,TerminatedCString,ADVAPI32.dll,

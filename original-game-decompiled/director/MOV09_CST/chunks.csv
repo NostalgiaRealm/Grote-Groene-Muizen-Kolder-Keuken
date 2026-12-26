@@ -1,0 +1,21 @@
+index,fourcc,length,file_offset_hex
+0,RIFX,249134,0x0
+1,imap,24,0xc
+2,mmap,424,0x2c
+3,KEY*,252,0x1dc
+4,VWCF,80,0x2e0
+5,CAS*,20,0x338
+6,free,0,0x0
+7,free,0,0x0
+8,Cinf,63,0x484
+9,free,0,0x0
+10,CASt,53,0x354
+11,snd ,16334,0x4cc
+12,CASt,52,0x392
+13,snd ,63306,0x44a2
+14,CASt,52,0x3ce
+15,snd ,88910,0x13bf4
+16,CASt,55,0x40a
+17,snd ,66254,0x2974a
+18,CASt,50,0x44a
+19,snd ,13070,0x39a20

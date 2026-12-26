@@ -1,0 +1,7 @@
+on mouseUp
+  [  0] pushzero ................................ <0>
+  [  1] setglobal 8 ............................. set gMove to 0
+  [  3] pusharglistnoret 0 ...................... <>
+  [  5] extcall 9 ............................... hCheckMass()
+  [  7] ret
+end

@@ -1,0 +1,126 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "wood",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   32,
+   -21,
+   677,
+   469
+  ],
+  "width": 645,
+  "height": 490,
+  "regY": 224,
+  "regX": 354,
+  "pitch": 646,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "8286ffeb002001d502a5080000000000000000e001620008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 424,
+  "children": [
+   "BITD:11@0x6e0",
+   "THUM:12@0x9b87e"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "decorations",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 512,
+  "children": [
+   "CLUT:14@0x486e4"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Back",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 580,
+  "children": [
+   "snd :16@0x48cec"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Pop",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 640,
+  "children": [
+   "snd :18@0x4b63a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Gong",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 700,
+  "children": [
+   "snd :20@0x4bab2"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "mov18xx0007",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   34,
+   -12,
+   674,
+   428
+  ],
+  "width": 640,
+  "height": 440,
+  "regY": 228,
+  "regX": 354,
+  "pitch": 640,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "8280fff4002201ac02a21b0000000000000000e401620008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 6,
+  "castOffset": 760,
+  "children": [
+   "BITD:9@0xdd554",
+   "THUM:28@0x11dbe6"
+  ]
+ }
+]

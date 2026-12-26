@@ -1,0 +1,94 @@
+on enterFrame
+  [  0] getmovieprop 45 ......................... <the platform>
+  [  2] pushcons 0 .............................. <"Windows,32">
+  [  4] eq ...................................... <the platform = "Windows,32">
+  [  5] jmpifz [ 17] ............................ if the platform = "Windows,32" then / else
+  [  8] pushcons 8 .............................. <"smackx32.x32">
+  [ 10] pusharglistnoret 1 ...................... <"smackx32.x32">
+  [ 12] extcall 46 .............................. openXLib("smackx32.x32")
+  [ 14] jmp [ 31]
+  [ 17] getmovieprop 45 ......................... <the platform>
+  [ 19] pushcons 16 ............................. <"Windows,16">
+  [ 21] eq ...................................... <the platform = "Windows,16">
+  [ 22] jmpifz [ 31] ............................ if the platform = "Windows,16" then
+  [ 25] pushcons 24 ............................. <"smackx16.x16">
+  [ 27] pusharglistnoret 1 ...................... <"smackx16.x16">
+  [ 29] extcall 46 .............................. openXLib("smackx16.x16")
+  [ 31] pushcons 32 ............................. <"Mov24">
+  [ 33] pusharglist 1 ........................... <["Mov24"]>
+  [ 35] pushlist ................................ <["Mov24"]>
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 2 ........................... <["Mov24"], 1>
+  [ 40] extcall 47 .............................. <getAt(["Mov24"], 1)>
+  [ 42] setlocal 0 .............................. set m to getAt(["Mov24"], 1)
+  [ 44] pusharglistnoret 0 ...................... <>
+  [ 46] extcall 39 .............................. updateStage()
+  [ 48] pusharglist 0 ........................... <>
+  [ 50] thebuiltin 19 ........................... <the pathName>
+  [ 52] getlocal 0 .............................. <m>
+  [ 54] joinstr ................................. <the pathName & m>
+  [ 55] pushcons 40 ............................. <".smk">
+  [ 57] joinstr ................................. <the pathName & m & ".smk">
+  [ 58] setlocal 8 .............................. set smkmovie to the pathName & m & ".smk"
+  [ 60] getlocal 8 .............................. <smkmovie>
+  [ 62] pusharglistnoret 1 ...................... <smkmovie>
+  [ 64] extcall 18 .............................. put smkmovie
+  [ 66] pushcons 48 ............................. <"smacker">
+  [ 68] pusharglist 1 ........................... <"smacker">
+  [ 70] extcall 49 .............................. <xtra("smacker")>
+  [ 72] pusharglist 1 ........................... <xtra("smacker")>
+  [ 74] extcall 48 .............................. <new(xtra("smacker"))>
+  [ 76] setlocal 16 ............................. set x to new(xtra("smacker"))
+  [ 78] getlocal 16 ............................. <x>
+  [ 80] getlocal 8 .............................. <smkmovie>
+  [ 82] pushint8 1 .............................. <1>
+  [ 84] pushzero ................................ <0>
+  [ 85] pusharglist 4 ........................... <x, smkmovie, 1, 0>
+  [ 87] extcall 50 .............................. <SmackOpen(x, smkmovie, 1, 0)>
+  [ 89] setlocal 24 ............................. set r to SmackOpen(x, smkmovie, 1, 0)
+  [ 91] getlocal 24 ............................. <r>
+  [ 93] pushzero ................................ <0>
+  [ 94] gt ...................................... <r > 0>
+  [ 95] jmpifz [130] ............................ if r > 0 then
+  [ 98] getlocal 16 ............................. <x>
+  [100] pusharglistnoret 1 ...................... <x>
+  [102] extcall 51 .............................. SmackClose(x)
+  [104] pushzero ................................ <0>
+  [105] setlocal 16 ............................. set x to 0
+  [107] pushcons 56 ............................. <"system - win">
+  [109] pushint8 60 ............................. <60>
+  [111] pusharglistnoret 2 ...................... <"system - win", 60>
+  [113] extcall 52 .............................. puppetPalette("system - win", 60)
+  [115] pusharglistnoret 0 ...................... <>
+  [117] extcall 39 .............................. updateStage()
+  [119] pushcons 64 ............................. <"Cannot access the Robin Hood CD">
+  [121] pusharglistnoret 1 ...................... <"Cannot access the Robin Hood CD">
+  [123] extcall 53 .............................. alert("Cannot access the Robin Hood CD")
+  [125] pusharglistnoret 0 ...................... <>
+  [127] extcall 54 .............................. halt()
+  [129] ret ..................................... exit
+  [130] getlocal 16 ............................. <x>
+  [132] pushcons 72 ............................. <"\\m\\s">
+  [134] pusharglistnoret 2 ...................... <x, "\\m\\s">
+  [136] extcall 55 .............................. SmackSetInterfaceKeys(x, "\\m\\s")
+  [138] pushint8 200 ............................ <200>
+  [141] pusharglistnoret 1 ...................... <200>
+  [143] extcall 11 .............................. cursor(200)
+  [145] getlocal 16 ............................. <x>
+  [147] pusharglistnoret 1 ...................... <x>
+  [149] extcall 56 .............................. SmackPlay(x)
+  [151] getlocal 16 ............................. <x>
+  [153] pusharglistnoret 1 ...................... <x>
+  [155] extcall 51 .............................. SmackClose(x)
+  [157] pushzero ................................ <0>
+  [158] setlocal 16 ............................. set x to 0
+  [160] pusharglistnoret 0 ...................... <>
+  [162] extcall 39 .............................. updateStage()
+  [164] pushzero ................................ <0>
+  [165] pusharglistnoret 1 ...................... <0>
+  [167] extcall 11 .............................. cursor(0)
+  [169] pushzero ................................ <0>
+  [170] pusharglistnoret 1 ...................... <0>
+  [172] extcall 52 .............................. puppetPalette(0)
+  [174] ret
+end

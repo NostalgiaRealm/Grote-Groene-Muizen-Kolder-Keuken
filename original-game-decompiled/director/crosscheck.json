@@ -1,0 +1,530 @@
+{
+ "EMBEDDED_MMSTART": {
+  "scripts": 1,
+  "ls_files": 1,
+  "handlers": 1,
+  "ls_handlers": 1,
+  "rc": 0,
+  "match": true
+ },
+ "CREDENG": {
+  "scripts": 22,
+  "ls_files": 22,
+  "handlers": 27,
+  "ls_handlers": 27,
+  "rc": 0,
+  "match": true
+ },
+ "CREDNL": {
+  "scripts": 22,
+  "ls_files": 22,
+  "handlers": 27,
+  "ls_handlers": 27,
+  "rc": 0,
+  "match": true
+ },
+ "EXIT": {
+  "scripts": 21,
+  "ls_files": 21,
+  "handlers": 28,
+  "ls_handlers": 28,
+  "rc": 0,
+  "match": true
+ },
+ "FIND1": {
+  "scripts": 19,
+  "ls_files": 19,
+  "handlers": 19,
+  "ls_handlers": 19,
+  "rc": 0,
+  "match": true
+ },
+ "FIND10": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND11": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND12": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND13": {
+  "scripts": 17,
+  "ls_files": 17,
+  "handlers": 17,
+  "ls_handlers": 17,
+  "rc": 0,
+  "match": true
+ },
+ "FIND14": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND15": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "FIND16": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "FIND17": {
+  "scripts": 17,
+  "ls_files": 17,
+  "handlers": 17,
+  "ls_handlers": 17,
+  "rc": 0,
+  "match": true
+ },
+ "FIND18": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND19": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "FIND2": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "FIND3": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "FIND4": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "FIND5": {
+  "scripts": 20,
+  "ls_files": 20,
+  "handlers": 20,
+  "ls_handlers": 20,
+  "rc": 0,
+  "match": true
+ },
+ "FIND6": {
+  "scripts": 17,
+  "ls_files": 17,
+  "handlers": 17,
+  "ls_handlers": 17,
+  "rc": 0,
+  "match": true
+ },
+ "FIND7": {
+  "scripts": 19,
+  "ls_files": 19,
+  "handlers": 19,
+  "ls_handlers": 19,
+  "rc": 0,
+  "match": true
+ },
+ "FIND8": {
+  "scripts": 17,
+  "ls_files": 17,
+  "handlers": 17,
+  "ls_handlers": 17,
+  "rc": 0,
+  "match": true
+ },
+ "FIND9": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 16,
+  "ls_handlers": 16,
+  "rc": 0,
+  "match": true
+ },
+ "MENU1": {
+  "scripts": 59,
+  "ls_files": 59,
+  "handlers": 62,
+  "ls_handlers": 62,
+  "rc": 0,
+  "match": true
+ },
+ "MMSTART": {
+  "scripts": 1,
+  "ls_files": 1,
+  "handlers": 1,
+  "ls_handlers": 1,
+  "rc": 0,
+  "match": true
+ },
+ "MOV01_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV01XX": {
+  "scripts": 20,
+  "ls_files": 20,
+  "handlers": 25,
+  "ls_handlers": 25,
+  "rc": 0,
+  "match": true
+ },
+ "MOV02_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV02XX": {
+  "scripts": 34,
+  "ls_files": 34,
+  "handlers": 37,
+  "ls_handlers": 37,
+  "rc": 0,
+  "match": true
+ },
+ "MOV03_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV03XX": {
+  "scripts": 32,
+  "ls_files": 32,
+  "handlers": 44,
+  "ls_handlers": 44,
+  "rc": 0,
+  "match": true
+ },
+ "MOV04_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV04XX": {
+  "scripts": 18,
+  "ls_files": 18,
+  "handlers": 25,
+  "ls_handlers": 25,
+  "rc": 0,
+  "match": true
+ },
+ "MOV05_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV05XX": {
+  "scripts": 12,
+  "ls_files": 12,
+  "handlers": 26,
+  "ls_handlers": 26,
+  "rc": 0,
+  "match": true
+ },
+ "MOV06_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV06XX": {
+  "scripts": 21,
+  "ls_files": 21,
+  "handlers": 22,
+  "ls_handlers": 22,
+  "rc": 0,
+  "match": true
+ },
+ "MOV07_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV07XX": {
+  "scripts": 25,
+  "ls_files": 25,
+  "handlers": 64,
+  "ls_handlers": 64,
+  "rc": 0,
+  "match": true
+ },
+ "MOV08_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV08XX": {
+  "scripts": 34,
+  "ls_files": 34,
+  "handlers": 35,
+  "ls_handlers": 35,
+  "rc": 0,
+  "match": true
+ },
+ "MOV09_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV09XX": {
+  "scripts": 16,
+  "ls_files": 16,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "MOV10_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV10XX": {
+  "scripts": 10,
+  "ls_files": 10,
+  "handlers": 20,
+  "ls_handlers": 20,
+  "rc": 0,
+  "match": true
+ },
+ "MOV11_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV11XX": {
+  "scripts": 34,
+  "ls_files": 34,
+  "handlers": 41,
+  "ls_handlers": 41,
+  "rc": 0,
+  "match": true
+ },
+ "MOV12_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV12XX": {
+  "scripts": 12,
+  "ls_files": 12,
+  "handlers": 22,
+  "ls_handlers": 22,
+  "rc": 0,
+  "match": true
+ },
+ "MOV13_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV13XX": {
+  "scripts": 15,
+  "ls_files": 15,
+  "handlers": 18,
+  "ls_handlers": 18,
+  "rc": 0,
+  "match": true
+ },
+ "MOV14_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV14XX": {
+  "scripts": 20,
+  "ls_files": 20,
+  "handlers": 50,
+  "ls_handlers": 50,
+  "rc": 0,
+  "match": true
+ },
+ "MOV15_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV15XX": {
+  "scripts": 27,
+  "ls_files": 27,
+  "handlers": 64,
+  "ls_handlers": 64,
+  "rc": 0,
+  "match": true
+ },
+ "MOV16_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV16XX": {
+  "scripts": 15,
+  "ls_files": 15,
+  "handlers": 24,
+  "ls_handlers": 24,
+  "rc": 0,
+  "match": true
+ },
+ "MOV17_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV17XX": {
+  "scripts": 59,
+  "ls_files": 59,
+  "handlers": 71,
+  "ls_handlers": 71,
+  "rc": 0,
+  "match": true
+ },
+ "MOV18_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV18XX": {
+  "scripts": 10,
+  "ls_files": 10,
+  "handlers": 13,
+  "ls_handlers": 13,
+  "rc": 0,
+  "match": true
+ },
+ "MOV19_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "MOV19XX": {
+  "scripts": 9,
+  "ls_files": 9,
+  "handlers": 11,
+  "ls_handlers": 11,
+  "rc": 0,
+  "match": true
+ },
+ "SAVES_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "TEMP_CST": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ },
+ "SAVES_INSTALLED": {
+  "scripts": 0,
+  "ls_files": 0,
+  "handlers": 0,
+  "ls_handlers": 0,
+  "rc": 0,
+  "match": true
+ }
+}

@@ -1,0 +1,6 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"filling">
+  [  2] pusharglistnoret 1 ...................... <"filling">
+  [  4] extcall 11 .............................. go("filling")
+  [  6] ret
+end

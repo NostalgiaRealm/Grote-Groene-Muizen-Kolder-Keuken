@@ -1,0 +1,41 @@
+
+/* ==== FUN_00465800 @ 00465800 ==== 
+ * signature: undefined __stdcall FUN_00465800(void)
+ * body: 00465800-00465904
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00465800(void)
+
+{
+  DAT_005124d0 = FUN_004af0e0;
+  DAT_0051250c = FUN_004af0f0;
+  DAT_005124fc = FUN_004af100;
+  DAT_005124e4 = FUN_004af130;
+  DAT_005124ec = FUN_004af110;
+  DAT_005124c4 = FUN_004af120;
+  DAT_005124dc = FUN_004af140;
+  _DAT_005124c8 = FUN_004af150;
+  DAT_005124d8 = FUN_004af160;
+  DAT_005124f8 = FUN_004af170;
+  DAT_005124a4 = FUN_004af180;
+  _DAT_005124e0 = FUN_004af190;
+  DAT_005124cc = FUN_004af1a0;
+  DAT_005124b8 = FUN_004af1b0;
+  _DAT_005124c0 = FUN_004af1c0;
+  _DAT_005124b4 = FUN_004af1d0;
+  _DAT_00512500 = FUN_004af1e0;
+  DAT_00512504 = FUN_004af1f0;
+  DAT_00512508 = FUN_004af200;
+  DAT_005124e8 = FUN_004af210;
+  DAT_005124a8 = FUN_004af220;
+  DAT_005124b0 = FUN_004af230;
+  DAT_005124d4 = FUN_004af240;
+  DAT_005124f0 = FUN_004af250;
+  DAT_005124bc = FUN_004af260;
+  DAT_005124f4 = FUN_004af290;
+  return;
+}
+
+

@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"car2">
+  [  2] pusharglistnoret 1 ...................... <"car2">
+  [  4] extcall 5 ............................... go("car2")
+  [  6] ret
+end

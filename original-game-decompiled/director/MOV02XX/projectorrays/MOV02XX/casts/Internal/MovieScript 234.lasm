@@ -1,0 +1,81 @@
+on hPuppetsOff
+  [  0] pushint8 13 ............................. <13>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 47 ............................. <47>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with vX = 13 to 47
+  [ 12] getlocal 0 .............................. <vX>
+  [ 14] pushzero ................................ <0>
+  [ 15] pusharglistnoret 2 ...................... <vX, 0>
+  [ 17] extcall 1 ............................... puppetSprite(vX, 0)
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] ret
+end
+
+on hCountTime x
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 19 .............................. startTimer()
+  [  4] pushint8 34 ............................. <34>
+  [  6] get 7 ................................... <the timer>
+  [  8] pushint8 60 ............................. <60>
+  [ 10] getparam 0 .............................. <x>
+  [ 12] mul ..................................... <60 * x>
+  [ 13] lt ...................................... <the timer < (60 * x)>
+  [ 14] jmpifz [ 23] ............................ repeat while the timer < (60 * x)
+  [ 17] pusharglistnoret 0 ...................... <>
+  [ 19] extcall 20 .............................. nothing()
+  [ 21] endrepeat [  4]
+  [ 23] ret
+end
+
+on hPuppetsOff2
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 48 ............................. <48>
+  [  8] lteq
+  [  9] jmpifz [ 28] ............................ repeat with vX = 1 to 48
+  [ 12] getlocal 0 .............................. <vX>
+  [ 14] pushzero ................................ <0>
+  [ 15] pusharglistnoret 2 ...................... <vX, 0>
+  [ 17] extcall 1 ............................... puppetSprite(vX, 0)
+  [ 19] pushint8 1
+  [ 21] getlocal 0
+  [ 23] add
+  [ 24] setlocal 0
+  [ 26] endrepeat [  4]
+  [ 28] ret
+end
+
+on checksolution
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 32 ........................... <the clickOn>
+  [  4] pushint8 6 .............................. <6>
+  [  6] sub ..................................... <the clickOn - 6>
+  [  7] setlocal 0 .............................. set thehole to the clickOn - 6
+  [  9] getglobal 50 ............................ <solution>
+  [ 11] getglobal 48 ............................ <selected>
+  [ 13] eq ...................................... <solution = selected>
+  [ 14] getglobal 9 ............................. <gHole>
+  [ 16] getlocal 0 .............................. <thehole>
+  [ 18] eq ...................................... <gHole = thehole>
+  [ 19] and ..................................... <(solution = selected) and (gHole = thehole)>
+  [ 20] jmpifz [ 35] ............................ if (solution = selected) and (gHole = thehole) then / else
+  [ 23] pushcons 0 .............................. <"h">
+  [ 25] getlocal 0 .............................. <thehole>
+  [ 27] joinstr ................................. <"h" & thehole>
+  [ 28] pusharglistnoret 1 ...................... <"h" & thehole>
+  [ 30] extcall 5 ............................... go("h" & thehole)
+  [ 32] jmp [ 44]
+  [ 35] pushcons 8 .............................. <"scare">
+  [ 37] getlocal 0 .............................. <thehole>
+  [ 39] joinstr ................................. <"scare" & thehole>
+  [ 40] pusharglistnoret 1 ...................... <"scare" & thehole>
+  [ 42] extcall 5 ............................... go("scare" & thehole)
+  [ 44] ret
+end

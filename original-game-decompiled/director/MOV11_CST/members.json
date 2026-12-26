@@ -1,0 +1,124 @@
+[
+ {
+  "type": "bitmap",
+  "typeId": 1,
+  "name": "RBGFR72A.TIF",
+  "scriptId": 0,
+  "flags": 0,
+  "rect": [
+   -13,
+   21,
+   648,
+   471
+  ],
+  "width": 661,
+  "height": 450,
+  "regY": 266,
+  "regX": 354,
+  "pitch": 662,
+  "depth": 8,
+  "updateFlags": 0,
+  "paletteCastLib": -1,
+  "palette": 2,
+  "specHex": "82960015fff301d702889900000001f402b7010a01620008ffff0002",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 10,
+  "castOffset": 1260,
+  "children": [
+   "BITD:11@0x71c",
+   "THUM:28@0x73904"
+  ]
+ },
+ {
+  "type": "palette",
+  "typeId": 4,
+  "name": "bg11a.PAL",
+  "scriptId": 0,
+  "flags": 0,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 2,
+  "section": 13,
+  "castOffset": 1356,
+  "children": [
+   "CLUT:14@0x3f21c"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "creak",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 3,
+  "section": 15,
+  "castOffset": 1440,
+  "children": [
+   "snd :16@0x3f824"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "pour",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 4,
+  "section": 17,
+  "castOffset": 1502,
+  "children": [
+   "snd :18@0x411fa"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Smash2",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 5,
+  "section": 19,
+  "castOffset": 1562,
+  "children": [
+   "snd :20@0x4538a"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Selectf",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 6,
+  "section": 21,
+  "castOffset": 1624,
+  "children": [
+   "snd :22@0x56160"
+  ]
+ },
+ {
+  "type": "sound",
+  "typeId": 6,
+  "name": "Lap",
+  "scriptId": 0,
+  "flags": 16,
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 7,
+  "section": 6,
+  "castOffset": 1688,
+  "children": [
+   "snd :7@0x5a7b6"
+  ]
+ }
+]

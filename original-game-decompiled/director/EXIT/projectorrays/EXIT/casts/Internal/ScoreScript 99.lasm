@@ -1,0 +1,5 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <"bass">
+  [  2] setglobal 1 ............................. set instrument to "bass"
+  [  4] ret
+end

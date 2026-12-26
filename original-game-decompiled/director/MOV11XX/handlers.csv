@@ -1,0 +1,42 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,2,83,,,mouseUp,,,92,0x8c9e,118
+1,3,82,,score,exitFrame,,,92,0x8df8,9
+1,4,87,,score,exitFrame,,,92,0x8ec4,25
+3,1,6,,score,mouseUp,,vTmp,92,0x9556,49
+2,1,1,Global Scripts,movie,hCLickitems,,,92,0x1030a,282
+2,2,2,,movie,hCheckWeight,,vX,92,0x104dc,114
+2,2,2,,movie,hCalcShelfWeight,,smax shelf vmass myshelf items vX vTmp vA vB vC tar,232,0x10568,786
+2,3,3,,score,exitFrame,,vX,92,0x109f6,119
+2,4,4,,score,exitFrame,,,92,0x10b64,44
+2,5,5,empty channel script,score,mouseUp,,,92,0x10c4a,220
+2,6,6,,score,exitFrame,,,92,0x10df4,9
+2,7,7,,score,mouseDown,,,92,0x10eae,174
+2,8,8,,score,mouseDown,,,92,0x11010,27
+2,8,8,,score,mouseUp,,,128,0x11034,106
+2,9,9,,score,exitFrame,,,92,0x11170,9
+2,10,10,,score,mouseUp,,,92,0x1122a,5
+2,11,11,,score,enterFrame,,,92,0x112c4,48
+2,12,12,,score,mouseUp,,,92,0x113ac,33
+2,13,13,,score,exitFrame,,vX,92,0x11476,60
+2,14,14,,score,exitFrame,,,92,0x115a0,14
+2,15,16,,score,enterFrame,,,92,0x1166e,74
+2,15,16,,score,exitFrame,,,182,0x116c8,69
+2,16,17,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11840,262
+2,17,18,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11a1c,262
+2,18,19,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11bfa,262
+2,19,20,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11dd6,262
+2,20,21,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x11fb0,262
+2,21,22,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x1218c,262
+2,22,23,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12366,262
+2,23,24,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12542,262
+2,24,25,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x1271e,262
+2,25,26,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x128fa,262
+2,26,27,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12ad6,262
+2,27,28,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12cb2,262
+2,28,29,,score,exitFrame,,vSprite vInc vTmpv vTmph,92,0x12e8e,262
+2,29,30,,movie,startMovie,,,92,0x1306a,5
+2,29,30,,movie,setstart,,x,102,0x13074,39
+2,29,30,,movie,hCountTime,x,,152,0x130a6,24
+2,29,30,,movie,hPuppetsOff,,vX,182,0x130c4,29
+2,29,30,,movie,hShowVal,,vRoll vPosL vValue hlist vlist hh vv,218,0x130e8,271
+2,30,31,,score,exitFrame,,,92,0x1338c,5

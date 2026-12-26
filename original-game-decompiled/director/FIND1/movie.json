@@ -1,0 +1,62 @@
+{
+ "movie": "FIND1",
+ "file": "FIND1.DIR",
+ "codec": "MV93",
+ "config": {
+  "length": 80,
+  "fileVersion": 1217,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 100,
+  "stageColor": 255,
+  "bitDepth": 8,
+  "directorVersion": 1217,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 1760,
+  "checksum": 1080116390
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 55,
+  "CAS*": 1,
+  "CASt": 79,
+  "CLUT": 2,
+  "Cinf": 1,
+  "FXmp": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 2,
+  "Lscr": 27,
+  "MCsL": 1,
+  "RIFX": 1,
+  "Sord": 1,
+  "THUM": 18,
+  "VWCF": 1,
+  "VWFI": 1,
+  "VWFM": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "VWtk": 1,
+  "imap": 1,
+  "mmap": 1,
+  "snd ": 2
+ },
+ "members": 79,
+ "scripts": 19,
+ "handlers": 19
+}

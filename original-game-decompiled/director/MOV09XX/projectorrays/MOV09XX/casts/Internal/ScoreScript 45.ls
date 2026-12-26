@@ -1,0 +1,9 @@
+on exitFrame
+  set the mouseDownScript to EMPTY
+  repeat while the soundBusy of 1
+    if the mouseDown then
+      sound stop 1
+    end if
+  end repeat
+  go(1)
+end

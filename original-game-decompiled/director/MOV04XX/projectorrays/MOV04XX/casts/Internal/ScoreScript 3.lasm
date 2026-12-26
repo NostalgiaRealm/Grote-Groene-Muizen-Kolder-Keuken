@@ -1,0 +1,45 @@
+on enterFrame
+  [  0] getglobal 82 ............................ <gPlayedList>
+  [  2] pusharglist 1 ........................... <gPlayedList>
+  [  4] extcall 68 .............................. <voidp(gPlayedList)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] nteq .................................... <voidp(gPlayedList) <> 1>
+  [  9] jmpifz [ 69] ............................ if voidp(gPlayedList) <> 1 then
+  [ 12] getglobal 82 ............................ <gPlayedList>
+  [ 14] getmovieprop 84 ......................... <the movieName>
+  [ 16] pusharglist 2 ........................... <gPlayedList, the movieName>
+  [ 18] extcall 83 .............................. <getProp(gPlayedList, the movieName)>
+  [ 20] pushzero ................................ <0>
+  [ 21] eq ...................................... <getProp(gPlayedList, the movieName) = 0>
+  [ 22] jmpifz [ 69] ............................ if getProp(gPlayedList, the movieName) = 0 then
+  [ 25] pushsymb 61 ............................. <#playFile>
+  [ 27] pushint8 1 .............................. <1>
+  [ 29] pushcons 0 .............................. <"sounds\\G4.aif">
+  [ 31] pusharglistnoret 3 ...................... <1, "sounds\\G4.aif">
+  [ 33] extcall 62 .............................. sound playFile 1, "sounds\\G4.aif"
+  [ 35] pushint8 1 .............................. <1>
+  [ 37] getobjprop 86 ........................... <the soundBusy of 1>
+  [ 39] jmpifz [ 59] ............................ repeat while the soundBusy of 1
+  [ 42] pusharglist 0 ........................... <>
+  [ 44] thebuiltin 3 ............................ <the mouseDown>
+  [ 46] jmpifz [ 57] ............................ if the mouseDown then
+  [ 49] pushsymb 63 ............................. <#stop>
+  [ 51] pushint8 1 .............................. <1>
+  [ 53] pusharglistnoret 2 ...................... <1>
+  [ 55] extcall 62 .............................. sound stop 1
+  [ 57] endrepeat [ 35]
+  [ 59] getglobal 82 ............................ <gPlayedList>
+  [ 61] getmovieprop 84 ......................... <the movieName>
+  [ 63] pushint8 1 .............................. <1>
+  [ 65] pusharglistnoret 3 ...................... <gPlayedList, the movieName, 1>
+  [ 67] extcall 85 .............................. setaProp(gPlayedList, the movieName, 1)
+  [ 69] ret
+end
+
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 1 ............................ <the frame>
+  [  4] pusharglistnoret 1 ...................... <the frame>
+  [  6] extcall 2 ............................... go(the frame)
+  [  8] ret
+end

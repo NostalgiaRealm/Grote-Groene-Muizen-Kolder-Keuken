@@ -1,0 +1,63 @@
+castLib,script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,16,,score,mouseUp,,,92,0x1f8d4,16
+1,2,19,,score,mouseUp,,,92,0x1f97c,16
+1,3,23,,score,mouseUp,,,92,0x1fa24,16
+1,4,54,,score,mouseUp,,,92,0x1e760,25
+1,5,55,,score,mouseUp,,,92,0x1e840,25
+1,6,57,,score,mouseUp,,,92,0x1e920,25
+1,7,58,,score,mouseUp,,,92,0x1ea00,25
+1,8,59,,score,mouseUp,,,92,0x1eae0,25
+1,9,60,,score,mouseUp,,,92,0x1ebc0,25
+1,10,62,,score,mouseUp,,,92,0x1eca0,25
+1,11,63,,score,mouseUp,,,92,0x1ed80,25
+1,12,101,,score,mouseUp,,,92,0x1ee62,25
+1,13,113,,score,mouseUp,,,92,0x1ef44,25
+1,14,115,,score,mouseUp,,,92,0x2034a,7
+1,15,117,,score,mouseUp,,,92,0x203fa,7
+1,16,118,,score,mouseUp,,,92,0x1f026,25
+1,17,119,,score,mouseUp,,,92,0x20584,7
+1,19,137,,score,mouseUp,,,92,0x1f28e,25
+1,20,144,,score,mouseUp,,,92,0x1f370,25
+1,21,145,,score,mouseUp,,,92,0x1f452,25
+1,22,146,,score,mouseUp,,,92,0x2095a,16
+1,23,147,,score,mouseUp,,,92,0x20a02,16
+1,24,148,,score,mouseUp,,,92,0x20aaa,16
+1,25,149,,score,exitFrame,,,92,0x20b52,7
+1,26,150,,score,exitFrame,,,92,0x1f534,9
+1,27,151,,movie,initialisesmacker,,s m smkmovie x r,92,0x1facc,218
+1,27,151,,movie,endsmacker,,smkmovie x r,364,0x1fbdc,163
+1,28,152,,score,exitFrame,,,92,0x21170,5
+1,29,154,,score,mouseUp,,,92,0x21226,7
+1,30,155,,score,exitFrame,,,92,0x1f5ee,28
+1,31,159,,movie,startMovie,,path,92,0x1ff9e,92
+1,31,159,,movie,stopMovie,,,202,0x2000c,23
+1,31,159,,movie,clear_most_globals,,localspritelist locallevel localplayedlist language,228,0x20026,37
+1,33,161,,score,exitFrame,,,92,0x20c1c,102
+1,34,163,,score,exitFrame,,nn,92,0x20634,108
+1,35,164,,score,exitFrame,,,92,0x21bc0,9
+1,36,167,,score,mouseUp,,,92,0x21c7c,14
+1,37,168,,score,mouseUp,,,92,0x1f6fa,7
+1,38,169,,score,exitFrame,,n x l,92,0x20f14,108
+1,39,171,,score,exitFrame,,,92,0x21fa4,9
+1,40,172,,score,mouseDown,,,92,0x2205e,7
+1,40,172,,score,mouseUp,,x mem gsaved,106,0x2206c,86
+1,41,173,,score,exitFrame,,,92,0x221c0,19
+1,42,175,loadgame?,,exitFrame,,nn,92,0x2229a,45
+1,43,176,selectagame,,exitFrame,,nn,92,0x223ae,45
+1,44,226,,,mouseUp,,,92,0x224c2,118
+1,45,52,,,mouseUp,,,92,0x22620,99
+1,46,99,,score,mouseUp,,,92,0x1f7aa,25
+1,47,174,,score,mouseUp,,,92,0x212d4,25
+1,48,177,loadgameE,,exitFrame,,nn,92,0x22916,45
+1,49,178,selectagameE,,exitFrame,,nn,92,0x22a2a,45
+1,50,185,,score,mouseUp,,,92,0x22b3e,7
+1,51,186,,score,mouseUp,,,92,0x22bee,14
+1,52,188,,score,mouseUp,,,92,0x213b6,25
+1,72,189,,score,exitFrame,,,92,0x21498,31
+2,1,1,,score,mouseUp,,,92,0x23218,25
+2,2,2,,score,exitFrame,,x numofmice i spr,92,0x23db8,230
+2,3,3,,score,exitFrame,,,92,0x23ff0,33
+2,22,25,,score,mouseUp,,,92,0x278fe,16
+2,24,27,,score,exitFrame,,,92,0x27a54,9
+2,25,28,,score,mouseUp,,,92,0x240ca,25
+2,26,32,,score,mouseUp,,,92,0x241ac,25

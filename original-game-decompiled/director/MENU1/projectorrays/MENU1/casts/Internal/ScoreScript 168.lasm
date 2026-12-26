@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"listnl">
+  [  2] pusharglistnoret 1 ...................... <"listnl">
+  [  4] extcall 3 ............................... go("listnl")
+  [  6] ret
+end

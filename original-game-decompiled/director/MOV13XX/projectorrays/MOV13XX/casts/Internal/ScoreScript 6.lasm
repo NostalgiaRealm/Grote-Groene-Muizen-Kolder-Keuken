@@ -1,0 +1,9 @@
+on enterFrame
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 38 .............................. hSetUp()
+  [  4] ret
+end
+
+on exitFrame
+  [  0] ret
+end

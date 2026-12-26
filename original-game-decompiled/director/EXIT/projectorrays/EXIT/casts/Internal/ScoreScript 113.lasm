@@ -1,0 +1,15 @@
+on exitFrame
+  [  0] pushcons 0 .............................. <EMPTY>
+  [  2] pushint8 5 .............................. <5>
+  [  4] set 0 ................................... set the timeoutScript to EMPTY
+  [  6] pushsymb 44 ............................. <#playFile>
+  [  8] pushint8 1 .............................. <1>
+  [ 10] pushcons 8 .............................. <"sounds\\solos\\">
+  [ 12] getglobal 1 ............................. <instrument>
+  [ 14] joinstr ................................. <"sounds\\solos\\" & instrument>
+  [ 15] pushcons 16 ............................. <".aif">
+  [ 17] joinstr ................................. <"sounds\\solos\\" & instrument & ".aif">
+  [ 18] pusharglistnoret 3 ...................... <1, "sounds\\solos\\" & instrument & ".aif">
+  [ 20] extcall 45 .............................. sound playFile 1, "sounds\\solos\\" & instrument & ".aif"
+  [ 22] ret
+end

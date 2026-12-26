@@ -1,0 +1,8 @@
+on exitFrame
+  [  0] pushzero ................................ <0>
+  [  1] setglobal 22 ............................ set gClick to 0
+  [  3] pushcons 0 .............................. <"eats">
+  [  5] pusharglistnoret 1 ...................... <"eats">
+  [  7] extcall 5 ............................... go("eats")
+  [  9] ret
+end
