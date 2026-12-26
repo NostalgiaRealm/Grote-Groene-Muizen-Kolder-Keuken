@@ -1,6 +1,6 @@
-// WINMM for the recompiled mTropolis player: waveOut (the title's only sound path: PCM pushed
-// in buffers), mmio file access, the multimedia clock, and honest "not present" answers for MCI
-// and MIDI, which the authored content never uses (original-game-decompiled/authored-content).
+// WINMM for the recompiled Director player and the Smacker Xtra: waveOut (the title's only sound path:
+// PCM pushed in buffers), mmio file access, the multimedia clock, and honest "not present" answers for
+// MCI and MIDI, which the scripts never use.
 
 export function installWinmm(m, host) {
   const { u8, u16, u32, i32, g32, gi32, g16, gi16, p32, p16 } = m;
@@ -99,6 +99,8 @@ export function installWinmm(m, host) {
     if (host.traceAudio) log(`waveOutWrite ${h.toString(16)} ${len} bytes (${ms.toFixed(1)} ms), queued ${d.queue.length}, ahead ${(d.queueEnd - now).toFixed(0)} ms`);
     return 0;
   });
+  /** Game time at which everything queued now has been played. */
+  host.waveEnd = () => { let t = host.nowMs(); for (const d of devices.values()) t = Math.max(t, d.queueEnd); return t; };
   const finish = (d, upTo) => {
     while (d.queue.length && d.queue[0].end <= upTo) {
       const b = d.queue.shift();

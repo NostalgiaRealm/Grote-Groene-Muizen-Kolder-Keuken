@@ -1,0 +1,20 @@
+address,category,comment
+1008:5a30,Bad Instruction,Unable to resolve constructor at 1008:5a30 (flow from 1008:5a2f)
+1008:5a1f,Bad Instruction,Could not follow disassembly flow into non-existing memory at 1008:78e8 (flow from 1008:5a1f)
+1008:6104,Bad Instruction,Unable to resolve constructor at 1008:6104
+1008:065f,Bad Instruction,Failed to disassemble at 1008:065f due to conflicting instruction at 1008:065e (flow from 1008:6123)
+1008:6127,Bad Instruction,Could not follow disassembly flow into non-existing memory at 3f2a:a87f (flow from 1008:6127)
+1008:10ff,Bad Instruction,Failed to disassemble at 1008:10ff due to conflicting instruction at 1008:1100 (flow from 1008:10fc)
+1008:4d00,Bad Instruction,Failed to disassemble at 1008:4d00 due to conflicting instruction at 1008:4d01
+1008:4fff,Bad Instruction,Failed to disassemble at 1008:4fff due to conflicting instruction at 1008:5000 (flow from 1008:4ffd)
+1008:4dff,Bad Instruction,Failed to disassemble at 1008:4dff due to conflicting instruction at 1008:4e01 (flow from 1008:4dfb)
+1008:6970,Bad Instruction,Failed to disassemble at 1008:6970 due to conflicting instruction at 1008:6973 (flow from 1008:696d)
+1008:34fe,Bad Instruction,Failed to disassemble at 1008:34fe due to conflicting instruction at 1008:3500 (flow from 1008:34fb)
+1008:05fc,Bad Instruction,Failed to disassemble at 1008:05fc due to conflicting instruction at 1008:0600 (flow from 1008:05f9)
+1008:534f,Bad Instruction,Failed to disassemble at 1008:534f due to conflicting instruction at 1008:5350 (flow from 1008:534e)
+1008:4949,Bad Instruction,Failed to disassemble at 1008:4949 due to conflicting instruction at 1008:494b (flow from 1008:4947)
+1008:39fe,Bad Instruction,Failed to disassemble at 1008:39fe due to conflicting instruction at 1008:3a00 (flow from 1008:39fd)
+1008:6302,Bad Instruction,Failed to disassemble at 1008:6302 due to conflicting instruction at 1008:6303 (flow from 1008:62ff)
+1008:635f,Bad Instruction,Failed to disassemble at 1008:635f due to conflicting instruction at 1008:6361 (flow from 1008:635c)
+10a0:160f,Bad Instruction,Failed to disassemble at 10a0:160f due to conflicting instruction at 10a0:1612 (flow from 10a0:160e)
+15b8:17ea,Bad Instruction,Failed to disassemble at 15b8:17ea due to conflicting data at 15b8:17ea (flow from 15b8:17e7)

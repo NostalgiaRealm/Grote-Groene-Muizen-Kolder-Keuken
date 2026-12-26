@@ -1,0 +1,16 @@
+
+/* ==== FUN_1530_0adc @ 1530:0adc ==== 
+ * signature: undefined __stdcall16far FUN_1530_0adc(void)
+ * body: 1530:0adc-1530:0b10
+ */
+
+void __stdcall16far FUN_1530_0adc(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  FUN_1260_036c(0x2f,0x109,0x9492,0x1608);
+  FUN_15a8_05aa(param_2,(int)param_1,(int)((ulong)param_1 >> 0x10),0x9493,0x1608,
+                *(undefined2 *)((int)*param_3 + 8));
+  return;
+}
+
+

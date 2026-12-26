@@ -781,13 +781,24 @@ export function installKernel32(m, host) {
     if (disp === 2 || disp === 5 || !st) vfs.create(path);
     f.st = vfs.stat(path);
     setErr(0);
-    return host.newHandle(f);
+    const h = host.newHandle(f);
+    if (host.traceFiles) host.log('open ' + path + ' -> ' + h);
+    if (host.onFileOpen) host.onFileOpen(path, h);
+    return h;
+  };
+  const closeFile = (h) => {
+    const f = handles.get(h);
+    if (f && f.type === 'file') {
+      if (f.dirty) vfs.flush(f.st);
+      if (host.traceFiles) host.log('close ' + f.path);
+      if (host.onFileClose) host.onFileClose(f.path, h);
+    }
+    handles.delete(h);
   };
   m.api(K + 'CreateFileA', 7, (pName, access, share, sec, disp) => {
     const path = full(m.cstr(pName));
     const h = openFile(path, access, disp);
-    if (host.traceFiles) host.log('CreateFile ' + path + ' disp ' + disp + ' -> ' + (h === INVALID_HANDLE ? 'not found' : h));
-    if (h !== INVALID_HANDLE && host.onFileOpen) host.onFileOpen(path);
+    if (host.traceFiles && h === INVALID_HANDLE) host.log('CreateFile ' + path + ' disp ' + disp + ' -> not found');
     return h;
   });
   const readAt = (f, buf, n) => {
@@ -851,9 +862,7 @@ export function installKernel32(m, host) {
   m.api(K + 'LockFile', 5, () => 1);
   m.api(K + 'UnlockFile', 5, () => 1);
   m.api(K + 'CloseHandle', 1, (h) => {
-    const f = handles.get(h);
-    if (f && f.type === 'file' && f.dirty) vfs.flush(f.st);
-    handles.delete(h);
+    closeFile(h);
     return 1;
   });
   m.api(K + 'DeleteFileA', 1, (p) => (vfs.remove(full(m.cstr(p))) ? 1 : (setErr(2), 0)));
@@ -935,7 +944,7 @@ export function installKernel32(m, host) {
   // 16-bit style file calls used by the plug-ins and OpenFile.
   m.api(K + '_lopen', 2, (p, mode) => openFile(full(m.cstr(p)), mode & 3 ? 0xC0000000 : 0x80000000, 3));
   m.api(K + '_lcreat', 2, (p) => openFile(full(m.cstr(p)), 0xC0000000, 2));
-  m.api(K + '_lclose', 1, (h) => { const f = handles.get(h); if (f && f.dirty) vfs.flush(f.st); handles.delete(h); return 0; });
+  m.api(K + '_lclose', 1, (h) => { closeFile(h); return 0; });
   const lread = (h, buf, n) => { const f = handles.get(h); return f ? readAt(f, buf, n) : -1; };
   const lwrite = (h, buf, n) => { const f = handles.get(h); return f ? writeAt(f, buf, n) : -1; };
   m.api(K + '_lread', 3, lread);
@@ -949,7 +958,8 @@ export function installKernel32(m, host) {
     if (style & 0x4000) return vfs.stat(path) ? 1 : (setErr(2), -1);          // OF_EXIST
     if (style & 0x0200) return vfs.remove(path) ? 1 : -1;                      // OF_DELETE
     const h = openFile(path, style & 3 ? 0xC0000000 : 0x80000000, style & 0x1000 ? 2 : 3);
-    return h === INVALID_HANDLE ? -1 : h;
+    if (h === INVALID_HANDLE) { if (host.traceFiles) host.log('OpenFile ' + path + ' -> not found'); return -1; }
+    return h;
   });
   m.api(K + 'WinExec', 2, (p) => { host.log('WinExec ' + m.cstr(p) + ' ignored'); return 2; });
 

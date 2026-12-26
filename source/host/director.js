@@ -20,6 +20,7 @@ export function installDirector(m, host) {
   };
   const director = {
     /** True while no Lingo handler runs and a movie is open: only then may the host run Lingo. */
+    ready: () => g32(PLAYER) !== 0,
     idle: () => g32(PLAYER) !== 0 && gi32(FRAME) < 0,
     /** Evaluates a Lingo expression; the result as text. Also allowed while a handler runs. */
     value: (text) => {

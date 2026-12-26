@@ -1,0 +1,31 @@
+
+/* ==== FUN_12e0_003a @ 12e0:003a ==== 
+ * signature: undefined __cdecl16far FUN_12e0_003a(void)
+ * body: 12e0:003a-12e0:012d
+ */
+
+void __cdecl16far FUN_12e0_003a(void)
+
+{
+  FUN_12e0_0000(0,0x8d0000);
+  FUN_12e0_0000(0,0x3f0000);
+  FUN_12e0_0000(0,0x400000);
+  FUN_12e0_0000(0,0x3b0000);
+  FUN_12e0_0000(0,0x430000);
+  FUN_12e0_0000(0xa9c,0x14f8,0xde);
+  FUN_12e0_0000(0xa7c,0x14f8,0xdf);
+  FUN_12e0_0000(0x982,0x14f8,0xe0);
+  FUN_12e0_0000(0x934,0x14f8,0x42);
+  FUN_12e0_0000(0x30a,0x14f8,0x2f);
+  FUN_12e0_0000(0x1ea,0x14f8,0x1a);
+  FUN_12e0_0000(0xce,0x1240,0x2b);
+  FUN_12e0_0000(0x16a,0x14f8,0xe1);
+  FUN_12e0_0000((undefined2 *)&DAT_1610_1af2,0x14f8,0xe2);
+  FUN_12e0_0000(0,0x14f8,0xe3);
+  FUN_12e0_0000(0xb16,0x14f8,0x16c);
+  FUN_12e0_0000(0x876,0x14f8,0x1aa);
+  FUN_12e0_0000(0xc90,0x14f8,0x23d);
+  return;
+}
+
+
