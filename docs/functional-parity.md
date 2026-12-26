@@ -14,7 +14,7 @@ Dates are 26 December 2026, build 1.0.0. Pictures, logs and result files of the 
 | New-player save, sounds, prizes and locks | `tools/behavior-cases.mjs` in both programs | the same in all four lists |
 | Corrected defects | `tools/check-fixes.mjs` and `tools/check-rules.mjs` | 83 corrections apply; 57 rule cases pass |
 | Controller only, launch to relaunch | `tools/check-controls.mjs pad` (simulated controller) | 14 of 14 in all three browsers |
-| Settings, F9, skipping | `tools/check-controls.mjs settings`, `overlay`, `overlay2` | 11 of 11 in all three browsers; 9 and 15 in Chromium |
+| Settings, F9, skipping | `tools/check-controls.mjs settings`, `overlay`, `overlay2` | 11 of 11, 9 of 9 and 15 of 15 in all three browsers |
 | Sound | `tools/check-sound.mjs` with a recording, compared by `tools/check-sound.py` | the lines of games 7 and 14 come once, at the level of the file, and go on at the right place after a pause, in all three browsers |
 | Android Chrome 124, Android 15 emulator | `tools/check-android.mjs`: game 1 won upright, the phone turned during play, the mouse found and the game saved sideways, the page reloaded | passed |
 | Slow phone | `tools/measure.mjs`: 800×360, pixel ratio 2, page slowed 8 times | 60 pictures a second in the film, kitchen, game 15 and a room; memory flat over five rounds |
@@ -103,4 +103,8 @@ There is no earlier release, so `tools/check-upgrade.mjs` presents the same buil
 - Every 206 carried exactly the asked range; no failed request; no disc archive was downloaded again as a whole (unchanged ones answered 304).
 - `MOV07XX.DIR` with new validators and the same bytes was read again in three exact ranges and played.
 
-<!-- live -->
+## Your own copy
+
+A fresh clone was built with `npm ci`, `npm run recompile` and `npm run build`. Its `dist/` was byte for byte the release build. Served from another origin by Python's plain web server, which has no byte ranges and no isolation headers, it passed the whole play-through (13 of 13) in Chromium.
+
+

@@ -15,5 +15,5 @@ Objective: the complete port described in [request.txt](request.txt), set as the
 - [x] Windows (Wine), Linux, macOS packages
 - [x] Request limits, upgrade, gzip/range/404/416, heap, slow Android
 - [ ] Website, Ready to Play card, GitHub and GitLab releases, verified signed out
-- [ ] Clean-checkout build and separate-origin hosting
+- [x] Clean-checkout build and separate-origin hosting
 - [ ] Tools archived, AGENTS.md and README.md current

@@ -51,4 +51,4 @@ electron-builder's `afterPack` step compares every packaged game file with `dist
 
 The desktop check must run on a virtual X display. It drops the Wayland variables, because Electron otherwise opens on the desktop of the person at the computer.
 
-<!-- release -->
+
