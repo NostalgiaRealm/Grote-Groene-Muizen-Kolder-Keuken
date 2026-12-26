@@ -81,6 +81,10 @@ Only the Dutch release is known. A search on 26 December 2026 under Pixel Magic,
 
 The original shows whole Director frames and the port shows exactly those. Nothing is drawn between two steps, so the check for flicker halfway a step does not apply. The page draws at the speed of the display (60 per second measured); game 18 moves at a fixed 30 steps a second whatever the display does.
 
+## Picture size in GetDIBits
+
+`GetDIBits` in `source/host/gdi32.js` replaced the width and height the program asks for by those of the bitmap. In Kloontje's Cé Dé-Rom this showed a row of leftover memory. Corrected here too. In the 103 compared screens this game only asks for the full size of the bitmap; the new pictures are byte for byte the earlier ones, and `screens.mjs` reports 0 problems. The other parts of the game were not checked for other sizes.
+
 ## Request limits
 
 `tools/check-rate-limit.mjs` puts a refusing server in front of the local one. A cold start to the kitchen takes 23 requests (16.3 MB without gzip), opening game 7 six more, returning none.
@@ -91,6 +95,9 @@ The original shows whole Director frames and the port shows exactly those. Nothi
 | 12 per 10 s, 429 without `Retry-After` | 4 | 13 of 13 |
 | 12 per 10 s, 503 | 4 | 13 of 13 |
 | everything refused until the player presses retry | all | 14 of 14: the page names the file and offers the button |
+| every fifth range answer ends halfway (`--limit 0 --short 5`) | 4 cut short | 12 of 12; 1.0.0 stops at the first |
+
+The last row covers a defect of 1.0.0: Chromium joins a cached piece of a file with a piece from the network into one 206. When the host refuses the second piece, the answer has the right `Content-Range` and too few bytes. The page then said "MENU1.DIR could not be loaded (HTTP 206)" and left it to the player to try again. It now counts as a refusal and is asked for again after the usual wait. All rows were repeated in Chromium with this correction on 26 December 2026. The cut-short answers are simulated by the check; the joining by Chromium itself was seen in the port of Kloontje's Cé Dé-Rom, not here.
 
 In every run the game went on, saved, and each of its cached pieces had the SHA-256 of the release file.
 

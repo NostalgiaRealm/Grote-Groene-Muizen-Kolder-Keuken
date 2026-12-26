@@ -1,5 +1,10 @@
 # Changelog
 
+## Not released yet
+
+- Fixed: on a host that limits requests, a file piece that arrived incomplete stopped loading at once with "could not be loaded (HTTP 206)". The game now waits and asks again by itself.
+- Fixed: `GetDIBits` replaced the picture size the program asks for by that of the bitmap. No visible effect was found in this game.
+
 ## 1.0.0 (26 December 2026)
 
 First release. Grote Groene Muizen – Kolder Keuken (1997) runs in desktop and mobile browsers and as an app for Windows, Linux and macOS.
