@@ -16,11 +16,11 @@ Var pid
     !insertmacro _CHECK_APP_RUNNING
   ${Else}
     ; Check for the executable itself and let the user close it safely.
-    rck1CheckProcess:
+    ggmkkCheckProcess:
       ${nsProcess::FindProcess} "${APP_EXECUTABLE_FILENAME}" $R0
       ${nsProcess::Unload}
       ${If} $R0 == 0
-        MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "$(appCannotBeClosed)" /SD IDCANCEL IDRETRY rck1CheckProcess
+        MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "$(appCannotBeClosed)" /SD IDCANCEL IDRETRY ggmkkCheckProcess
         SetErrorLevel 2
         Quit
       ${EndIf}

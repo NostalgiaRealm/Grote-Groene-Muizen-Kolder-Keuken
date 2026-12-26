@@ -773,7 +773,7 @@ export function installKernel32(m, host) {
   const openFile = (path, access, disp) => {
     const write = (access & 0x40000000) !== 0;
     const st = vfs.stat(path);
-    if (!st && (disp === 3 || disp === 5)) { setErr(2); return INVALID_HANDLE; }
+    if (!st && (disp === 3 || disp === 5)) { if (host.onFileMissing) host.onFileMissing(path); setErr(2); return INVALID_HANDLE; }
     if (st && st.dir) { setErr(5); return INVALID_HANDLE; }
     if (st && disp === 1) { setErr(80); return INVALID_HANDLE; }
     if (write && st && st.readOnly) { setErr(5); return INVALID_HANDLE; }

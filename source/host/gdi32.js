@@ -565,7 +565,7 @@ export function installGdi32(m, host) {
     const t = metrics(dc);
     u8.fill(0, p, p + 56);
     p32(p, t.height); p32(p + 4, t.ascent); p32(p + 8, t.descent);
-    p32(p + 12, t.internalLeading); p32(p + 16, 0);
+    p32(p + 12, t.internalLeading); p32(p + 16, t.externalLeading || 0);
     p32(p + 20, t.aveWidth); p32(p + 24, t.maxWidth); p32(p + 28, f.weight);
     p32(p + 36, 96); p32(p + 40, 96);
     u8[p + 44] = 0x20; u8[p + 45] = 0xFF; u8[p + 46] = 0x1F; u8[p + 47] = 0x20;
@@ -1129,12 +1129,12 @@ export function installGdi32(m, host) {
     const s = { kind: 'print', w, h, bpp: 32, stride: w * 4, data: new Uint8Array(w * h * 4).fill(255), topDown: true, colors: null, cver: 1 };
     return newDC(s, { printer: true });
   };
-  m.api(G + 'StartDocA', 2, (hdc, pDoc) => { const dc = DC(hdc); if (!dc) return -1; dc.docName = g32(pDoc + 4) ? m.cstr(g32(pDoc + 4)) : 'RCK1'; dc.pages = 0; return 1; });
+  m.api(G + 'StartDocA', 2, (hdc, pDoc) => { const dc = DC(hdc); if (!dc) return -1; dc.docName = g32(pDoc + 4) ? m.cstr(g32(pDoc + 4)) : 'Kolder Keuken'; dc.pages = 0; return 1; });
   m.api(G + 'StartPage', 1, (hdc) => { const dc = DC(hdc); if (!dc) return 0; if (dc.surface.kind === 'print') dc.surface.data.fill(255); return 1; });
   m.api(G + 'EndPage', 1, (hdc) => {
     const dc = DC(hdc);
     if (!dc) return 0;
-    if (dc.surface.kind === 'print') { dc.pages = (dc.pages || 0) + 1; host.printPage(dc.surface, dc.docName || 'RCK1', dc.pages); }
+    if (dc.surface.kind === 'print') { dc.pages = (dc.pages || 0) + 1; host.printPage(dc.surface, dc.docName || 'Kolder Keuken', dc.pages); }
     return 1;
   });
   m.api(G + 'EndDoc', 1, () => 1);

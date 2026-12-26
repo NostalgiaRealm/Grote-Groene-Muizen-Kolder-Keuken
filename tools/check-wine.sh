@@ -8,8 +8,8 @@
 set -euo pipefail
 rel=$(realpath "$1"); out=$(realpath -m "$2"); ver=${3:-$(node -p "require('./package.json').version")}
 mkdir -p "$out"
-setup="$rel/RedCat-Kleuter-In-de-Supermarkt-$ver-win-x64.exe"
-zip="$rel/RedCat-Kleuter-In-de-Supermarkt-$ver-win-x64.zip"
+setup="$rel/Grote-Groene-Muizen-Kolder-Keuken-$ver-win-x64.exe"
+zip="$rel/Grote-Groene-Muizen-Kolder-Keuken-$ver-win-x64.zip"
 disp=:91
 # Inside a distrobox, `wine` on PATH is a wrapper that drops the caller's environment, so a
 # WINEPREFIX set here would be ignored and Rick's own ~/.wine and desktop used. Every Wine call,
@@ -64,7 +64,7 @@ fresh "$p1"
 t=$(date +%s); W "$p1" wine "$setup" /S >"$out/setup.stdout" 2>&1 || true
 W "$p1" wineserver -w 2>/dev/null || true
 log "installer finished in $(( $(date +%s) - t )) s"
-inst=$(find "$p1/drive_c" -iname 'RedCatSupermarkt.exe' -path '*Programs*' | head -1)
+inst=$(find "$p1/drive_c" -iname 'KolderKeuken.exe' -path '*Programs*' | head -1)
 log "installed: ${inst:-NOT FOUND}"
 if [ -n "$inst" ]; then
   run_case setup-cold "$p1" "$inst"; stop_prefix "$p1"
@@ -77,11 +77,11 @@ fi
 p2="$out/prefix-zip"; rm -rf "$p2" "$out/portable"; mkdir -p "$out/portable"
 (cd "$out/portable" && unzip -q "$zip")
 fresh "$p2"
-run_case zip-cold "$p2" "$out/portable/RedCatSupermarkt.exe"; stop_prefix "$p2"
-play_case zip-play "$p2" "$out/portable/RedCatSupermarkt.exe" play; stop_prefix "$p2"
-run_case zip-restart "$p2" "$out/portable/RedCatSupermarkt.exe"; stop_prefix "$p2"
-play_case zip-verify "$p2" "$out/portable/RedCatSupermarkt.exe" verify; stop_prefix "$p2"
-log "profiles: $(find "$p1/drive_c/users" "$p2/drive_c/users" -maxdepth 4 -type d -name "RedCat Kleuter - In de Supermarkt" 2>/dev/null | tr '\n' ' ')"
+run_case zip-cold "$p2" "$out/portable/KolderKeuken.exe"; stop_prefix "$p2"
+play_case zip-play "$p2" "$out/portable/KolderKeuken.exe" play; stop_prefix "$p2"
+run_case zip-restart "$p2" "$out/portable/KolderKeuken.exe"; stop_prefix "$p2"
+play_case zip-verify "$p2" "$out/portable/KolderKeuken.exe" verify; stop_prefix "$p2"
+log "profiles: $(find "$p1/drive_c/users" "$p2/drive_c/users" -maxdepth 4 -type d -name "Grote Groene Muizen - Kolder Keuken" 2>/dev/null | tr '\n' ' ')"
 guard
 log "~/.wine untouched (system.reg mtime $home_reg)"
 log "done: screenshots in $out"

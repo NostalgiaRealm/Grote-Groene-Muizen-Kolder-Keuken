@@ -20,7 +20,7 @@ for (const [dir, arch] of [['mac', 'x64'], ['mac-arm64', 'arm64']]) {
   if (!fs.existsSync(d)) continue;
   const app = fs.readdirSync(d).find((f) => f.endsWith('.app'));
   if (!app) throw new Error(`no .app in ${d}`);
-  const zip = path.join(out, `RedCat-Kleuter-In-de-Supermarkt-${version}-mac-${arch}.zip`);
+  const zip = path.join(out, `Grote-Groene-Muizen-Kolder-Keuken-${version}-mac-${arch}.zip`);
   fs.rmSync(zip, { force: true });
   fs.rmSync(zip + '.blockmap', { force: true });
   execFileSync('zip', ['-qry9', zip, app], { cwd: d, stdio: 'inherit' });

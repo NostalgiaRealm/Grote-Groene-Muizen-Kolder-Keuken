@@ -930,6 +930,7 @@ export function installUser32(m, host) {
     p32(p + 20, q.x === undefined ? cursorX : q.x); p32(p + 24, q.y === undefined ? cursorY : q.y);
   };
   const pendingChars = new Map();
+  let typed = null;                                    // the last key with the character the player's keyboard makes of it
   /** Returns 1 when a message was written, 0 when none matches, -1 for WM_QUIT (also written). */
   const fetch = (p, hwndFilter, lo, hi, remove) => {
     pumpInput();
@@ -945,7 +946,7 @@ export function installUser32(m, host) {
           const w = W(q.hwnd);
           if (w && !captureWin) send(q.hwnd, WM.SETCURSOR, q.hwnd, ((q.msg & 0xFFFF) << 16) | 1);
         }
-        if (q.ch) pendingChars.set(p, q);
+        if (q.ch) { pendingChars.set(p, q); typed = { vk: q.wp, ch: q.ch }; }
         lastMsg = { time: q.time === undefined ? host.nowMs() >>> 0 : q.time, x: q.x === undefined ? cursorX : q.x, y: q.y === undefined ? cursorY : q.y };
       }
       writeMsg(p, q);
@@ -1027,7 +1028,9 @@ export function installUser32(m, host) {
   m.api(U + 'ToAscii', 5, (vk, scan, pState, pChar) => {
     let c = 0;
     const shift = (u8[pState + 0x10] & 0x80) !== 0;
-    if (vk >= 0x41 && vk <= 0x5A) c = shift !== ((u8[pState + 0x14] & 1) !== 0) ? vk : vk + 32;
+    // Director builds the text of a field from this, so the character comes from the real keyboard layout
+    if (typed && typed.vk === (vk & 0xFF)) c = typed.ch;
+    else if (vk >= 0x41 && vk <= 0x5A) c = shift !== ((u8[pState + 0x14] & 1) !== 0) ? vk : vk + 32;
     else if (vk >= 0x30 && vk <= 0x39 && !shift) c = vk;
     else if (vk === 0x20 || vk === 0x0D || vk === 0x1B || vk === 0x08 || vk === 0x09) c = vk;
     if (!c) return 0;

@@ -29,7 +29,7 @@ export async function verifyDesktopPackage(resources) {
   const want = (await files(source).catch(() => null)) ?? names;
   assert.deepEqual(names, want, 'packaged game must contain exactly the built files');
   const data = names.filter((n) => n.startsWith('disc/'));
-  assert.ok(data.some((n) => /^disc\/RCKSETUP\/LOCAL\/MAIN\.DXR$/i.test(n)), 'the packaged game has no disc/RCKSETUP/LOCAL/MAIN.DXR');
+  assert.ok(data.some((n) => /^disc\/FILES\/MENU1\.DIR$/i.test(n)), 'the packaged game has no disc/FILES/MENU1.DIR');
   for (const n of data) assert.ok(lstatSync(path.join(dest, n)).isFile(), `${n} must be a regular file`);
   const tree = createHash('sha256');
   for (const n of names) {

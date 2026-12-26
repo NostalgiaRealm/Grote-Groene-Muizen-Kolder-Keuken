@@ -3,7 +3,7 @@
 //   play:   Play, E skips the logo film and the intro, the menu's first line, GM05 from the shelf,
 //           one GM05 line heard (DirectSound buffers on the page), a settings change (volume 70 %),
 //           then the window closes (a normal exit of the app)
-//   verify: after a relaunch: cross-origin isolation and the kept setting (rck1.ui)
+//   verify: after a relaunch: cross-origin isolation and the kept setting (ggmkk.ui)
 //   node tools/check-wine-play.mjs PORT play|verify OUT_PNG
 // Adapted from the Maisy's Playhouse port.
 import { createRequire } from 'node:module';
@@ -23,12 +23,12 @@ let page;
 let seen = [];
 for (let i = 0; i < 150 && !page; i++) {
   seen = browser.contexts().flatMap((c) => c.pages()).map((p) => p.url());
-  page = browser.contexts().flatMap((c) => c.pages()).find((p) => p.url().startsWith('rck1://'));
+  page = browser.contexts().flatMap((c) => c.pages()).find((p) => p.url().startsWith('ggmkk://'));
   if (!page) { await sleep(1000); if (i % 20 === 19) { await browser.close().catch(() => {}); browser = await chromium.connectOverCDP(`http://127.0.0.1:${port}`).catch(() => browser); } }
 }
 if (!page) { console.log('wine-play: no game page; pages seen:', JSON.stringify(seen)); process.exit(1); }
 await page.waitForFunction(() => !document.getElementById('play').disabled, null, { timeout: 120000 });
-const store = () => page.evaluate(() => ({ isolated: self.crossOriginIsolated, release: [...document.scripts].map((s) => s.getAttribute('src')).find((s) => /main\.js$/.test(s || '')), ui: localStorage.getItem('rck1.ui') }));
+const store = () => page.evaluate(() => ({ isolated: self.crossOriginIsolated, release: [...document.scripts].map((s) => s.getAttribute('src')).find((s) => /main\.js$/.test(s || '')), ui: localStorage.getItem('ggmkk.ui') }));
 if (mode === 'verify') {
   const s = await store();
   const vol = s.ui ? JSON.parse(s.ui).volume : null;
@@ -62,7 +62,7 @@ try {
   const sound = await page.evaluate(() => window.__game.memory().pageAudio);
   // a settings change through the panel, kept in the profile
   await page.evaluate(() => { const v = document.getElementById('s-vol'); v.value = '70'; v.dispatchEvent(new Event('input', { bubbles: true })); v.dispatchEvent(new Event('change', { bubbles: true })); });
-  const ui = await page.evaluate(() => localStorage.getItem('rck1.ui'));
+  const ui = await page.evaluate(() => localStorage.getItem('ggmkk.ui'));
   console.log('wine-play play:', JSON.stringify({ movie: s.movie, frame: s.frame, talk: s.talk, audio: s.audio, pageAudio: sound, ui }));
   await sleep(2000);
   await page.evaluate(() => window.close()).catch(() => {});

@@ -1,12 +1,12 @@
 {
   "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
-  "appId": "com.nostalgiarealm.redcatsupermarkt.port",
-  "productName": "RedCat Kleuter - In de Supermarkt",
+  "appId": "com.nostalgiarealm.kolderkeuken.port",
+  "productName": "Grote Groene Muizen - Kolder Keuken",
   "directories": {
     "output": "release",
     "buildResources": "desktop"
   },
-  "artifactName": "RedCat-Kleuter-In-de-Supermarkt-${version}-${os}-${arch}.${ext}",
+  "artifactName": "Grote-Groene-Muizen-Kolder-Keuken-${version}-${os}-${arch}.${ext}",
   "asar": true,
   "npmRebuild": false,
   "afterPack": "tools/verify-desktop-package.mjs",
@@ -26,7 +26,7 @@
     }
   ],
   "linux": {
-    "executableName": "redcatsupermarkt",
+    "executableName": "kolderkeuken",
     "target": [
       "AppImage",
       "tar.gz"
@@ -45,7 +45,7 @@
       "zip"
     ],
     "icon": "desktop/icons/icon.png",
-    "executableName": "RedCatSupermarkt"
+    "executableName": "KolderKeuken"
   },
   "nsis": {
     "oneClick": false,

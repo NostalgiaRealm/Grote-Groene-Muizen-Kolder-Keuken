@@ -93,7 +93,7 @@ const nextEventTime = () => (scriptPos < script.length ? script[scriptPos].t : I
 const text = {
   metrics: (f) => { const h = f.height || 16; const cell = f.cell ? h : Math.round(h * 1.15); return { height: cell, ascent: Math.round(cell * 0.8), descent: cell - Math.round(cell * 0.8), internalLeading: cell - h > 0 ? cell - h : 0, aveWidth: Math.round(h * 0.5), maxWidth: h }; },
   width: (f, s) => s.length * Math.round((f.height || 16) * 0.5),
-  raster: (f, s) => {
+  raster: (f, s) => { if (process.env.FONTS) console.log('RASTER', JSON.stringify(s), JSON.stringify({ ...f, h: 0 }));
     const m2 = text.metrics(f); const cw = Math.round((f.height || 16) * 0.5); const w = Math.max(1, s.length * cw);
     const alpha = new Uint8Array(w * m2.height);
     for (let k = 0; k < s.length; k++) if (s[k] !== ' ') for (let y = 2; y < m2.height - 2; y++) for (let x = 1; x < cw - 1; x++) if (((x + y + s.charCodeAt(k)) % 3) === 0) alpha[y * w + k * cw + x] = 255;

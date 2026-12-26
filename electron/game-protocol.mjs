@@ -1,4 +1,4 @@
-// Serves the browser export from disk at rck1://game/ with the same headers as the website:
+// Serves the browser export from disk at ggmkk://game/ with the same headers as the website:
 // cross-origin isolation (the game thread needs SharedArrayBuffer), byte ranges for the disc files.
 import { createReadStream } from 'node:fs';
 import { realpath, stat } from 'node:fs/promises';
@@ -77,7 +77,7 @@ export async function assertGameRuntime({ root }) {
     const v = /src="(v\/[^/"]+)\/src\/web\/main\.js"/.exec(html);
     if (!v) missing.push('index.html: versioned script');
     else {
-      for (const name of ['src/web/main.js', 'src/web/worker.js', 'game/rck1.wasm', 'game/files.json']) need.push(v[1] + '/' + name);
+      for (const name of ['src/web/main.js', 'src/web/worker.js', 'game/ggmkk.wasm', 'game/files.json']) need.push(v[1] + '/' + name);
       // the data files this build reads are named in its files.json
       const m = JSON.parse(await readFile(path.join(root, v[1], 'game/files.json'), 'utf8'));
       for (const f of m.files) { if (f.url) need.push(decodeURIComponent(f.url)); }

@@ -2,7 +2,7 @@
 // Checks a served copy of dist/ over HTTP: the page and its isolation headers, every script and
 // game file of the build with its size (and bytes, for the scripts and the game module), byte
 // ranges on the disc files, and the size of every file the manifest names.
-//   node tools/site-check.mjs [--url https://games.nostalgiarealm.com/redcatsupermarkt/] [--local dist]
+//   node tools/site-check.mjs [--url https://games.nostalgiarealm.com/kolderkeuken/] [--local dist]
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const opt = (name, def) => { const k = process.argv.indexOf('--' + name); return k < 0 ? def : process.argv[k + 1]; };
-const base = new URL(opt('url', 'https://games.nostalgiarealm.com/redcatsupermarkt/'));
+const base = new URL(opt('url', 'https://games.nostalgiarealm.com/kolderkeuken/'));
 const local = path.resolve(ROOT, opt('local', 'dist'));
 let fails = 0, checks = 0;
 const ok = (cond, what) => { checks++; if (!cond) { fails++; console.log('FAIL', what); } };
@@ -49,7 +49,7 @@ for (let k = 0; k < list.length; k += 16) {
     n++;
   }));
 }
-for (const u of list.filter(([u]) => /\.(dxr|avi)$/i.test(u)).slice(0, 4).map(([u]) => u)) {
+for (const u of list.filter(([u]) => /\.(dir|smk)$/i.test(u)).slice(0, 4).map(([u]) => u)) {
   const r = await fetch(new URL(u, base), { headers: { Range: 'bytes=100-199' } });
   const b = Buffer.from(await r.arrayBuffer());
   const want = fs.readFileSync(path.join(local, decodeURIComponent(u))).subarray(100, 200);

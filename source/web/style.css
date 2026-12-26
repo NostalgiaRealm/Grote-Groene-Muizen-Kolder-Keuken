@@ -58,8 +58,10 @@ button.primary:disabled { opacity: .5; cursor: default; }
 #screen:focus-visible { outline: none; }
 
 /* shown while a spoken line or film can be skipped */
-#b-skip { position: absolute; left: max(12px, env(safe-area-inset-left)); bottom: max(12px, env(safe-area-inset-bottom)); white-space: nowrap; z-index: 5; min-height: 44px; padding: 8px 16px; font: 600 16px system-ui, sans-serif; color: #fff; background: rgba(13, 42, 28, .85); border: 2px solid rgba(255, 255, 255, .6); border-radius: 22px; cursor: pointer; touch-action: none; }
-#b-skip:hover { background: rgba(45, 110, 60, .95); }
+#b-back { position: absolute; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); }
+#b-skip { position: absolute; left: max(12px, env(safe-area-inset-left)); bottom: max(12px, env(safe-area-inset-bottom)); }
+#b-skip, #b-back { white-space: nowrap; z-index: 5; min-height: 44px; padding: 8px 16px; font: 600 16px system-ui, sans-serif; color: #fff; background: rgba(13, 42, 28, .85); border: 2px solid rgba(255, 255, 255, .6); border-radius: 22px; cursor: pointer; touch-action: none; }
+#b-skip:hover, #b-back:hover { background: rgba(45, 110, 60, .95); }
 
 /* the digit pad of game 4 and the name keyboard (touch and controller) */
 .keys { position: absolute; z-index: 6; display: grid; gap: 5px; padding: 6px; background: rgba(13, 42, 28, .85); border-radius: 12px; touch-action: none; }

@@ -315,7 +315,7 @@ function pollGamepad(t) {
     pushInput(1, pointerPos.x, pointerPos.y);
     pushInput(2, pointerPos.x, pointerPos.y, 0);
   }, () => { if (pad.held) { pad.held = false; pushInput(3, pointerPos.x, pointerPos.y, 0); } });
-  edge(1, () => { if (panelOpen()) closePanels(); else if (userPaused) togglePause(); else if (keys && keys.id === 'keyboard') typeKey(8, 8); else if (free) padClick(DOOR); });
+  edge(1, () => { if (panelOpen()) closePanels(); else if (userPaused) togglePause(); else if (keys && keys.id === 'keyboard') typeKey(8, 8); else if (free && saveList()) listBack(); else if (free) padClick(DOOR); });
   edge(2, () => { if (free) skipPress(); });
   edge(3, () => { if (free) padClick(BASKET); });
   edge(9, () => {                                      // Start: pause with the settings; again: go on
@@ -349,6 +349,9 @@ async function jump(dx, dy) {
 }
 
 // --- on-screen keys: the digits of game 4 and the name of a saved game ---------------------
+const saveList = () => running && Atomics.load(ctrl, CTRL.NAME) === 2;
+/** Back from the list of saved games to its question: the original's list has no way out. */
+const listBack = () => { if (saveList()) askWorker('run', 'go to frame "loadnl"'); };
 const nameEntry = () => running && Atomics.load(ctrl, CTRL.NAME) === 1;
 function buildKeys() {
   const add = (box, label, press, cls) => {
@@ -364,9 +367,19 @@ function buildKeys() {
   };
   for (let d = 1; d <= 9; d++) add($('digits'), String(d), () => typeKey(0x30 + d, 0x30 + d)).setAttribute('aria-label', String(d));
   const kb = $('keyboard');
-  for (const c of '1234567890qwertyuiopasdfghjkl-zxcvbnm') add(kb, c, () => typeKey(/[a-z]/.test(c) ? c.toUpperCase().charCodeAt(0) : c === '-' ? 0xBD : c.charCodeAt(0), c.charCodeAt(0)));
+  // capitals: the shift key counts for one letter
+  const letters = [];
+  let upper = false;
+  const shift = (on) => { upper = on; shiftKey.setAttribute('aria-pressed', String(on)); for (const b of letters) b.textContent = on ? b.textContent.toUpperCase() : b.textContent.toLowerCase(); };
+  let shiftKey;
+  for (const c of '1234567890qwertyuiopasdfghjkl-⇧zxcvbnm') {
+    if (c === '⇧') { shiftKey = add(kb, c, () => shift(!upper)); shiftKey.setAttribute('aria-label', 'Shift'); continue; }
+    const letter = /[a-z]/.test(c);
+    const b = add(kb, c, () => { typeKey(letter ? c.toUpperCase().charCodeAt(0) : c === '-' ? 0xBD : c.charCodeAt(0), (letter && upper ? c.toUpperCase() : c).charCodeAt(0)); if (upper && letter) shift(false); });
+    if (letter) letters.push(b);
+  }
   add(kb, '⌫', () => typeKey(8, 8), 'wide').setAttribute('aria-label', 'Backspace');
-  add(kb, ' ', () => typeKey(0x20, 0x20), 'space');
+  add(kb, ' ', () => typeKey(0x20, 0x20), 'space').dataset.t = 'kbSpace';
   add(kb, 'OK', () => typeKey(13, 13), 'wide');
 }
 const openKeys = () => (!$('digits').hidden ? $('digits') : !$('keyboard').hidden ? $('keyboard') : null);
@@ -406,6 +419,7 @@ function updateOverlays(t) {
   const talk = !paused && Atomics.load(ctrl, CTRL.SKIP) === 0 && (Atomics.load(ctrl, CTRL.TALK) === 1 || Atomics.load(ctrl, CTRL.FILM) === 1);
   talkShown = !paused && Atomics.load(ctrl, CTRL.TALK) === 1;
   const keysWanted = lastInput === 'touch' || lastInput === 'pad';
+  show($('b-back'), saveList());
   let moved = show(skipBtn, talk && ui.skipButton);
   moved = show($('digits'), keysWanted && currentMovie === 'MOV04XX') || moved;
   if (show($('keyboard'), keysWanted && nameEntry())) moved = true;
@@ -563,10 +577,16 @@ function skipPress() {
   if (!running || paused) return false;
   if (Atomics.load(ctrl, CTRL.FILM) === 1) {
     if (!filmPress) {
-      const { x, y } = pointerPos;
-      pushInput(1, x, y);
-      pushInput(2, x, y, 0);
-      filmPress = setTimeout(() => { filmPress = 0; pushInput(3, x, y, 0); }, 80);
+      // the film looks at the button only now and then: press again while the same film is still playing
+      const { x, y } = pointerPos, film = films.length;
+      let left = 5;
+      const press = () => {
+        if (!left-- || films.length !== film || !running || paused || Atomics.load(ctrl, CTRL.FILM) !== 1) { filmPress = 0; return; }
+        pushInput(1, x, y);
+        pushInput(2, x, y, 0);
+        filmPress = setTimeout(() => { pushInput(3, x, y, 0); filmPress = setTimeout(press, 350); }, 90);
+      };
+      press();
     }
     return true;
   }
@@ -607,6 +627,7 @@ function togglePause() {
   if (paused) $('paused').hidden = false; else setPaused(true);
   $('resume').focus({ preventScroll: true });
 }
+$('b-back').addEventListener('click', () => { listBack(); canvas.focus({ preventScroll: true }); });
 $('b-pause').addEventListener('click', () => togglePause());
 
 const MB_BUTTONS = [[['OK', 1]], [['OK', 1], ['Cancel', 2]], [['Abort', 3], ['Retry', 4], ['Ignore', 5]], [['Yes', 6], ['No', 7], ['Cancel', 2]], [['Yes', 6], ['No', 7]], [['Retry', 4], ['Cancel', 2]]];
@@ -687,6 +708,7 @@ function onWorkerMessage(e) {
     case 'net': showNet(msg); break;
     case 'blocks': if (blocksWanted) { blocksWanted(msg.r); blocksWanted = null; } break;
     case 'movie': currentMovie = msg.name; break;
+    case 'missing': { const h = T.helpTexts[/ORG(\d+)\.AIF$/i.exec(msg.name)?.[1]]; if (h) note(h, 7000); break; }
     case 'film': currentFilm = msg.name; films.push(msg.name); break;
     case 'line': spokenLines.push(msg.file); if (spokenLines.length > 200) spokenLines.shift(); break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;

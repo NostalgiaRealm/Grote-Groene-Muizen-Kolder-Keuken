@@ -1,6 +1,6 @@
-// Desktop wrapper: the same browser export, served from disk at rck1://game/ in Electron's
+// Desktop wrapper: the same browser export, served from disk at ggmkk://game/ in Electron's
 // Chromium. The game saves nothing; the page's display and sound settings live in the profile
-// directory (localStorage rck1.ui). Adapted from the Maisy's Playhouse port.
+// directory (localStorage ggmkk.ui). Adapted from the Maisy's Playhouse port.
 import { app, BrowserWindow, Menu, dialog, protocol, session } from 'electron';
 import { createWriteStream, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,7 +11,7 @@ import { APP_NAME, GAME_SCHEME, RENDERER_PREFERENCES, gamePaths, isGameNavigatio
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true } }]);
 app.setName(APP_NAME);
 try {
-  const profile = userDataPath(app.getPath('appData'), process.env.REDCAT_USER_DATA);
+  const profile = userDataPath(app.getPath('appData'), process.env.KOLDER_USER_DATA);
   mkdirSync(profile, { recursive: true });
   app.setPath('userData', profile);
   app.setPath('sessionData', profile);

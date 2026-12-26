@@ -5,7 +5,7 @@
 # `wine` on PATH is a wrapper that runs the host's wine and drops the caller's environment, so the
 # prefix is passed through distrobox-host-exec explicitly. deploy/package-release.sh puts this
 # folder first in PATH.
-prefix="${RCK1_BUILD_WINEPREFIX:-${XDG_CACHE_HOME:-$HOME/.cache}/redcat-supermarkt/build-wineprefix}"
+prefix="${KOLDER_BUILD_WINEPREFIX:-${XDG_CACHE_HOME:-$HOME/.cache}/kolder-keuken/build-wineprefix}"
 mkdir -p "$prefix"
 here=$(cd "$(dirname "$0")" && pwd)
 PATH=$(printf '%s' "$PATH" | tr ':' '\n' | grep -vxF "$here" | paste -sd: -)

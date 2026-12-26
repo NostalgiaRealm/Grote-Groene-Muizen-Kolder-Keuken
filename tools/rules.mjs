@@ -33,7 +33,7 @@ function* walk(g, path) {
   for (const n of path) { yield* g.click(...TILE1(n)); yield 700; }
 }
 /** all 8-step paths over tiles with oranges; [path, sum] */
-function paths(oranges) {
+export function paths(oranges) {
   const out = [];
   const go = (at, path, sum) => {
     if (path.length === 8) { if (at === 25) out.push([path, sum]); return; }

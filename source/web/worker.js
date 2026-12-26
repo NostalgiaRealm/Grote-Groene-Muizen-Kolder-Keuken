@@ -8,6 +8,7 @@
 // no sound and input is dropped; when the line has ended the clock runs normally again and the game is
 // where the line's natural end would have taken it. The films (LOGOS, OS4N, WIN) keep the original's own
 // skip, a mouse click. See docs/recompiler.md, "Skipping".
+import { digitFont, isNumber, digitRaster } from '../host/digits.js';
 import { createGame } from '../host/runtime.js';
 import { RangeReader } from '../host/vfs.js';
 import { INSTALL_DIR, INSTALLED, SAVES_PATH, lingoIni } from '../host/install.js';
@@ -96,13 +97,14 @@ const runCommand = () => {
     Atomics.store(ctrl, CTRL.LINGO, 0);
     post({ t: 'lingo', r });
   }
-  // the name field of the save screen (EXIT.DIR `saveit`: sprite 11 becomes visible and editable)
-  if (movie !== 'EXIT') { if (nameShown) Atomics.store(ctrl, CTRL.NAME, nameShown = 0); return; }
+  // the name field of the save screen (EXIT.DIR `saveit`: sprite 11 becomes visible and editable) is 1,
+  // the list of saved games (MENU1.DIR frames 18 to 25), which has no way back of its own, is 2
+  if (movie !== 'EXIT' && movie !== 'MENU1') { if (nameShown) Atomics.store(ctrl, CTRL.NAME, nameShown = 0); return; }
   const t = performance.now();
   if (t - nameAt < 200 || !d.ready()) return;
   nameAt = t;
   busyLingo = true;
-  try { nameShown = d.value('the visible of sprite 11 and the editableText of sprite 11') === '1' ? 1 : 0; } finally { busyLingo = false; }
+  try { nameShown = movie === 'MENU1' ? (/^(1[89]|2[0-5])$/.test(d.value('the frame')) ? 2 : 0) : d.value('the visible of sprite 11 and the editableText of sprite 11') === '1' ? 1 : 0; } finally { busyLingo = false; }
   Atomics.store(ctrl, CTRL.NAME, nameShown);
 };
 let nameShown = 0, nameAt = 0;
@@ -199,6 +201,10 @@ self.netCounts = gateCounts;
 const textCanvas = new OffscreenCanvas(8, 8);
 const textCtx = textCanvas.getContext('2d', { willReadFrequently: true });
 const FACE = { 'system': 'Arial, Helvetica, sans-serif', 'ms sans serif': 'Arial, Helvetica, sans-serif', 'courier new': '"Courier New", Courier, monospace', 'courier': '"Courier New", Courier, monospace', 'arial': 'Arial, Helvetica, sans-serif', 'times new roman': '"Times New Roman", Times, serif', 'fixedsys': '"Courier New", monospace', 'terminal': '"Courier New", monospace' };
+// Ascent, descent and external leading of Windows' Arial at 9 to 36 px (GetTextMetrics), upright and italic: Director
+// sets its line height from them (FUN_00416930, FUN_00423eb0: ascent + descent + leading + 1).
+const ARIAL = ['9 3 0,10 3 0,11 3 0,12 3 0,13 3 0,13 3 0,14 3 0,15 3 1,15 4 1,17 4 1,18 4 1,19 4 1,19 5 1,20 5 1,21 5 1,21 6 1,23 5 1,25 6 1,26 6 1,26 6 1,27 6 1,28 7 1,28 7 1,29 7 1,31 7 1,32 7 1,32 8 1,33 8 1',
+  '9 3 0,10 3 0,11 3 0,12 3 0,13 3 0,13 3 0,14 3 0,16 3 1,16 4 1,17 5 1,18 5 1,19 5 1,19 5 1,20 6 1,22 6 1,22 6 1,23 6 1,24 6 1,25 6 1,25 6 1,27 7 1,28 7 1,29 7 1,29 8 1,30 8 1,31 8 1,32 8 1,33 8 1'].map((r) => r.split(',').map((x) => x.split(' ').map(Number)));
 const fontCache = new Map();
 const cssFont = (f) => {
   const key = f.h;
@@ -210,16 +216,18 @@ const cssFont = (f) => {
   const css = `${f.italic ? 'italic ' : ''}${f.weight >= 600 ? 'bold ' : ''}${em}px ${family}`;
   textCtx.font = css;
   const mm = textCtx.measureText('Mgjpqy|Ä');
-  const ascent = Math.ceil(mm.fontBoundingBoxAscent || em * 0.9);
-  const descent = Math.ceil(mm.fontBoundingBoxDescent || em * 0.25);
-  c = { css, em, ascent, descent, height: f.height, face: f.face, weight: f.weight, ave: Math.round(textCtx.measureText('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ').width / 52), max: Math.ceil(textCtx.measureText('W').width) };
+  const known = family.startsWith('Arial') && ARIAL[f.italic ? 1 : 0][em - 9];
+  const [ascent, descent, leading] = known || [Math.ceil(mm.fontBoundingBoxAscent || em * 0.9), Math.ceil(mm.fontBoundingBoxDescent || em * 0.25), 0];
+  c = { css, em, ascent, descent, leading, height: f.height, face: f.face, weight: f.weight, ave: Math.round(textCtx.measureText('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ').width / 52), max: Math.ceil(textCtx.measureText('W').width) };
   fontCache.set(key, c);
   return c;
 };
 const text = {
-  metrics: (f) => { const c = cssFont(f); return { height: c.ascent + c.descent, ascent: c.ascent, descent: c.descent, internalLeading: Math.max(0, c.ascent + c.descent - c.em), aveWidth: c.ave, maxWidth: c.max }; },
-  width: (f, s) => { const c = cssFont(f); textCtx.font = c.css; return Math.round(textCtx.measureText(s).width); },
+  metrics: (f) => { const d = digitFont(f); if (d) return { height: d.ascent + d.descent, ascent: d.ascent, descent: d.descent, internalLeading: 3, aveWidth: d.advance, maxWidth: d.advance }; const c = cssFont(f); return { height: c.ascent + c.descent, externalLeading: c.leading, ascent: c.ascent, descent: c.descent, internalLeading: Math.max(0, c.ascent + c.descent - c.em), aveWidth: c.ave, maxWidth: c.max }; },
+  width: (f, s) => { const d = digitFont(f); if (d && isNumber(s)) return s.length * d.advance; const c = cssFont(f); textCtx.font = c.css; return Math.round(textCtx.measureText(s).width); },
   raster: (f, s) => {
+    const d0 = digitFont(f);
+    if (d0 && isNumber(s)) return digitRaster(d0, s);
     const c = cssFont(f);
     textCtx.font = c.css;
     const w = Math.max(1, Math.ceil(textCtx.measureText(s).width) + 2);
@@ -393,6 +401,7 @@ async function start(init) {
   gameRef = game;
   game.host.onFileOpen = fileOpened;
   game.host.onFileClose = fileClosed;
+  game.host.onFileMissing = (path) => { const name = path.split('\\').pop().toUpperCase(); if (/\.(AIF|WAV|SMK)$/.test(name)) post({ t: 'missing', name }); };
   if (game.host.unbound.length) log('unbound imports: ' + game.host.unbound.join(' '));
   if (init.debug) { self.game = game; }
   post({ t: 'running' });

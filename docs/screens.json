@@ -1,0 +1,954 @@
+{
+ "reference": "MMATHS95.EXE of the 1997 disc in Wine at 640×480 in 24-bit colour, steered with Lingo (tools/original); pictures from docs/screens/win98 come from a Windows 98 SE PC in 86Box in 256 colours",
+ "port": "the browser build in Playwright Chromium at 640×480 with sharp pixels, the port's own buttons hidden with F9 (tools/screen-cases.mjs port)",
+ "gamma": 1,
+ "screens": [
+  {
+   "id": "kitchen-0",
+   "source": "MENU1.DIR frame 42",
+   "how": "choose a level in a new game",
+   "reference": "screens/original/kitchen-0.png",
+   "port": "screens/port/kitchen-0.png"
+  },
+  {
+   "id": "kitchen-1",
+   "source": "MENU1.DIR frame 42, member \"mice1\"",
+   "how": "find the first mouse",
+   "reference": "screens/original/kitchen-1.png",
+   "port": "screens/port/kitchen-1.png"
+  },
+  {
+   "id": "kitchen-19",
+   "source": "MENU1.DIR frame 42, member \"mice19\"",
+   "how": "find the last mouse, or load a save with all 19",
+   "reference": "screens/original/kitchen-19.png",
+   "port": "screens/port/kitchen-19.png"
+  },
+  {
+   "id": "level-choice",
+   "source": "MENU1.DIR frame 36 \"asknl\"",
+   "how": "start the program without saved games, or click \"Echt niet\"",
+   "reference": "screens/original/level-choice.png",
+   "port": "screens/port/level-choice.png"
+  },
+  {
+   "id": "load-question",
+   "source": "MENU1.DIR frame 12 \"loadnl\"",
+   "how": "start the program with a saved game",
+   "reference": "screens/original/load-question.png",
+   "port": "screens/port/load-question.png"
+  },
+  {
+   "id": "game01-level1",
+   "source": "Mov01xx.dir, level 1",
+   "how": "choose level 1 and click the white bowl in the kitchen",
+   "reference": "screens/original/game01-level1.png",
+   "port": "screens/port/game01-level1.png",
+   "ignore": [
+    {
+     "box": [
+      48,
+      352,
+      100,
+      80
+     ],
+     "why": "the first tile blinks; the two pictures were taken in another phase"
+    }
+   ]
+  },
+  {
+   "id": "game01-level2",
+   "source": "Mov01xx.dir, level 2",
+   "how": "choose level 2 and click the white bowl in the kitchen",
+   "reference": "screens/original/game01-level2.png",
+   "port": "screens/port/game01-level2.png"
+  },
+  {
+   "id": "game01-level3",
+   "source": "Mov01xx.dir, level 3",
+   "how": "choose level 3 and click the white bowl in the kitchen",
+   "reference": "screens/original/game01-level3.png",
+   "port": "screens/port/game01-level3.png"
+  },
+  {
+   "id": "game02-level1",
+   "source": "Mov02xx.dir, level 1",
+   "how": "choose level 1 and click the green mouse with cheese in the kitchen",
+   "reference": "screens/original/game02-level1.png",
+   "port": "screens/port/game02-level1.png"
+  },
+  {
+   "id": "game02-level2",
+   "source": "Mov02xx.dir, level 2",
+   "how": "choose level 2 and click the green mouse with cheese in the kitchen",
+   "reference": "screens/original/game02-level2.png",
+   "port": "screens/port/game02-level2.png"
+  },
+  {
+   "id": "game02-level3",
+   "source": "Mov02xx.dir, level 3",
+   "how": "choose level 3 and click the green mouse with cheese in the kitchen",
+   "reference": "screens/original/game02-level3.png",
+   "port": "screens/port/game02-level3.png"
+  },
+  {
+   "id": "game03-level1",
+   "source": "Mov03xx.dir, level 1",
+   "how": "choose level 1 and click the scales in the kitchen",
+   "reference": "screens/original/game03-level1.png",
+   "port": "screens/port/game03-level1.png"
+  },
+  {
+   "id": "game03-level2",
+   "source": "Mov03xx.dir, level 2",
+   "how": "choose level 2 and click the scales in the kitchen",
+   "reference": "screens/original/game03-level2.png",
+   "port": "screens/port/game03-level2.png"
+  },
+  {
+   "id": "game03-level3",
+   "source": "Mov03xx.dir, level 3",
+   "how": "choose level 3 and click the scales in the kitchen",
+   "reference": "screens/original/game03-level3.png",
+   "port": "screens/port/game03-level3.png"
+  },
+  {
+   "id": "game04-level1",
+   "source": "Mov04xx.dir, level 1",
+   "how": "choose level 1 and click the cupboard under the sink in the kitchen",
+   "reference": "screens/original/game04-level1.png",
+   "port": "screens/port/game04-level1.png"
+  },
+  {
+   "id": "game04-level2",
+   "source": "Mov04xx.dir, level 2",
+   "how": "choose level 2 and click the cupboard under the sink in the kitchen",
+   "reference": "screens/original/game04-level2.png",
+   "port": "screens/port/game04-level2.png"
+  },
+  {
+   "id": "game04-level3",
+   "source": "Mov04xx.dir, level 3",
+   "how": "choose level 3 and click the cupboard under the sink in the kitchen",
+   "reference": "screens/original/game04-level3.png",
+   "port": "screens/port/game04-level3.png"
+  },
+  {
+   "id": "game05-level1",
+   "source": "Mov05xx.dir, level 1",
+   "how": "choose level 1 and click the crate on the fridge in the kitchen",
+   "reference": "screens/original/game05-level1.png",
+   "port": "screens/port/game05-level1.png"
+  },
+  {
+   "id": "game05-level2",
+   "source": "Mov05xx.dir, level 2",
+   "how": "choose level 2 and click the crate on the fridge in the kitchen",
+   "reference": "screens/original/game05-level2.png",
+   "port": "screens/port/game05-level2.png"
+  },
+  {
+   "id": "game05-level3",
+   "source": "Mov05xx.dir, level 3",
+   "how": "choose level 3 and click the crate on the fridge in the kitchen",
+   "reference": "screens/original/game05-level3.png",
+   "port": "screens/port/game05-level3.png"
+  },
+  {
+   "id": "game06-level1",
+   "source": "Mov06xx.dir, level 1",
+   "how": "choose level 1 and click the open tin in the kitchen",
+   "reference": "screens/original/game06-level1.png",
+   "port": "screens/port/game06-level1.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game06-level2",
+   "source": "Mov06xx.dir, level 2",
+   "how": "choose level 2 and click the open tin in the kitchen",
+   "reference": "screens/original/game06-level2.png",
+   "port": "screens/port/game06-level2.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game06-level3",
+   "source": "Mov06xx.dir, level 3",
+   "how": "choose level 3 and click the open tin in the kitchen",
+   "reference": "screens/win98/game06-level3.png",
+   "port": "screens/port/game06-level3.png",
+   "difference": "The Windows 98 picture shows the stage with every cherry, just before the empty board; colours and places are the same."
+  },
+  {
+   "id": "game07-level1",
+   "source": "Mov07xx.dir, level 1",
+   "how": "choose level 1 and click the oven door in the kitchen",
+   "reference": "screens/original/game07-level1.png",
+   "port": "screens/port/game07-level1.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game07-level2",
+   "source": "Mov07xx.dir, level 2",
+   "how": "choose level 2 and click the oven door in the kitchen",
+   "reference": "screens/original/game07-level2.png",
+   "port": "screens/port/game07-level2.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game07-level3",
+   "source": "Mov07xx.dir, level 3",
+   "how": "choose level 3 and click the oven door in the kitchen",
+   "reference": "screens/original/game07-level3.png",
+   "port": "screens/port/game07-level3.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game08-level1",
+   "source": "Mov08xx.dir, level 1",
+   "how": "choose level 1 and click the hanging pans in the kitchen",
+   "reference": "screens/original/game08-level1.png",
+   "port": "screens/port/game08-level1.png"
+  },
+  {
+   "id": "game08-level2",
+   "source": "Mov08xx.dir, level 2",
+   "how": "choose level 2 and click the hanging pans in the kitchen",
+   "reference": "screens/original/game08-level2.png",
+   "port": "screens/port/game08-level2.png"
+  },
+  {
+   "id": "game08-level3",
+   "source": "Mov08xx.dir, level 3",
+   "how": "choose level 3 and click the hanging pans in the kitchen",
+   "reference": "screens/original/game08-level3.png",
+   "port": "screens/port/game08-level3.png"
+  },
+  {
+   "id": "game09-level1",
+   "source": "Mov09xx.dir, level 1",
+   "how": "choose level 1 and click the wooden block in the kitchen",
+   "reference": "screens/original/game09-level1.png",
+   "port": "screens/port/game09-level1.png"
+  },
+  {
+   "id": "game09-level2",
+   "source": "Mov09xx.dir, level 2",
+   "how": "choose level 2 and click the wooden block in the kitchen",
+   "reference": "screens/original/game09-level2.png",
+   "port": "screens/port/game09-level2.png"
+  },
+  {
+   "id": "game09-level3",
+   "source": "Mov09xx.dir, level 3",
+   "how": "choose level 3 and click the wooden block in the kitchen",
+   "reference": "screens/original/game09-level3.png",
+   "port": "screens/port/game09-level3.png"
+  },
+  {
+   "id": "game10-level1",
+   "source": "Mov10xx.dir, level 1",
+   "how": "choose level 1 and click the first drawer in the kitchen",
+   "reference": "screens/original/game10-level1.png",
+   "port": "screens/port/game10-level1.png"
+  },
+  {
+   "id": "game10-level2",
+   "source": "Mov10xx.dir, level 2",
+   "how": "choose level 2 and click the first drawer in the kitchen",
+   "reference": "screens/original/game10-level2.png",
+   "port": "screens/port/game10-level2.png"
+  },
+  {
+   "id": "game10-level3",
+   "source": "Mov10xx.dir, level 3",
+   "how": "choose level 3 and click the first drawer in the kitchen",
+   "reference": "screens/original/game10-level3.png",
+   "port": "screens/port/game10-level3.png"
+  },
+  {
+   "id": "game11-level1",
+   "source": "Mov11xx.dir, level 1",
+   "how": "choose level 1 and click the fridge door in the kitchen",
+   "reference": "screens/original/game11-level1.png",
+   "port": "screens/port/game11-level1.png"
+  },
+  {
+   "id": "game11-level2",
+   "source": "Mov11xx.dir, level 2",
+   "how": "choose level 2 and click the fridge door in the kitchen",
+   "reference": "screens/original/game11-level2.png",
+   "port": "screens/port/game11-level2.png"
+  },
+  {
+   "id": "game11-level3",
+   "source": "Mov11xx.dir, level 3",
+   "how": "choose level 3 and click the fridge door in the kitchen",
+   "reference": "screens/original/game11-level3.png",
+   "port": "screens/port/game11-level3.png"
+  },
+  {
+   "id": "game12-level1",
+   "source": "Mov12xx.dir, level 1",
+   "how": "choose level 1 and click the plate rack in the kitchen",
+   "reference": "screens/original/game12-level1.png",
+   "port": "screens/port/game12-level1.png",
+   "ignore": [
+    {
+     "box": [
+      40,
+      200,
+      100,
+      96
+     ],
+     "why": "a mouse moves its eyes at random moments"
+    }
+   ]
+  },
+  {
+   "id": "game12-level2",
+   "source": "Mov12xx.dir, level 2",
+   "how": "choose level 2 and click the plate rack in the kitchen",
+   "reference": "screens/original/game12-level2.png",
+   "port": "screens/port/game12-level2.png",
+   "ignore": [
+    {
+     "box": [
+      40,
+      200,
+      100,
+      96
+     ],
+     "why": "a mouse moves its eyes at random moments"
+    }
+   ]
+  },
+  {
+   "id": "game12-level3",
+   "source": "Mov12xx.dir, level 3",
+   "how": "choose level 3 and click the plate rack in the kitchen",
+   "reference": "screens/original/game12-level3.png",
+   "port": "screens/port/game12-level3.png",
+   "ignore": [
+    {
+     "box": [
+      40,
+      200,
+      100,
+      96
+     ],
+     "why": "a mouse moves its eyes at random moments"
+    }
+   ]
+  },
+  {
+   "id": "game13-level1",
+   "source": "Mov13xx.dir, level 1",
+   "how": "choose level 1 and click the potatoes in the kitchen",
+   "reference": "screens/original/game13-level1.png",
+   "port": "screens/port/game13-level1.png"
+  },
+  {
+   "id": "game13-level2",
+   "source": "Mov13xx.dir, level 2",
+   "how": "choose level 2 and click the potatoes in the kitchen",
+   "reference": "screens/original/game13-level2.png",
+   "port": "screens/port/game13-level2.png"
+  },
+  {
+   "id": "game13-level3",
+   "source": "Mov13xx.dir, level 3",
+   "how": "choose level 3 and click the potatoes in the kitchen",
+   "reference": "screens/original/game13-level3.png",
+   "port": "screens/port/game13-level3.png"
+  },
+  {
+   "id": "game14-level1",
+   "source": "Mov14xx.dir, level 1",
+   "how": "choose level 1 and click the plate with fruit in the kitchen",
+   "reference": "screens/original/game14-level1.png",
+   "port": "screens/port/game14-level1.png"
+  },
+  {
+   "id": "game14-level2",
+   "source": "Mov14xx.dir, level 2",
+   "how": "choose level 2 and click the plate with fruit in the kitchen",
+   "reference": "screens/original/game14-level2.png",
+   "port": "screens/port/game14-level2.png"
+  },
+  {
+   "id": "game14-level3",
+   "source": "Mov14xx.dir, level 3",
+   "how": "choose level 3 and click the plate with fruit in the kitchen",
+   "reference": "screens/original/game14-level3.png",
+   "port": "screens/port/game14-level3.png"
+  },
+  {
+   "id": "game15-level1",
+   "source": "Mov15xx.dir, level 1",
+   "how": "choose level 1 and click the painting in the kitchen",
+   "reference": "screens/original/game15-level1.png",
+   "port": "screens/port/game15-level1.png"
+  },
+  {
+   "id": "game15-level2",
+   "source": "Mov15xx.dir, level 2",
+   "how": "choose level 2 and click the painting in the kitchen",
+   "reference": "screens/original/game15-level2.png",
+   "port": "screens/port/game15-level2.png"
+  },
+  {
+   "id": "game15-level3",
+   "source": "Mov15xx.dir, level 3",
+   "how": "choose level 3 and click the painting in the kitchen",
+   "reference": "screens/original/game15-level3.png",
+   "port": "screens/port/game15-level3.png"
+  },
+  {
+   "id": "game16-level1",
+   "source": "Mov16xx.dir, level 1",
+   "how": "choose level 1 and click the no-mice sign in the kitchen",
+   "reference": "screens/original/game16-level1.png",
+   "port": "screens/port/game16-level1.png"
+  },
+  {
+   "id": "game16-level2",
+   "source": "Mov16xx.dir, level 2",
+   "how": "choose level 2 and click the no-mice sign in the kitchen",
+   "reference": "screens/original/game16-level2.png",
+   "port": "screens/port/game16-level2.png"
+  },
+  {
+   "id": "game16-level3",
+   "source": "Mov16xx.dir, level 3",
+   "how": "choose level 3 and click the no-mice sign in the kitchen",
+   "reference": "screens/original/game16-level3.png",
+   "port": "screens/port/game16-level3.png"
+  },
+  {
+   "id": "game17-level1",
+   "source": "Mov17xx.dir, level 1",
+   "how": "choose level 1 and click the pink cake in the kitchen",
+   "reference": "screens/original/game17-level1.png",
+   "port": "screens/port/game17-level1.png"
+  },
+  {
+   "id": "game17-level2",
+   "source": "Mov17xx.dir, level 2",
+   "how": "choose level 2 and click the pink cake in the kitchen",
+   "reference": "screens/original/game17-level2.png",
+   "port": "screens/port/game17-level2.png"
+  },
+  {
+   "id": "game17-level3",
+   "source": "Mov17xx.dir, level 3",
+   "how": "choose level 3 and click the pink cake in the kitchen",
+   "reference": "screens/original/game17-level3.png",
+   "port": "screens/port/game17-level3.png"
+  },
+  {
+   "id": "game18-level1",
+   "source": "Mov18xx.dir, level 1",
+   "how": "choose level 1 and click the jar with balls in the kitchen",
+   "reference": "screens/original/game18-level1.png",
+   "port": "screens/port/game18-level1.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "game18-level2",
+   "source": "Mov18xx.dir, level 2",
+   "how": "choose level 2 and click the jar with balls in the kitchen",
+   "reference": "screens/original/game18-level2.png",
+   "port": "screens/port/game18-level2.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "game18-level3",
+   "source": "Mov18xx.dir, level 3",
+   "how": "choose level 3 and click the jar with balls in the kitchen",
+   "reference": "screens/original/game18-level3.png",
+   "port": "screens/port/game18-level3.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "game19-level1",
+   "source": "Mov19xx.dir, level 1",
+   "how": "choose level 1 and click the tangram on the wall in the kitchen",
+   "reference": "screens/original/game19-level1.png",
+   "port": "screens/port/game19-level1.png"
+  },
+  {
+   "id": "game19-level2",
+   "source": "Mov19xx.dir, level 2",
+   "how": "choose level 2 and click the tangram on the wall in the kitchen",
+   "reference": "screens/original/game19-level2.png",
+   "port": "screens/port/game19-level2.png"
+  },
+  {
+   "id": "game19-level3",
+   "source": "Mov19xx.dir, level 3",
+   "how": "choose level 3 and click the tangram on the wall in the kitchen",
+   "reference": "screens/original/game19-level3.png",
+   "port": "screens/port/game19-level3.png"
+  },
+  {
+   "id": "room01",
+   "source": "FMOVIES/FIND1.DIR, frame \"start\"",
+   "how": "win game 1",
+   "reference": "screens/original/room01.png",
+   "port": "screens/port/room01.png"
+  },
+  {
+   "id": "room02",
+   "source": "FMOVIES/FIND2.DIR, frame \"start\"",
+   "how": "win game 2",
+   "reference": "screens/original/room02.png",
+   "port": "screens/port/room02.png"
+  },
+  {
+   "id": "room03",
+   "source": "FMOVIES/FIND3.DIR, frame \"start\"",
+   "how": "win game 3",
+   "reference": "screens/original/room03.png",
+   "port": "screens/port/room03.png"
+  },
+  {
+   "id": "room04",
+   "source": "FMOVIES/FIND4.DIR, frame \"start\"",
+   "how": "win game 4",
+   "reference": "screens/original/room04.png",
+   "port": "screens/port/room04.png"
+  },
+  {
+   "id": "room05",
+   "source": "FMOVIES/FIND5.DIR, frame \"start\"",
+   "how": "win game 5",
+   "reference": "screens/original/room05.png",
+   "port": "screens/port/room05.png"
+  },
+  {
+   "id": "room06",
+   "source": "FMOVIES/FIND6.DIR, frame \"start\"",
+   "how": "win game 6",
+   "reference": "screens/original/room06.png",
+   "port": "screens/port/room06.png"
+  },
+  {
+   "id": "room07",
+   "source": "FMOVIES/FIND7.DIR, frame \"start\"",
+   "how": "win game 7",
+   "reference": "screens/original/room07.png",
+   "port": "screens/port/room07.png"
+  },
+  {
+   "id": "room08",
+   "source": "FMOVIES/FIND8.DIR, frame \"start\"",
+   "how": "win game 8",
+   "reference": "screens/original/room08.png",
+   "port": "screens/port/room08.png"
+  },
+  {
+   "id": "room09",
+   "source": "FMOVIES/FIND9.DIR, frame \"start\"",
+   "how": "win game 9",
+   "reference": "screens/original/room09.png",
+   "port": "screens/port/room09.png"
+  },
+  {
+   "id": "room10",
+   "source": "FMOVIES/FIND10.DIR, frame \"start\"",
+   "how": "win game 10",
+   "reference": "screens/original/room10.png",
+   "port": "screens/port/room10.png"
+  },
+  {
+   "id": "room11",
+   "source": "FMOVIES/FIND11.DIR, frame \"start\"",
+   "how": "win game 11",
+   "reference": "screens/original/room11.png",
+   "port": "screens/port/room11.png"
+  },
+  {
+   "id": "room12",
+   "source": "FMOVIES/FIND12.DIR, frame \"start\"",
+   "how": "win game 12",
+   "reference": "screens/original/room12.png",
+   "port": "screens/port/room12.png"
+  },
+  {
+   "id": "room13",
+   "source": "FMOVIES/FIND13.DIR, frame \"start\"",
+   "how": "win game 13",
+   "reference": "screens/original/room13.png",
+   "port": "screens/port/room13.png"
+  },
+  {
+   "id": "room14",
+   "source": "FMOVIES/FIND14.DIR, frame \"start\"",
+   "how": "win game 14",
+   "reference": "screens/original/room14.png",
+   "port": "screens/port/room14.png"
+  },
+  {
+   "id": "room15",
+   "source": "FMOVIES/FIND15.DIR, frame \"start\"",
+   "how": "win game 15",
+   "reference": "screens/original/room15.png",
+   "port": "screens/port/room15.png"
+  },
+  {
+   "id": "room16",
+   "source": "FMOVIES/FIND16.DIR, frame \"start\"",
+   "how": "win game 16",
+   "reference": "screens/original/room16.png",
+   "port": "screens/port/room16.png"
+  },
+  {
+   "id": "room17",
+   "source": "FMOVIES/FIND17.DIR, frame \"start\"",
+   "how": "win game 17",
+   "reference": "screens/original/room17.png",
+   "port": "screens/port/room17.png"
+  },
+  {
+   "id": "room18",
+   "source": "FMOVIES/FIND18.DIR, frame \"start\"",
+   "how": "win game 18",
+   "reference": "screens/original/room18.png",
+   "port": "screens/port/room18.png"
+  },
+  {
+   "id": "room19",
+   "source": "FMOVIES/FIND19.DIR, frame \"start\"",
+   "how": "win game 19",
+   "reference": "screens/original/room19.png",
+   "port": "screens/port/room19.png"
+  },
+  {
+   "id": "save-list",
+   "source": "MENU1.DIR frame 24 \"listnl\"",
+   "how": "click \"OK\" in the load question",
+   "reference": "screens/original/save-list.png",
+   "port": "screens/port/save-list.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "save-list-full",
+   "source": "MENU1.DIR frame 24, field \"list\"",
+   "how": "the same with 100 saved games",
+   "reference": "screens/original/save-list-full.png",
+   "port": "screens/port/save-list-full.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "save-list-end",
+   "source": "MENU1.DIR frame 24, field \"list\"",
+   "how": "the same, scrolled to the end",
+   "reference": "screens/original/save-list-end.png",
+   "port": "screens/port/save-list-end.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "save-list-long",
+   "source": "MENU1.DIR frame 24, field \"list\"",
+   "how": "the same with very long names",
+   "reference": "screens/original/save-list-long.png",
+   "port": "screens/port/save-list-long.png",
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "save-question",
+   "source": "EXIT.DIR frame \"Flute\"",
+   "how": "click the door in the kitchen",
+   "reference": "screens/win98/save-question.png",
+   "port": "screens/port/save-question.png",
+   "ignore": [
+    {
+     "box": [
+      20,
+      10,
+      150,
+      270
+     ],
+     "why": "the mouse with its flute appears at a random place and moves"
+    },
+    {
+     "box": [
+      0,
+      440,
+      60,
+      40
+     ],
+     "why": "the mouse pointer of the Windows 98 PC is in its picture"
+    }
+   ]
+  },
+  {
+   "id": "save-name",
+   "source": "EXIT.DIR handler saveit",
+   "how": "click \"OK\" in the save question and type a name",
+   "reference": "screens/win98/save-name.png",
+   "port": "screens/port/save-name.png",
+   "ignore": [
+    {
+     "box": [
+      20,
+      10,
+      150,
+      270
+     ],
+     "why": "the mouse with its flute appears at a random place and moves"
+    }
+   ],
+   "difference": "The letters are drawn by the browser from its own Arial, smoothed and without Windows's hinting; place, size, line height and colour are the same."
+  },
+  {
+   "id": "save-name-long",
+   "source": "EXIT.DIR handler saveit",
+   "how": "the same with a name wider than the field",
+   "reference": "screens/original/save-name-long.png",
+   "port": "screens/port/save-name-long.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "save-question-english",
+   "source": "EXIT.DIR with gLang \"eng\"",
+   "how": "only with another language in LINGO.INI; in the port through the developer section",
+   "reference": "screens/original/save-question-english.png",
+   "port": "screens/port/save-question-english.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "credits",
+   "source": "CREDNL.DIR frame 90",
+   "how": "leave the kitchen",
+   "reference": "screens/original/credits.png",
+   "port": "screens/port/credits.png"
+  },
+  {
+   "id": "play-again",
+   "source": "CREDNL.DIR frame 3",
+   "how": "leave the kitchen after all 19 mice, after the film WIN.SMK",
+   "reference": "screens/original/play-again.png",
+   "port": "screens/port/play-again.png"
+  },
+  {
+   "id": "credits-english",
+   "source": "CREDENG.DIR frame 90",
+   "how": "only with another language in LINGO.INI; developer section",
+   "reference": "screens/original/credits-english.png",
+   "port": "screens/port/credits-english.png"
+  },
+  {
+   "id": "play-again-english",
+   "source": "CREDENG.DIR frame 3",
+   "how": "only with another language; developer section",
+   "reference": "screens/original/play-again-english.png",
+   "port": "screens/port/play-again-english.png"
+  },
+  {
+   "id": "load-question-english",
+   "source": "MENU1.DIR frame 7 \"loadeng\"",
+   "how": "only with another language; developer section",
+   "reference": "screens/original/load-question-english.png",
+   "port": "screens/port/load-question-english.png"
+  },
+  {
+   "id": "level-choice-english",
+   "source": "MENU1.DIR frame 29 \"askeng\"",
+   "how": "only with another language; developer section",
+   "reference": "screens/original/level-choice-english.png",
+   "port": "screens/port/level-choice-english.png"
+  },
+  {
+   "id": "game13-right",
+   "source": "Mov13xx.dir frame 60",
+   "how": "answer rightly in game 13",
+   "reference": "screens/original/game13-right.png",
+   "port": "screens/port/game13-right.png"
+  },
+  {
+   "id": "game13-wrong",
+   "source": "Mov13xx.dir frame 100",
+   "how": "answer wrongly in game 13",
+   "reference": "screens/original/game13-wrong.png",
+   "port": "screens/port/game13-wrong.png"
+  },
+  {
+   "id": "game17-lost",
+   "source": "Mov17xx.dir frame 110",
+   "how": "the computer wins game 17",
+   "reference": "screens/original/game17-lost.png",
+   "port": "screens/port/game17-lost.png"
+  },
+  {
+   "id": "game17-won",
+   "source": "Mov17xx.dir frame 140",
+   "how": "the player wins game 17",
+   "reference": "screens/original/game17-won.png",
+   "port": "screens/port/game17-won.png"
+  },
+  {
+   "id": "room01-mouse",
+   "source": "FIND1.DIR frame 140 \"mouse\"",
+   "how": "click the ball in the first room",
+   "reference": "screens/original/room01-mouse.png",
+   "port": "screens/port/room01-mouse.png"
+  },
+  {
+   "id": "room12-mouse",
+   "source": "FIND12.DIR frame 300 \"mouse\"",
+   "how": "click the dress in room 12",
+   "reference": "screens/original/room12-mouse.png",
+   "port": "screens/port/room12-mouse.png"
+  },
+  {
+   "id": "game06-chosen",
+   "source": "Mov06xx.dir, chosen cherries",
+   "how": "click two pieces of the cake",
+   "reference": "screens/original/game06-chosen.png",
+   "port": "screens/port/game06-chosen.png",
+   "difference": "Wine was photographed in 24-bit colour, where Director draws a bitmap with its own palette in other colours. Windows 98 in 256 colours, what the disc asks for, shows the same colours as the port (see the pictures in docs/screens/win98 of the same screens)."
+  },
+  {
+   "id": "game12-chosen",
+   "source": "Mov12xx.dir, chosen plate",
+   "how": "click a plate on the table",
+   "reference": "screens/original/game12-chosen.png",
+   "port": "screens/port/game12-chosen.png",
+   "ignore": [
+    {
+     "box": [
+      330,
+      170,
+      110,
+      125
+     ],
+     "why": "one of the mice changes its pose at random moments"
+    }
+   ]
+  }
+ ],
+ "replaced": [
+  {
+   "original": "GDI32 TextOutA, GetTextMetricsA and the Windows font mapper",
+   "port": "source/web/worker.js (text), source/host/digits.js, source/host/gdi32.js",
+   "screens": [
+    "game18-level3",
+    "save-list",
+    "save-name"
+   ]
+  },
+  {
+   "original": "GDI32 BitBlt, StretchDIBits, palettes and regions",
+   "port": "source/host/gdi32.js",
+   "screens": [
+    "kitchen-0",
+    "game01-level2",
+    "room01-mouse"
+   ]
+  }
+ ],
+ "behavior": [
+  {
+   "id": "new-player",
+   "source": "MENU1.DIR script 161, EXIT.DIR handler saveinfo",
+   "how": "start without saves, choose level 2, leave, type \"Kees\", save; the globals, the counter and the saved text were read",
+   "reference": "behavior/original/new-player.json",
+   "port": "behavior/port/new-player.json"
+  },
+  {
+   "id": "sounds",
+   "source": "the sound playFile and puppetSound calls of MENU1, EXIT, CREDNL, Mov01xx and FIND1",
+   "how": "open each screen and listen for three seconds which sound channels are busy, also after a click on the help basket and an object",
+   "reference": "behavior/original/sounds.json",
+   "port": "behavior/port/sounds.json"
+  },
+  {
+   "id": "prizes",
+   "source": "FIND1.DIR frame 172 (setaprop gPlayedList)",
+   "how": "find the first mouse twice and click help; the mice in the list were counted each time",
+   "reference": "behavior/original/prizes.json",
+   "port": "behavior/port/prizes.json"
+  },
+  {
+   "id": "locks",
+   "source": "MENU1.DIR script 2 and the scripts of the kitchen objects",
+   "how": "open the kitchen with 0, 1 and 19 mice found, read which objects have the hand pointer and click the bowl",
+   "reference": "behavior/original/locks.json",
+   "port": "behavior/port/locks.json"
+  }
+ ],
+ "cases": {
+  "first-start": [
+   "level-choice",
+   "kitchen-0"
+  ],
+  "every-menu": [
+   "load-question",
+   "level-choice",
+   "save-list",
+   "save-question",
+   "save-name",
+   "play-again",
+   "credits"
+  ],
+  "settings": {
+   "none": "the original has no settings; the level is chosen on its own screen"
+  },
+  "in-game-menu": {
+   "none": "the original has no pause or Escape menu, only the door and the basket"
+  },
+  "quit": [
+   "save-question"
+  ],
+  "failure": [
+   "game13-wrong",
+   "game17-lost"
+  ],
+  "result": [
+   "room01",
+   "room01-mouse",
+   "game17-won",
+   "kitchen-1"
+  ],
+  "finished-game": [
+   "kitchen-19",
+   "load-question",
+   "save-list"
+  ],
+  "reward": [
+   "play-again",
+   "kitchen-19"
+  ],
+  "full-list": [
+   "save-list-full",
+   "save-list-end"
+  ],
+  "longest-text": [
+   "save-list-long",
+   "save-name-long"
+  ],
+  "control-states": [
+   "game06-chosen",
+   "game12-chosen"
+  ],
+  "new-save": [
+   "new-player"
+  ],
+  "sounds": [
+   "sounds"
+  ],
+  "given-once": [
+   "prizes"
+  ],
+  "shop-and-locks": [
+   "locks"
+  ],
+  "old-save": {
+   "none": "this is the first release of the port; saves of the original SAVES.CST are read by the original code"
+  },
+  "unused-files": {
+   "none": "the original program and scripts run unchanged in the port and open every file themselves; no loading code was rewritten. Files the scripts never ask for are listed in docs/hidden-content.md"
+  }
+ }
+}

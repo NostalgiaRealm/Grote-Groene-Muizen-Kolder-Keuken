@@ -1,0 +1,36 @@
+{
+ "load question": {
+  "channels": "silent",
+  "movie": "menu1.dir"
+ },
+ "level choice": {
+  "channels": "silent",
+  "movie": "menu1.dir"
+ },
+ "kitchen": {
+  "channels": "1",
+  "movie": "menu1.dir"
+ },
+ "kitchen, help": "1",
+ "save question": {
+  "channels": "1",
+  "movie": "exit.dir"
+ },
+ "credits": {
+  "channels": "1",
+  "movie": "crednl.dir"
+ },
+ "game 1, first visit": {
+  "channels": "1",
+  "movie": "mov01xx.dir"
+ },
+ "room 1": {
+  "channels": "1",
+  "movie": "find1.dir"
+ },
+ "room 1, guitar": "1",
+ "room 1, mouse": {
+  "channels": "1",
+  "movie": "find1.dir"
+ }
+}
