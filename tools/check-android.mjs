@@ -1,10 +1,8 @@
 #!/usr/bin/env node
-// Android Chrome check on an emulator or device (adb), adapted from the Maisy's Playhouse port:
-// the local export through `adb reverse`, a real screen tap (adb input tap) on Play and CDP touch
-// events for the rest, both orientations with a rotation during play (it resizes the page), the
-// toolbar's touch targets and the Overslaan button beside them, sound, and answers tapped on GM05's
-// letter tiles in each orientation (input alignment: the game's own result lines prove the hit).
-//   node tools/check-android.mjs [--serial emulator-5590] [--port 8093] [--out tools/out/android]
+// Android Chrome check on an emulator or device (adb): the local export through `adb reverse`, a real screen tap
+// (adb input tap) on Play and touch events for the rest. Game 1 is won in portrait, the phone is turned during play,
+// the mouse is found and the game saved with the on-screen keyboard in landscape, then the page is reloaded.
+//   node tools/check-android.mjs [--serial emulator-5590] [--port 8094] [--out work/android]
 // Needs: a running emulator/device with Chrome, the export served on the port (tools/serve.mjs).
 // Chrome's first-run screen is skipped with the command-line flag file (debug app), not accepted.
 import { execFileSync } from 'node:child_process';
@@ -18,8 +16,8 @@ const require = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resol
 const { chromium } = require('playwright');
 const opt = (n, d) => { const k = process.argv.indexOf('--' + n); return k < 0 ? d : process.argv[k + 1]; };
 const serial = opt('serial', '');
-const port = opt('port', '8093');
-const OUT = path.resolve(opt('out', path.join(ROOT, 'tools/out/android')));
+const port = opt('port', '8094');
+const OUT = path.resolve(opt('out', path.join(ROOT, 'work/android')));
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const ADB = process.env.ADB || path.join(process.env.HOME, 'Android/Sdk/platform-tools/adb');
@@ -95,21 +93,17 @@ const layout = () => page.evaluate(() => {
   const overlap = s ? bar.filter((b) => !(s.r <= b.x || b.r <= s.x || s.b <= b.y || b.b <= s.y)).map((b) => b.id) : [];
   return { iw: innerWidth, ih: innerHeight, bar: bar.map((b) => [b.id, Math.round(b.w), Math.round(b.h)]), skip: s && [Math.round(s.x), Math.round(s.y), Math.round(s.w), Math.round(s.h)], overlap, canvas: window.__perf.info() };
 });
-// GM05's letter tiles (tools/run-headless.mjs): tap until the game answers with its result line
-const LETTERS = [287, 331, 387, 443, 487, 531, 587];
-async function answerGM05(tag) {
-  await quiet(2500);
-  for (let k = 0; k < LETTERS.length * 2; k++) {
-    const n0 = (await heard()).length;
-    await tap(LETTERS[k % LETTERS.length], 100, 0);
-    for (let w = 0; w < 12; w++) { await sleep(250); const got = (await heard()).slice(n0).find((l) => /^05[A-Z0-9]{1,2}(GD|FT)0\d/i.test(l)); if (got) return got; }
-    await skipAll(3);
-  }
-  return null;
-}
+const value = (e) => page.evaluate((x) => window.__game.value(x), e);
+const untilValue = async (e, test, ms, what) => { const end = Date.now() + ms; let v; while (Date.now() < end) { v = await value(e); if (test(v)) return v; await sleep(250); } throw new Error(`timeout: ${what} (${v})`); };
+const frame = (test, ms, what) => untilValue('the frame', (v) => test(Number(v)), ms, what);
+const movie = (name, ms) => untilValue('the movieName', (v) => v.toUpperCase().startsWith(name), ms, name);
+const TILE = (n) => [104 + 108 * ((n - 1) % 5), 397 - 78 * Math.floor((n - 1) / 5)];   // the floor tiles of game 1
 
 await page.waitForFunction(() => !document.getElementById('play').disabled, null, { timeout: 90000 });
 const g0 = await geometry();
+adb('shell', 'uiautomator', 'dump', '/sdcard/ui.xml');
+const no = /text="No thanks"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/.exec(adb('shell', 'cat', '/sdcard/ui.xml'));   // Chrome's own offer to send notifications
+if (no) { adb('shell', 'input', 'tap', String((+no[1] + +no[3]) / 2), String((+no[2] + +no[4]) / 2)); await sleep(1500); }
 say('portrait geometry:', JSON.stringify(g0));
 screencap('portrait-start');
 const playBox = await page.evaluate(() => { const r = document.getElementById('play').getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; });
@@ -119,64 +113,65 @@ check(c && c.type === 'touch', 'a real screen tap reaches the page as touch');
 realTap(...playBox);
 await sleep(3000);
 if (!(await page.evaluate(() => window.__game.state().running))) { say('  real tap missed Play; tapping through CDP'); await tapPage(...playBox); }
-await until((s) => s.running && s.film === 1, 90000, 'logo film');
-await sleep(2000);
-await tap(320, 240, 0);
-await until((s) => s.movie === 'INTRO', 30000, 'intro');
-check(true, 'a tap skips the logo film, the intro is next');
-await sleep(2000);
-await tap(320, 240, 0);
-await until((s) => s.movie === 'MENU' && s.talk === 1, 60000, 'menu line');
-await sleep(1200);
-screencap('portrait-menu-line');
+for (const film of ['LOGOS.SMK', 'OS4N.SMK']) {
+  const end = Date.now() + 90000;
+  while (Date.now() < end && !((await st()).film === 1 && await page.evaluate(() => window.__game.film()) === film)) await sleep(250);
+  await sleep(1500); await tap(320, 240, 0);
+}
+await frame((f) => f >= 36 && f < 40, 60000, 'level choice');
+check(true, 'a tap skips each film; the level choice follows');
+screencap('portrait-level');
+await tap(328, 185, 0);
+await frame((f) => f === 42, 30000, 'kitchen');
 const l1 = await layout();
-say('portrait menu:', JSON.stringify({ iw: l1.iw, ih: l1.ih, bar: l1.bar, skip: l1.skip, scene: l1.canvas.scene }));
-check(l1.bar.every(([, w, h]) => w >= 44 && h >= 44), 'portrait: toolbar buttons are at least 44×44 CSS px');
-check(l1.skip && l1.overlap.length === 0, `portrait: Overslaan shown during a line, clear of the toolbar (${JSON.stringify(l1.skip)})`);
-await skipAll();
-await quiet(1500);
-await tap(175, 120, 0);
-await until((s) => s.movie === 'GM05', 40000, 'GM05');
-await until((s) => s.talk === 1, 20000, 'GM05 line');
-await sleep(1500);
+say('portrait kitchen:', JSON.stringify({ iw: l1.iw, ih: l1.ih, bar: l1.bar, scene: l1.canvas.scene }));
+check(l1.bar.length > 0 && l1.bar.every(([, w, h]) => w >= 44 && h >= 44), 'portrait: toolbar buttons are at least 44×44 CSS px');
+screencap('portrait-kitchen');
+await tap(18, 206, 0);
+await movie('MOV01', 40000);
+await until((s) => s.talk === 1, 20000, 'speech of game 1');
+await sleep(800);
+const l3 = await layout();
+check(l3.skip && l3.overlap.length === 0, `portrait: Overslaan shown during speech, clear of the toolbar (${JSON.stringify(l3.skip)})`);
 const a0 = await st();
-const snd = await page.evaluate(() => window.__game.memory().pageAudio);
-check(snd && snd.buffers > 0 && a0.audio.context === 'running', `portrait: GM05 speaks (${(await heard()).filter((l) => /^05/.test(l)).slice(0, 2).join(' ')}; page sound ${JSON.stringify(snd)}, ${a0.audio.context})`);
-await skipAll();
-const ans1 = await answerGM05('portrait');
-screencap('portrait-gm05-answered');
-check(!!ans1, `portrait: a tap on a letter tile is answered by the game (${ans1})`);
-// rotate during play: the page resizes under the running game
+check(a0.audio.submits > 0 && a0.audio.context === 'running', `portrait: game 1 speaks (page sound ${JSON.stringify(a0.audio)})`);
+await tap(320, 200, 0); await sleep(1500); await quiet(1500);
+await tap(...TILE(1), 0); await sleep(2500); await quiet(800);
+screencap('portrait-game1');
+for (const t of JSON.parse(await value('route'))) await tap(...TILE(t), 700);
+await movie('FIND1', 60000);
+check(true, 'portrait: eight taps on the right tiles win game 1 and open its room');
 adb('shell', 'settings', 'put', 'system', 'user_rotation', '1');
 await sleep(4000);
 const g1 = await geometry();
 say('landscape geometry:', JSON.stringify(g1));
 check(g1.iw > g1.ih && g1.iw !== g0.iw, 'rotation during play resizes the page to landscape');
-await skipAll(6);
-const ans2 = await answerGM05('landscape');
-screencap('landscape-gm05-answered');
-check(!!ans2, `landscape: a tap on a letter tile after the resize is answered (${ans2})`);
-await until((s) => s.talk === 1, 20000, 'a line').catch(() => {});
+screencap('landscape-room');
+await tap(103, 51, 0);
+await frame((f) => f > 111, 30000, 'the mouse');
+check(true, 'landscape: a tap on the ball after the resize finds the mouse');
+await movie('MENU1', 90000); await frame((f) => f === 42, 30000, 'kitchen');
 const l2 = await layout();
-say('landscape:', JSON.stringify({ iw: l2.iw, ih: l2.ih, bar: l2.bar, skip: l2.skip, scene: l2.canvas.scene }));
-check(l2.bar.every(([, w, h]) => w >= 44 && h >= 44), 'landscape: toolbar buttons are at least 44×44 CSS px');
-check(l2.overlap.length === 0, `landscape: Overslaan clear of the toolbar (${JSON.stringify(l2.skip)})`);
-await skipAll(4);
-await quiet(1500, 20000);
-await tap(45, 45, 0);
-const backOk = await until((s) => s.movie === 'MENU', 30000, 'menu').then(() => true, () => false);
-check(backOk, 'landscape: the back arrow returns to the menu');
+say('landscape:', JSON.stringify({ iw: l2.iw, ih: l2.ih, bar: l2.bar, scene: l2.canvas.scene }));
+check(l2.bar.length > 0 && l2.bar.every(([, w, h]) => w >= 44 && h >= 44), 'landscape: toolbar buttons are at least 44×44 CSS px');
+screencap('landscape-kitchen');
+await tap(20, 463, 0); await movie('EXIT', 30000); await sleep(3000);
+await tap(362, 286, 1500);
+screencap('landscape-keyboard');
+const key = async (t) => { const [x, y, w, h] = await page.evaluate((l) => { const b = [...document.querySelectorAll('#keyboard button')].find((q) => q.textContent.toLowerCase() === l.toLowerCase()).getBoundingClientRect(); return [b.x, b.y, b.width, b.height]; }, t); await tapPage(x + w / 2, y + h / 2); await sleep(300); return h; };
+const kh = await key('⇧'); for (const t of 'tel7') await key(t);
+check(await value('field "username"') === 'Tel7' && kh >= 40, `the name is typed on the port's keyboard (${await value('field "username"')}, keys ${Math.round(kh)} px high)`);
+screencap('landscape-name');
+await key('OK'); await movie('CRED', 40000);
 adb('shell', 'settings', 'put', 'system', 'user_rotation', '0');
 await sleep(4000);
-screencap('portrait-again');
-const s3 = await st();
-check(s3.running, 'back to portrait: still running');
-// settings kept by Chrome: volume 70, reload, read it back
+screencap('portrait-credits');
+check((await st()).running, 'back to portrait: still running');
 await page.evaluate(() => { const v = document.getElementById('s-vol'); v.value = '70'; v.dispatchEvent(new Event('input', { bubbles: true })); });
 await page.reload();
 await page.waitForFunction(() => !document.getElementById('play').disabled, null, { timeout: 90000 });
-const vol = await page.evaluate(() => JSON.parse(localStorage.getItem('rck1.ui') || '{}').volume);
-check(vol === 70, `reload: volume 70 % kept (${vol})`);
+const kept = await page.evaluate(() => [JSON.parse(localStorage.getItem('ggmkk.ui') || '{}').volume, atob(localStorage.getItem('ggmkk.saves') || '').includes('Tel7')]);
+check(kept[0] === 70 && kept[1], `reload: volume 70 % and the saved game kept (${kept})`);
 await browser.close();
 adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '1');
 adb('reverse', '--remove', `tcp:${port}`);

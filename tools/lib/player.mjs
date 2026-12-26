@@ -22,15 +22,15 @@ export function results(tag) {
     finish: (file, extra = {}) => { const failed = list.filter((r) => !r.ok); if (file) fs.writeFileSync(file, JSON.stringify({ when: new Date().toISOString(), ...extra, passed: list.length - failed.length, failed: failed.length, results: list }, null, 1)); log(`${list.length - failed.length} passed, ${failed.length} failed`); process.exitCode = failed.length ? 1 : 0; } };
 }
 
-export async function openPlayer({ url = opt('url', 'http://localhost:8094/'), engine = opt('browser', 'chromium'), touch = false, size, profile, out, log = () => {}, connect } = {}) {
+export async function openPlayer({ url = opt('url', 'http://localhost:8094/'), engine = opt('browser', 'chromium'), touch = false, size, dpr, profile, out, log = () => {}, connect } = {}) {
   const dir = profile || fs.mkdtempSync(path.join(os.tmpdir(), 'ggmkk-'));
   if (out) fs.mkdirSync(out, { recursive: true });
   const viewport = size || (touch ? { width: 800, height: 360 } : { width: 1024, height: 768 });
-  const context = connect ? connect.context : await pw[engine].launchPersistentContext(dir, { headless: true, viewport, hasTouch: touch, isMobile: touch && engine === 'chromium', args: engine === 'chromium' ? ['--autoplay-policy=no-user-gesture-required'] : [] });
+  const context = connect ? connect.context : await pw[engine].launchPersistentContext(dir, { headless: true, ...(flag('sound') && engine === 'chromium' ? { ignoreDefaultArgs: ['--mute-audio'] } : {}), viewport, ...(dpr ? { deviceScaleFactor: dpr } : {}), hasTouch: touch, isMobile: touch && engine === 'chromium', args: engine === 'chromium' ? ['--autoplay-policy=no-user-gesture-required'] : [] });
   const page = connect ? connect.page : context.pages()[0] || await context.newPage();
   const errors = [];
   page.on('pageerror', (e) => { errors.push(e.message); log('pageerror', e.message); });
-  page.on('console', (m) => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) { errors.push(m.text()); log('console error', m.text().slice(0, 300)); } });
+  page.on('console', (m) => { if (m.type() === 'error' && !/favicon|Failed to load resource|Navigated away from page/.test(m.text())) { errors.push(m.text()); log('console error', m.text().slice(0, 300)); } });
   const cdp = touch && engine === 'chromium' && !connect ? await context.newCDPSession(page) : null;
   const p = {
     page, context, errors, dir, cdp,

@@ -45,7 +45,8 @@ const profile = (n) => path.join(OUT, 'profile-' + n);
 const open = async (n) => { const p = await openPlayer({ url, engine, profile: profile(n), out: OUT, log }); return p; };
 const frame = (p, test, ms = 60000) => p.untilValue('the frame', (v) => test(Number(v)), ms);
 const release = (p) => p.page.evaluate(() => /v\/([^/]+)\/src\/web\/main\.js/.exec([...document.scripts].map((s) => s.src).join(' '))[1]);
-const enter = async (p, name, [x, y], what) => { await p.click(x, y); await p.until((s) => s.movie === name && s.talk === 1, 60000, name); check(what, true); await p.page.keyboard.press('KeyE'); await sleep(800); for (let k = 0; k < 10 && (await p.st()).movie !== 'MENU1'; k++) { await p.click(20, 463); await sleep(900); } await frame(p, (f) => f === 42); };
+const enter = async (p, name, [x, y], what, spoken = 1) => {   // a game opened again gives no introduction
+  await p.click(x, y); await p.until((s) => s.movie === name && (!spoken || s.talk === 1), 60000, name); check(what, true); await p.page.keyboard.press('KeyE'); await sleep(800); for (let k = 0; k < 10 && (await p.st()).movie !== 'MENU1'; k++) { await p.click(20, 463); await sleep(900); } await frame(p, (f) => f === 42); };
 const save = async (p, name) => { await p.click(20, 463); await p.until((s) => s.movie === 'EXIT', 30000, 'EXIT'); await sleep(2500); await p.click(362, 286); await sleep(800); await p.page.keyboard.type(name, { delay: 80 }); await p.page.keyboard.press('Enter'); await p.until((s) => /^CRED/.test(s.movie), 60000, 'credits'); await sleep(500); };
 const saved = (p) => p.page.evaluate(() => atob(localStorage.getItem('ggmkk.saves') || ''));
 const load = async (p, line = 0) => { await p.click(374, 287); await frame(p, (f) => f === 24 || f === 25); await sleep(500); await p.click(305, 233 + 24 * line); await frame(p, (f) => f === 42); };
@@ -74,7 +75,7 @@ try {
   check('returning: no whole disc archive downloaded again', !rs.some((r) => r.status === 200 && /\.DIR$/i.test(rel(r))));
   // same bytes, other validators
   const g7 = fs.readdirSync(path.join(SITE, 'disc/FILES')).find((f) => /^mov07xx\.dir$/i.test(f)); fs.utimesSync(path.join(SITE, 'disc/FILES', g7), 1.795e9, 1.795e9);
-  const d = await open('returning'); await d.boot(); await frame(d, (f) => f >= 12 && f < 18); await load(d, 0); await enter(d, 'MOV07XX', [220, 321], 'new validators, same bytes: game 7 plays'); await d.close();
+  const d = await open('returning'); await d.boot(); await frame(d, (f) => f >= 12 && f < 18); await load(d, 0); await enter(d, 'MOV07XX', [220, 321], 'new validators, same bytes: game 7 plays', 0); await d.close();
   rs = phase(); judge('new validators', rs, { version: VERSION, old: oldVersion });
   for (const r of rs.filter((r) => rel(r).toLowerCase().includes('mov07xx')).slice(0, 6)) log('  ', JSON.stringify(r));
   const e = await open('clean'); await e.boot(); await frame(e, (f) => f === 36); check('clean profile: first visit on the new release', await release(e) === VERSION); await e.close(); judge('clean', phase(), { version: VERSION, old: oldVersion });

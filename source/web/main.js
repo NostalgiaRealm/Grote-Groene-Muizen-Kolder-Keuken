@@ -524,7 +524,7 @@ function ensureAudio() {
     master.connect(actx.destination);
     applyVolume();
   }
-  if (actx.state === 'suspended' && !paused) actx.resume();
+  if (actx.state !== 'running' && !paused) actx.resume();
 }
 function applyVolume() {
   if (master) master.gain.value = ui.mute ? 0 : ui.volume / 100;
@@ -535,9 +535,39 @@ const audioStats = { submits: 0, seconds: 0, resets: 0 };
 function stopDevice(h) {
   const d = devices.get(h);
   if (!d) return;
-  for (const s of d.sources) { try { s.onended = null; s.stop(); } catch (e) { /* not started */ } }
+  for (const s of d.sources) stopSource(s);
   d.sources.clear();
+  d.held = [];
   d.next = 0;
+}
+const stopSource = (s) => { try { s.node.onended = null; s.node.stop(); } catch (e) { /* not started */ } };
+function playPiece(d, buf, when, offset = 0) {
+  const node = actx.createBufferSource(), s = { node, buf, when, offset };
+  node.buffer = buf;
+  node.connect(deviceGain);
+  d.next = when + buf.duration - offset;
+  node.start(when, offset);
+  d.sources.add(s);
+  node.onended = () => d.sources.delete(s);
+}
+/**
+ * Pause and go on. The sound system itself keeps running: suspending it froze the page for half a minute in
+ * WebKit and left the game silent. What is queued stops and starts again later at the point it had reached.
+ */
+function holdAudio(on) {
+  if (!actx) return;
+  const t = actx.currentTime;
+  for (const d of devices.values()) {
+    if (on) {
+      d.held = [...d.sources].map((s) => ({ buf: s.buf, wait: Math.max(0, s.when - t), offset: s.offset + Math.max(0, t - s.when) })).filter((s) => s.offset < s.buf.duration).sort((a, b) => a.wait - b.wait);
+      for (const s of d.sources) stopSource(s);
+      d.sources.clear();
+    } else {
+      const held = d.held || [];
+      d.held = []; d.next = 0;
+      for (const s of held) playPiece(d, s.buf, Math.max(t + 0.03 + s.wait, d.next), s.offset);
+    }
+  }
 }
 function onAudio(msg) {
   if (msg.op === 'submit') audioStats.submits++;
@@ -547,7 +577,7 @@ function onAudio(msg) {
     return;
   }
   if (!actx) return;
-  if (msg.op === 'open') devices.set(msg.h, { fmt: msg.fmt, next: 0, sources: new Set() });
+  if (msg.op === 'open') devices.set(msg.h, { fmt: msg.fmt, next: 0, sources: new Set(), held: [] });
   else if (msg.op === 'close') devices.delete(msg.h);
   else if (msg.op === 'volume') deviceGain.gain.value = (msg.l + msg.r) / 2;
   else if (msg.op === 'reset') stopDevice(msg.h);
@@ -565,16 +595,10 @@ function onAudio(msg) {
       if (fmt.bits === 8) for (let k = 0; k < frames; k++) out[k] = (bytes[k * fmt.align + c] - 128) / 128;
       else for (let k = 0; k < frames; k++) out[k] = dv.getInt16(k * fmt.align + c * 2, true) / 32768;
     }
-    const s = actx.createBufferSource();
-    s.buffer = buf;
-    s.connect(deviceGain);
-    // back-to-back with the previous buffer of this device, as waveOut queues them
-    const when = Math.max(actx.currentTime + (d.next ? 0.01 : 0.05), d.next);
-    d.next = when + frames / fmt.rate;
     audioStats.seconds += frames / fmt.rate;
-    s.start(when);
-    d.sources.add(s);
-    s.onended = () => d.sources.delete(s);
+    if (paused) { const last = d.held.at(-1); d.held.push({ buf, wait: last ? last.wait + last.buf.duration - last.offset : 0, offset: 0 }); return; }
+    // back-to-back with the previous buffer of this device, as waveOut queues them
+    playPiece(d, buf, Math.max(actx.currentTime + (d.next ? 0.01 : 0.05), d.next));
   }
 }
 
@@ -625,7 +649,8 @@ function setPaused(p) {
   if (p) { pushInput(6); activePointer = null; releasePad(); }
   Atomics.store(ctrl, CTRL.PAUSED, p ? 1 : 0);
   Atomics.notify(ctrl, CTRL.PAUSED);
-  if (actx) { if (p) actx.suspend(); else actx.resume(); }
+  holdAudio(p);
+  if (!p) ensureAudio();
   $('paused').hidden = !(p && userPaused);
 }
 document.addEventListener('visibilitychange', () => { if (!userPaused) setPaused(document.hidden); });

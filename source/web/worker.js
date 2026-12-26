@@ -317,7 +317,8 @@ async function start(init) {
   let presented = 0;
   const platform = {
     log,
-    nowMs: now,
+    // a script that waits for a line in a tight loop (repeat while soundBusy) never sleeps: the clock runs on here too
+    nowMs: () => { if (skipping && skipState()) skipped += 4; return now(); },
     wallClockMs: () => Date.now(),
     sleep: (ms) => {
       checkPause();
