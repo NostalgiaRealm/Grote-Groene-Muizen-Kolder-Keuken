@@ -1,9 +1,11 @@
 # Changelog
 
-## Not released yet
+## 1.0.1 (26 December 2026)
 
 - Fixed: on a host that limits requests, a file piece that arrived incomplete stopped loading at once with "could not be loaded (HTTP 206)". The game now waits and asks again by itself.
 - Fixed: `GetDIBits` replaced the picture size the program asks for by that of the bitmap. No visible effect was found in this game.
+
+Tested for this release: loading under a request limit in Chromium, and the 103 compared screens. The other checks were not repeated.
 
 ## 1.0.0 (26 December 2026)
 

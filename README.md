@@ -1,6 +1,6 @@
 # Grote Groene Muizen – Kolder Keuken (1997) in the browser
 
-**Tested (1.0.0):** game 1 at level 1 was played through with a lost round, a retry, its room, a named save, closing and reopening, in Chromium, Firefox, WebKit, as a touch phone and with a controller only. Games 2 to 19, three rooms, the credits and the ending with 19 mice were only opened and clicked once (smoke test). Android Chrome ran in an emulator, the Windows packages under Wine. Native Windows, macOS, a real phone and a real controller were not tested. Details and every known difference: [docs/functional-parity.md](docs/functional-parity.md).
+**Tested (1.0.0):** game 1 at level 1 was played through with a lost round, a retry, its room, a named save, closing and reopening, in Chromium, Firefox, WebKit, as a touch phone and with a controller only. Games 2 to 19, three rooms, the credits and the ending with 19 mice were only opened and clicked once (smoke test). Android Chrome ran in an emulator, the Windows packages under Wine. Native Windows, macOS, a real phone and a real controller were not tested. 1.0.1 changes loading under a request limit and one drawing function; only those were checked again, in Chromium. Details and every known difference: [docs/functional-parity.md](docs/functional-parity.md).
 
 A Dutch PC CD-ROM with 19 thinking games in a hotel kitchen, made by Pixel Magic after the book *The Great Green Mouse Disaster* by Martin Waddell and Philippe Dupasquier. Win a game, find the mouse in one of 19 rooms, collect all 19.
 

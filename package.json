@@ -1,6 +1,6 @@
 {
   "name": "kolder-keuken-recomp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Grote Groene Muizen - Kolder Keuken (1997): the original Director 5 projector recompiled to WebAssembly",
   "type": "module",
