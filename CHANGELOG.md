@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (27 December 2026)
+
+- **Fixed:** when a download ended early or the connection broke, loading could stop or ask you to try again. In Firefox it could stay on the loading screen. The game now waits and asks again by itself.
+
 ## 1.0.1 (26 December 2026)
 
 - Fixed: on a host that limits requests, a file piece that arrived incomplete stopped loading at once with "could not be loaded (HTTP 206)". The game now waits and asks again by itself.
