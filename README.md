@@ -1,6 +1,6 @@
 # Grote Groene Muizen – Kolder Keuken (1997) in the browser
 
-**Tested (1.0.0):** game 1 at level 1 was played through with a lost round, a retry, its room, a named save, closing and reopening, in Chromium, Firefox, WebKit, as a touch phone and with a controller only. Games 2 to 19, three rooms, the credits and the ending with 19 mice were only opened and clicked once (smoke test). Android Chrome ran in an emulator, the Windows packages under Wine. Native Windows, macOS, a real phone and a real controller were not tested. 1.0.1 changes loading under a request limit and one drawing function; only those were checked again, in Chromium. Details and every known difference: [docs/functional-parity.md](docs/functional-parity.md).
+**Tested (1.0.0):** game 1 at level 1 was played through with a lost round, a retry, its room, a named save, closing and reopening, in Chromium, Firefox, WebKit, as a touch phone and with a controller only. Games 2 to 19, three rooms, the credits and the ending with 19 mice were only opened and clicked once (smoke test). Android Chrome ran in an emulator, the Windows packages under Wine. Native Windows, macOS, a real phone and a real controller were not tested. 1.0.1 changes loading under a request limit and one drawing function; only those were checked again, in Chromium. 1.1.0 changes touch: a finger moves a visible cursor and a tap clicks ([what was tested](docs/releases/1.1.0.md)). Details and every known difference: [docs/functional-parity.md](docs/functional-parity.md).
 
 A Dutch PC CD-ROM with 19 thinking games in a hotel kitchen, made by Pixel Magic after the book *The Great Green Mouse Disaster* by Martin Waddell and Philippe Dupasquier. Win a game, find the mouse in one of 19 rooms, collect all 19.
 
@@ -17,9 +17,9 @@ The complete decompilation is in [original-game-decompiled/](original-game-decom
 
 | | Mouse and keyboard | Touch | Controller |
 |---|---|---|---|
-| Point, click, drag | mouse | tap, drag | sticks, A / Cross (hold to drag); D-pad jumps to the next object |
-| Leave through the door | click the door | tap the door | B / Circle |
-| Help | click the cat basket | tap the basket | Y / Triangle |
+| Point, click, drag | mouse | slide moves the cursor, tap clicks, hold still and slide drags (or tap the objects themselves: settings) | sticks, A / Cross (hold to drag); D-pad jumps to the next object |
+| Leave through the door | click the door | cursor on the door, tap | B / Circle |
+| Help | click the cat basket | cursor on the basket, tap | Y / Triangle |
 | Skip speech or film | E, or one click | one tap or the button | X / Square |
 | Pause | Pause key | pause button | Start |
 | Hide everything the port adds | F9 | settings; three fingers bring it back | hold Select / View |

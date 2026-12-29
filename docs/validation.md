@@ -8,6 +8,7 @@ Build and serve first (`npm run build:link`, `npm run serve`). Playwright is tak
 
 | Check | Time | What it does |
 |---|---|---|
+| `check-touch.mjs [--portrait]` | 21 s | the finger as a touchpad: visible cursor, slide, tap, hold and drag (game 3), interruption, the setting off |
 | `check-play.mjs [--touch]` | 85 s | game 1, level 1: loss, retry, win, room, mouse, name, credits, closed, reopened, loaded |
 | `check-smoke.mjs --part 1/4` to `4/4` | 45 s each | the other games, three rooms, the credits, the ending |
 | `check-controls.mjs pad` | 60 s | only a simulated controller, from the start card to the loaded save |

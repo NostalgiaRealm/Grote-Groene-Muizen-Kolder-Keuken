@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { touchpad } from './touch.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const require = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resolve(ROOT, '../A2 Racer 4/node_modules'), 'x.js'));
@@ -32,7 +33,14 @@ export async function openPlayer({ url = opt('url', 'http://localhost:8094/'), e
   page.on('pageerror', (e) => { errors.push(e.message); log('pageerror', e.message); });
   page.on('console', (m) => { if (m.type() === 'error' && !/favicon|Failed to load resource|Navigated away from page/.test(m.text())) { errors.push(m.text()); log('console error', m.text().slice(0, 300)); } });
   const cdp = touch && engine === 'chromium' && !connect ? await context.newCDPSession(page) : null;
+  // one finger: real touches in Chromium, pointer events made in the page elsewhere
+  const send = async (type, x, y) => {
+    if (cdp) return cdp.send('Input.dispatchTouchEvent', { type: { start: 'touchStart', move: 'touchMove', end: 'touchEnd' }[type], touchPoints: type === 'end' ? [] : [{ x, y }] });
+    return page.evaluate(([t, cx, cy]) => { document.getElementById('screen').dispatchEvent(new PointerEvent({ start: 'pointerdown', move: 'pointermove', end: 'pointerup' }[t], { pointerId: 7, pointerType: 'touch', isPrimary: true, bubbles: true, cancelable: true, clientX: cx, clientY: cy, buttons: t === 'end' ? 0 : 1 })); }, [type, x, y]);
+  };
+  const pad = touchpad(page, send);
   const p = {
+    send, pad,
     page, context, errors, dir, cdp,
     st: () => page.evaluate(() => window.__game.state()),
     lines: () => page.evaluate(() => window.__game.lines.slice()),
@@ -48,7 +56,8 @@ export async function openPlayer({ url = opt('url', 'http://localhost:8094/'), e
     async down(x, y) { const q = await p.at(x, y); if (cdp) await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [q] }); else { await page.mouse.move(q.x, q.y, { steps: 2 }); await sleep(60); await page.mouse.down(); } },
     async move(x, y) { const q = await p.at(x, y); if (cdp) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [q] }); else await page.mouse.move(q.x, q.y); },
     async up() { if (cdp) await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); else await page.mouse.up(); },
-    async click(x, y, hold = 110) { if (touch && !cdp) { const q = await p.at(x, y); await page.touchscreen.tap(q.x, q.y); return; } await p.down(x, y); await sleep(hold); await p.up(); },
+    async click(x, y, hold = 110) { if (touch) { await pad.click(x, y); return; }   // the default: the finger moves the cursor, a tap clicks
+      await p.down(x, y); await sleep(hold); await p.up(); },
     press: (sel) => (touch ? page.tap(sel) : page.click(sel)),
     async quiet(ms = 600, max = 90000) { const end = Date.now() + max; let since = Date.now(); while (Date.now() < end) { const s = await p.st(); if (s.talk) { since = Date.now(); if (!s.skip) await page.keyboard.press('KeyE'); } else if (Date.now() - since >= ms) return; await sleep(100); } throw new Error('never quiet'); },
     shot: (name) => out && page.screenshot({ path: path.join(out, name + '.png') }),

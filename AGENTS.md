@@ -29,6 +29,7 @@ Start everything that can make sound through `/home/rick/Documents/Work/Ports/re
 | Recompile, build, serve | `npm run recompile:local`, `npm run build:link`, `npm run serve` |
 | Corrections and rules | `node tools/check-fixes.mjs`, `node tools/check-rules.mjs` |
 | Representative play-through | `node tools/check-play.mjs [--touch]` |
+| Finger as touchpad | `node tools/check-touch.mjs [--portrait]` (`source/web/touch-cursor.js`, no game rules in it) |
 | Smoke tests | `node tools/check-smoke.mjs --part 1/4` up to `4/4` |
 | Controller, F9 and skipping, settings | `node tools/check-controls.mjs pad`, `overlay`, `overlay2`, `settings` |
 | Screens | `node tools/screens.mjs check docs/screens.json` |

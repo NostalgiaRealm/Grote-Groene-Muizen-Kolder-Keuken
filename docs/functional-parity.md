@@ -140,3 +140,10 @@ At 1.0.0 there was no earlier release, so an update of the live site could not b
 - Released in 1.0.2 on 27 December 2026.
 - Desktop packages of 1.0.2: The Linux app started and played under Xvfb. The Windows installer and zip started, played and kept the settings after a restart (Wine 11.23, fresh prefixes, first screen photographed without input). Native Windows and the macOS packages were not started by hand.
 - Website update to 1.0.2, on a local copy of the live site in Chromium: All 34 checks passed.
+
+## The finger as touchpad (29 December 2026, 1.1.0)
+
+- Symptom, reported from a phone with Firefox for Android: with "Touch only points, taps do not click" there was no cursor, sliding seemed to do nothing and taps did nothing. The game's pointer did move, but the port drew its cursor only for a controller, and the setting dropped every tap on purpose. No check covered the setting.
+- Correction: `source/web/touch-cursor.js`. Sliding moves a visible cursor, a tap clicks where it is, holding still for 0.4 s and then sliding drags. On by default, also for players with settings of 1.0.2. Until the first slide a tap only shows the explanation, because the cursor starts on level 2 of the level choice.
+- Check: `tools/check-touch.mjs`, 12 of 12 in Chromium (upright and sideways, touches from the browser), Firefox and WebKit (pointer events made in the page). Android 15 emulator with real screen touches: `check-android.mjs` in Chrome, and by hand up to the kitchen in Mozilla's GeckoView test app, release branch, the engine of Firefox for Android. The Firefox app itself was not used, because it first asks to accept its terms.
+- Dragging with a finger was only tried in game 3.

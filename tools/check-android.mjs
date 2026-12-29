@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { touchpad } from './lib/touch.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resolve(ROOT, '../A2 Racer 4/node_modules'), 'x.js'));
@@ -66,7 +67,9 @@ function chromeOnTop() {
     execFileSync('sleep', ['1']);
   }
 }
-const tap = async (x, y, wait) => { chromeOnTop(); const [px, py] = await scenePoint(x, y); await tapPage(px, py); if (wait) await sleep(wait); };
+// the default: the finger moves the cursor to the place, then a tap clicks there
+const pad = touchpad(page, (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type: { start: 'touchStart', move: 'touchMove', end: 'touchEnd' }[type], touchPoints: type === 'end' ? [] : [{ x, y }] }));
+const tap = async (x, y, wait) => { chromeOnTop(); await pad.click(x, y); if (wait) await sleep(wait); };
 const geometry = () => page.evaluate(() => ({ dpr: devicePixelRatio, iw: innerWidth, ih: innerHeight }));
 let calib = null;
 async function calibrate() {

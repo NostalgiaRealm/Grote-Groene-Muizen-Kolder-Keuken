@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (29 December 2026)
+
+- **Fixed:** the touch setting "Touch only points, taps do not click" moved a cursor nobody could see and ignored every tap. It is now "Touch: your finger moves the mouse cursor". Slide anywhere on the screen to move a visible cursor, tap to click, hold still and then slide to drag.
+- **Changed:** this is on by default for touch, because small objects are hard to hit with a finger. The first touch explains it. Turn it off in the settings to tap the objects themselves, as before.
+- The speed setting of the controller's cursor now also counts for the finger.
+- The cursor drawn for a controller or a finger points with the same pixel as the mouse cursor, and is hidden where the original hides it.
+
+Tested: see [the release notes](docs/releases/1.1.0.md).
+
 ## 1.0.2 (27 December 2026)
 
 - **Fixed:** when a download ended early or the connection broke, loading could stop or ask you to try again. In Firefox it could stay on the loading screen. The game now waits and asks again by itself.

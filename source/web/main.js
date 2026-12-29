@@ -4,6 +4,7 @@
 import { fetchOk, bytesOf, jsonOf, onServerBusy, HttpError } from './fetch-gate.js';
 import { TEXTS } from './texts.js';
 import { createDevTools } from './dev.js';
+import { createTouchCursor } from './touch-cursor.js';
 
 const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, LINGO: 15, NAME: 16 };
 const RING = 256, REC = 6;
@@ -22,11 +23,12 @@ const baseUrl = new URL('.', location.href).href;
 const gameUrl = new URL('../../game/', import.meta.url).href;
 
 // --- settings -------------------------------------------------------------------------
-const DEFAULTS = { smooth: 'smooth', volume: 100, mute: false, hover: false, pad: 100, skipButton: true, fps: false, lang: /^nl\b/i.test(navigator.language || 'nl') ? 'nl' : 'en' };
+const DEFAULTS = { smooth: 'smooth', volume: 100, mute: false, touchCursor: true, touchTaught: false, pad: 100, skipButton: true, fps: false, lang: /^nl\b/i.test(navigator.language || 'nl') ? 'nl' : 'en' };
 const LS = { ui: 'ggmkk.ui', store: 'ggmkk.store', saves: 'ggmkk.saves', reload: 'ggmkk.coi-reload' };
 const loadJson = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
 const saveJson = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } };
 const ui = { ...DEFAULTS, ...loadJson(LS.ui, {}) };
+delete ui.hover;                                       // 1.0.2 and older: moved an invisible pointer and could not click
 const saveUi = () => saveJson(LS.ui, ui);
 let T = TEXTS[ui.lang] || TEXTS.nl;
 function applyTexts() {
@@ -130,12 +132,51 @@ const touches = new Set();
 // Three fingers at once show or hide the port's overlays, as F9; the press underneath is let go.
 function threeFingers() {
   touches.clear();
-  if (activePointer && !activePointer.hover) { pushInput(6); Atomics.store(ctrl, CTRL.TAP, 0); }
+  if (activePointer && !activePointer.finger) { pushInput(6); Atomics.store(ctrl, CTRL.TAP, 0); }
+  fingerCancel();
   activePointer = null;
   toggleClean();
 }
 for (const type of ['pointerup', 'pointercancel']) window.addEventListener(type, (e) => touches.delete(e.pointerId), true);
 let pointerPos = { x: SW >> 1, y: SH >> 1 };
+// Touch with "finger moves the cursor" (the default, touch-cursor.js): the whole stage is a touchpad. Sliding
+// moves the visible cursor, a tap clicks where the cursor is, holding still and then sliding drags.
+const finger = createTouchCursor({
+  move(dx, dy) {
+    const k = SW / sceneCss.w * ui.pad / 100;
+    const x = Math.max(0, Math.min(SW - 1, finger.fx + dx * k)), y = Math.max(0, Math.min(SH - 1, finger.fy + dy * k));
+    finger.fx = x; finger.fy = y;
+    pointerPos = { x: Math.round(x), y: Math.round(y), inside: true };
+    pushInput(1, pointerPos.x, pointerPos.y);
+    placeVirtualCursor();
+    if (!ui.touchTaught) { ui.touchTaught = true; saveUi(); if (!$('note').hidden) note(T.touchHint, 3000); }
+  },
+  press() {
+    // Someone who has not slid yet expects the tap to land under the finger, while the cursor is in the middle of
+    // the picture, on level 2: explain first (the note below), click from the first slide on. Films skip at once.
+    finger.dry = !ui.touchTaught && Atomics.load(ctrl, CTRL.FILM) !== 1;
+    if (finger.dry) return;
+    finger.skip = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;   // as a mouse click during a spoken line
+    if (finger.skip) Atomics.store(ctrl, CTRL.TAP, 1);
+    pushInput(1, pointerPos.x, pointerPos.y);
+    pushInput(2, pointerPos.x, pointerPos.y, 0);
+    helpText(pointerPos.x, pointerPos.y);
+    vcursor.classList.add('down');
+  },
+  release(cancelled) {
+    if (finger.dry) return;
+    if (cancelled) pushInput(6); else pushInput(3, pointerPos.x, pointerPos.y, 0);
+    if (finger.skip) Atomics.store(ctrl, CTRL.TAP, cancelled ? 0 : 2);
+    vcursor.classList.remove('down');
+  },
+});
+const fingerCancel = () => { if (running) finger.cancel(); };
+/** Shows the cursor for a finger, at the place where the game has it. */
+function showTouchCursor() { pad.active = false; finger.fx = pointerPos.x; finger.fy = pointerPos.y; placeVirtualCursor(); }
+// Whether the player uses a finger now: the last press anywhere on the page, before that what the browser says.
+let lastPress = '';
+window.addEventListener('pointerdown', (e) => { lastPress = e.pointerType; }, true);
+const byTouch = () => (lastPress ? lastPress === 'touch' : matchMedia('(pointer: coarse)').matches && lastInput !== 'pad');
 const btn = (e) => (e.button === 2 ? 2 : e.button === 1 ? 1 : 0);
 canvas.addEventListener('pointerdown', (e) => {
   if (!running) return;
@@ -147,12 +188,22 @@ canvas.addEventListener('pointerdown', (e) => {
   if (paused) return;
   lastInput = e.pointerType;
   ensureAudio();
+  if (e.pointerType === 'touch' && ui.touchCursor) {
+    touches.add(e.pointerId);
+    if (touches.size >= 3) { threeFingers(); return; }
+    if (activePointer) return;                         // the first finger has the cursor
+    showTouchCursor();
+    if (!ui.touchTaught && Atomics.load(ctrl, CTRL.FILM) !== 1) note(T.touchHint, 8000);
+    activePointer = { id: e.pointerId, finger: true };
+    finger.down(e.clientX, e.clientY, e.timeStamp);
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
+    return;
+  }
   const p = toScene(e);
   if (!p.inside) return;
   hideVirtualCursor();
   pointerPos = p;
-  if (e.pointerType === 'touch' && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
-  else {
+  {
     if (activePointer) { if (e.pointerType === 'touch') { touches.add(e.pointerId); if (touches.size >= 3) threeFingers(); } return; }   // one pressing pointer at a time
     // during a spoken line the press may skip it when the game does nothing with it (worker.js)
     const tap = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;
@@ -170,6 +221,7 @@ canvas.addEventListener('pointermove', (e) => {
   if (e.pointerType === 'mouse') lastInput = 'mouse';
   if (activePointer && e.pointerId !== activePointer.id) return;
   if (e.pointerType === 'touch' && !activePointer) return;
+  if (activePointer && activePointer.finger) { finger.slide(e.clientX, e.clientY, e.timeStamp); return; }
   const p = toScene(e);
   pointerPos = p;
   if (e.pointerType === 'mouse') hideVirtualCursor();
@@ -177,9 +229,10 @@ canvas.addEventListener('pointermove', (e) => {
 });
 const release = (e, cancelled) => {
   if (!activePointer || e.pointerId !== activePointer.id) return;
-  const p = toScene(e);
-  pointerPos = p;
-  if (!activePointer.hover) {
+  if (activePointer.finger) { if (cancelled) finger.cancel(); else finger.up(e.clientX, e.clientY, e.timeStamp); }
+  else {
+    const p = toScene(e);
+    pointerPos = p;
     if (cancelled) pushInput(6);                       // release without a click position
     else pushInput(3, p.x, p.y, activePointer.button); // also when released outside the scene: coordinates are clamped
     if (activePointer.tap) Atomics.store(ctrl, CTRL.TAP, cancelled ? 0 : 2);
@@ -192,7 +245,7 @@ canvas.addEventListener('pointercancel', (e) => release(e, true));
 canvas.addEventListener('lostpointercapture', (e) => { if (activePointer && e.pointerId === activePointer.id) release(e, true); });
 canvas.addEventListener('contextmenu', (e) => e.preventDefault());
 for (const type of ['touchstart', 'touchmove', 'touchend']) stage.addEventListener(type, (e) => { if (e.target === canvas) e.preventDefault(); }, { passive: false });
-window.addEventListener('blur', () => { if (running) { pushInput(6); activePointer = null; } });
+window.addEventListener('blur', () => { if (running) { fingerCancel(); pushInput(6); activePointer = null; touches.clear(); } });
 
 const VK_BY_CODE = { Space: 0x20, Enter: 0x0D, NumpadEnter: 0x0D, Escape: 0x1B, Backspace: 0x08, Tab: 0x09, ArrowLeft: 0x25, ArrowUp: 0x26, ArrowRight: 0x27, ArrowDown: 0x28, ShiftLeft: 0x10, ShiftRight: 0x10, ControlLeft: 0x11, ControlRight: 0x11, AltLeft: 0x12, AltRight: 0x12, Home: 0x24, End: 0x23, PageUp: 0x21, PageDown: 0x22, Insert: 0x2D, Delete: 0x2E, CapsLock: 0x14 };
 const vkOf = (e) => {
@@ -238,7 +291,7 @@ function typeKey(vk, ch) { pushInput(4, vk, ch); pushInput(5, vk); }
 const vcursor = $('vcursor');
 const DOOR = [15, 465], BASKET = [616, 465];           // the bottom bar of every room (CastScript "mouseH < 40", "mouseH > 585")
 const pad = { active: false, buttons: [], lastT: 0, fx: SW / 2, fy: SH / 2, held: false, selectAt: 0, selectUsed: false, id: null, repeatAt: 0 };
-const hideVirtualCursor = () => { if (pad.active) { pad.active = false; vcursor.hidden = true; } };
+const hideVirtualCursor = () => { pad.active = false; vcursor.hidden = true; };
 function placeVirtualCursor() {
   vcursor.hidden = false;
   vcursor.style.left = (sceneCss.x + pointerPos.x * sceneCss.w / SW) + 'px';
@@ -490,19 +543,22 @@ function cursorUrl(c, scale) {
   tmp.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(base.rgba), base.w, base.h), 0, 0);
   g.imageSmoothingEnabled = false;
   g.drawImage(tmp, 0, 0, cv.width, cv.height);
-  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale };
+  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale, w: cv.width, h: cv.height };
   cursorImages.set(key, out);
   return out;
 }
 function applyCursor() {
   const c = currentCursor;
-  if (c.none) { canvas.style.cursor = 'none'; vcursor.classList.add('plain'); return; }
+  vcursor.classList.toggle('none', !!c.none);          // films, and a dragged fruit of game 3: the original hides it too
+  if (c.none) { canvas.style.cursor = 'none'; return; }
   if (c.css) { canvas.style.cursor = c.css; vcursor.classList.add('plain'); return; }
   const img = cursorUrl(c, cursorScale);
   if (!img) { canvas.style.cursor = 'default'; return; }
   canvas.style.cursor = `url(${img.url}) ${img.hx} ${img.hy}, default`;
   vcursor.classList.remove('plain');
   vcursor.style.setProperty('--cursor-img', `url(${img.url})`);
+  // the drawn cursor points with the same pixel as the mouse cursor
+  for (const [k, v] of [['w', img.w], ['h', img.h], ['x', -img.hx], ['y', -img.hy]]) vcursor.style.setProperty('--cursor-' + k, v + 'px');
 }
 function cursorScaleChanged() {
   // browsers refuse cursor images above 128 px: scale with the scene, but stay inside that
@@ -646,7 +702,7 @@ skipBtn.addEventListener('click', (e) => { e.preventDefault(); if (e.detail === 
 function setPaused(p) {
   if (!running || paused === p) return;
   paused = p;
-  if (p) { pushInput(6); activePointer = null; releasePad(); }
+  if (p) { fingerCancel(); pushInput(6); activePointer = null; touches.clear(); releasePad(); }
   Atomics.store(ctrl, CTRL.PAUSED, p ? 1 : 0);
   Atomics.notify(ctrl, CTRL.PAUSED);
   holdAudio(p);
@@ -750,7 +806,7 @@ function onWorkerMessage(e) {
     case 'film': currentFilm = msg.name; films.push(msg.name); break;
     case 'line': spokenLines.push(msg.file); if (spokenLines.length > 200) spokenLines.shift(); break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
-    case 'running': running = true; if (dev.active) note(T.devActive, 4000); $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); break;
+    case 'running': running = true; if (dev.active) note(T.devActive, 4000); $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); if (ui.touchCursor && byTouch()) showTouchCursor(); break;
     case 'settings': saveJson(LS.store, msg.entries); break;
     case 'persist': storeSaves(msg.data); break;
     case 'messagebox': messageBox(msg); break;
@@ -870,14 +926,14 @@ async function showHelp() {
 }
 function syncControls() {
   $('s-smooth').value = ui.smooth; $('s-vol').value = ui.volume; $('o-vol').textContent = ui.volume + '%';
-  $('s-hover').checked = ui.hover; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
+  $('s-touch').checked = ui.touchCursor; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
   $('s-skip').checked = ui.skipButton; $('s-fps').checked = ui.fps; $('s-lang').value = ui.lang;
   applyVolume();
 }
 const onUi = (id, type, fn) => $(id).addEventListener(type, (e) => { fn(e.target); saveUi(); syncControls(); needRedraw = true; });
 onUi('s-smooth', 'change', (el) => { ui.smooth = el.value; });
 onUi('s-vol', 'input', (el) => { ui.volume = Number(el.value); ui.mute = false; });
-onUi('s-hover', 'change', (el) => { ui.hover = el.checked; });
+onUi('s-touch', 'change', (el) => { ui.touchCursor = el.checked; if (!running) return; if (!el.checked) hideVirtualCursor(); else if (byTouch()) showTouchCursor(); });
 onUi('s-skip', 'change', (el) => { ui.skipButton = el.checked; });
 onUi('s-fps', 'change', (el) => { ui.fps = el.checked; });
 onUi('s-pad', 'input', (el) => { ui.pad = Number(el.value); });

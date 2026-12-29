@@ -6,9 +6,13 @@ body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-t
 #stage { position: absolute; inset: 0; overflow: hidden; background: #000; }
 #screen { position: absolute; left: 0; top: 0; display: block; touch-action: none; outline: none; background: #000; }
 #vcursor { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 3; }
-#vcursor::after { content: ""; position: absolute; left: -2px; top: -2px; width: 22px; height: 22px;
-  background: no-repeat 0 0 / contain var(--cursor-img, none); filter: drop-shadow(0 0 2px #000); }
-#vcursor.plain::after { width: 0; height: 0; border-left: 14px solid #fff; border-bottom: 14px solid transparent; filter: drop-shadow(0 0 2px #000); background: none; left: 0; top: 0; }
+#vcursor::after { content: ""; position: absolute; left: var(--cursor-x, 0); top: var(--cursor-y, 0); width: var(--cursor-w, 32px); height: var(--cursor-h, 32px);
+  background: no-repeat 0 0 / 100% 100% var(--cursor-img, none); filter: drop-shadow(0 0 2px #000); }
+#vcursor.none { visibility: hidden; }
+/* a ring while the finger holds the mouse button */
+#vcursor::before { content: ""; position: absolute; left: -17px; top: -17px; width: 30px; height: 30px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 3px #000, inset 0 0 3px #000; opacity: 0; }
+#vcursor.down::before { opacity: 1; }
+#vcursor.plain::after { left: -1px; top: -1px; width: 18px; height: 27px; background: no-repeat 0 0 / 100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 18'%3E%3Cpath d='M.7.7v14l3.2-3 2.2 5.2 2.3-1-2.2-5.1h4.5z' fill='%23fff' stroke='%23000'/%3E%3C/svg%3E"); }
 #bar { position: absolute; z-index: 4; display: flex; gap: 6px; align-items: center; padding: 6px; }
 #bar button { width: 36px; height: 36px; border: 0; border-radius: 8px; background: var(--panel); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; }
 #bar button[aria-pressed="true"] { background: var(--accent); color: #000; }
